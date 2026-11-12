@@ -83,7 +83,7 @@ python3 -m unittest discover -s scripts -p 'test_*.py'
 node scripts/test_web_model.js
 ```
 
-本次更新为本地HTML及其输入数据；没有发布GitHub Pages，也没有改写历史公众号文章。
+首次核验后先完成本地更新；2026-11-13 已通过提交 38ba70b 将10月数据及网页推送至 GitHub Pages。历史公众号文章仍保留为当时版本。
 
 最终独立复核：HTML全部36个月、批准/拒绝/决定/受理/在办5组数组逐项与本次原始CSV一致；嵌入参数与Python重新估计一致；HTML数据区及产能静态默认值以外的内容逐字一致。`git diff --check` 通过。
 
