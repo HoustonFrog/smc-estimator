@@ -10,26 +10,25 @@ monthly statistics — no build step, no framework, just `index.html`.
 
 ## Current version
 
-Data covers **September 2026**. The latest SMC counts are 792 accepted,
-84 decided (78 approved and 6 declined), and 2,010 on hand.
+Data covers **October 2026**. The latest SMC counts are 426 accepted,
+150 decisions (135 approved and 15 declined), and 2,370 on hand. The
+home page prominently displays the data cutoff month.
 
-- Six months of actual accepted/decided counts and month-end on-hand counts
-  appear directly after the estimate, before the model explanation.
-- Future acceptance is assumed to return toward the February–July 2026
-  mean of 201. The excess over that level halves every 3 months by default;
-  the tool allows 1–12 months. This is a scenario assumption, not an
-  established post-policy trend.
-- The September low-capacity state can continue and recover. Normal-month
-  capacity is estimated at 240; the September actual of 84 is not treated
-  as permanent. Recovery duration uses completed historical episodes,
-  excluding the still-unfinished September episode.
+- Six months of actual new applications, decisions, and month-end on-hand
+  counts appear after the estimate.
+- Future acceptances are assumed to return toward the February–July 2026
+  mean of 201.5, with the excess halving every three months by default.
+- The latest normal-month processing capacity estimate is 172. The
+  slower-recovery scenario has a 35% default weight.
+- August 2026 excess arrivals are assumed to spread over August 24–30,
+  rather than two days. Daily arrivals are not published; this is an
+  modelling assumption, not an observed daily distribution.
 
 All three reports select `SMC Skilled Residence`. The CSVs do not retain
-nationality or principal/secondary-applicant filter settings. The data
-passes structural and historical consistency checks, but September's
-stock-flow reconciliation still has an unexplained difference of 126.
-See the [data validation report](data/validation_2026-09.md) for evidence,
-source hashes, scope limitations, and assumptions.
+nationality or principal/secondary-applicant filter settings. The October
+stock-flow reconciliation has an unexplained difference of 84. See the
+[October data validation report](data/validation_2026-10.md) for source
+hashes, historical comparisons, scope limitations, and assumptions.
 
 ## Layout
 
@@ -38,7 +37,8 @@ index.html        the tool — open directly in a browser, or via GitHub Pages
 data/
   CN/              R1 (decisions) / R7 (accepted) / R8 (on hand), China-filtered
   README.md        download steps + a data-quality pitfall worth reading
-  validation_2026-09.md  the September data audit and model assumptions
+  validation_2026-09.md  the September data audit
+  validation_2026-10.md  the October data audit and assumptions
 scripts/
   smc_model_v2.py    the estimation model (queueing + Markov-chain capacity)
   build_web_data.py  monthly update entry point — writes computed params

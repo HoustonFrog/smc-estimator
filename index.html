@@ -66,6 +66,7 @@ body{
 .theme-select{font:inherit;font-size:13px;max-width:132px;min-height:40px;border:.5px solid var(--sep);border-radius:6px;background:var(--surface);color:var(--ink);padding:6px 24px 6px 10px;cursor:pointer}
 .page-hero{padding:32px 0 24px}
 .page-hero h1{font-size:clamp(28px,4vw,42px);line-height:1.25;max-width:24ch;margin-bottom:12px}
+.hero-updated{display:inline-block;margin:0 0 12px;padding:5px 12px;border-radius:8px;background:var(--fill-4);color:var(--accent-ink);font-size:15px;font-weight:700;line-height:1.5}
 .page-hero .lede{font-size:15px;line-height:1.75;max-width:62ch;margin:0}
 .section-links{display:flex;flex-wrap:wrap;gap:20px;margin:18px 0 0;font-size:13px}
 .section-links a{color:var(--accent-ink);text-decoration:none;padding:5px 0;min-height:32px}
@@ -363,6 +364,7 @@ footer{padding-top:24px;border-top:.5px solid var(--sep);font-size:12px;color:va
   </div>
   <div class="page-hero">
     <h1 data-i18n="hero.h1">你的 SMC 申请，何时有结果？</h1>
+    <p class="hero-updated" id="notice-updated" data-i18n-fmt="notice.updated">数据截至 —</p>
     <p class="lede" data-i18n="hero.lede">输入正式递交日期，查看预计结果日期与等待区间。基于新西兰移民局公开月度统计。</p>
     <nav class="section-links" aria-label="页面导航" data-i18n-attr="aria-label:nav.label">
       <a href="#s-history" data-i18n="nav.history">实际趋势</a>
@@ -384,7 +386,7 @@ footer{padding-top:24px;border-top:.5px solid var(--sep);font-size:12px;color:va
       </label>
     </div>
     <div class="notice">
-      <b data-i18n="notice.scope">仅适用于中国籍申请人</b><span id="notice-updated" data-i18n-fmt="notice.updated">数据更新到 — ，移民局通常每月中旬公布上月数据</span>
+      <b data-i18n="notice.scope">仅适用于中国籍申请人</b>
     </div>
     <div id="banner-input" class="banner" hidden role="alert"></div>
   </div>
@@ -425,15 +427,15 @@ footer{padding-top:24px;border-top:.5px solid var(--sep);font-size:12px;color:va
     <h2 class="history-title" id="history-heading" data-i18n="history.title">最近 6 个月的实际趋势</h2>
     <p class="history-period" id="history-period"></p>
     <div class="history-summary">
-      <div><div class="k" id="history-acc-label">最新月受理</div><div class="v" id="history-acc">—</div><div class="m" id="history-acc-change">—</div></div>
+      <div><div class="k" id="history-acc-label">最新月新增申请</div><div class="v" id="history-acc">—</div><div class="m" id="history-acc-change">—</div></div>
       <div><div class="k" id="history-dec-label">最新月决定</div><div class="v" id="history-dec">—</div><div class="m" id="history-dec-change">—</div></div>
       <div><div class="k" id="history-oh-label">月末在办</div><div class="v" id="history-oh">—</div><div class="m" id="history-oh-change">—</div></div>
     </div>
     <div class="history-charts">
     <figure class="history-figure">
-      <h3 id="history-flow-title" data-i18n="history.flow.title">每月受理与决定量</h3>
+      <h3 id="history-flow-title" data-i18n="history.flow.title">每月新增申请与决定量</h3>
       <div class="legend">
-        <span><i style="background:var(--accent)"></i><span data-i18n="history.acc">受理量</span></span>
+        <span><i style="background:var(--accent)"></i><span data-i18n="history.acc">新增申请量</span></span>
         <span><i style="background:var(--ink-2)"></i><span data-i18n="history.dec">决定量（批准＋拒绝）</span></span>
       </div>
       <svg class="history-chart" id="history-flow" viewBox="0 0 640 232" role="group" aria-labelledby="history-flow-title" aria-describedby="history-flow-detail"></svg>
@@ -446,7 +448,7 @@ footer{padding-top:24px;border-top:.5px solid var(--sep);font-size:12px;color:va
       <figcaption class="history-detail" id="history-stock-detail" role="status" aria-live="polite"></figcaption>
     </figure>
     </div>
-    <p class="history-foot" data-i18n="history.foot">中国籍 SMC 汇总计数。点击、悬停或用键盘选中月份可查看数值。决定量包含批准与拒绝；在办量为实际月末快照，三表存在口径差额，不能由受理减决定直接累加推算。</p>
+    <p class="history-foot" data-i18n="history.foot">中国籍 SMC 汇总计数，新增申请指已正式受理的申请。点击、悬停或用键盘选中月份可查看数值。决定量包含批准与拒绝；在办量为实际月末快照，三表存在口径差额，不能由新增申请减决定直接累加推算。</p>
   </div>
 </section>
 
@@ -480,9 +482,9 @@ footer{padding-top:24px;border-top:.5px solid var(--sep);font-size:12px;color:va
           <input type="range" id="s-p" min="0" max="100" step="5" value="35"></div>
         <div class="sl"><div class="top"><label for="s-dur" data-i18n="d.adjust.dur">较慢情景先持续低产能多久</label><b id="v-dur">2 个月</b></div>
           <input type="range" id="s-dur" min="1" max="6" step="1" value="2"></div>
-        <div class="sl"><div class="top"><label for="s-mu" data-i18n="d.adjust.mu">恢复后的正常月产能</label><b id="v-mu">240 份/月</b></div>
-          <input type="range" id="s-mu" min="120" max="380" step="1" value="240"></div>
-        <div class="sl"><div class="top"><label for="s-half" data-i18n="d.adjust.half">超额受理量减半需要多久</label><b id="v-half">3 个月</b></div>
+        <div class="sl"><div class="top"><label for="s-mu" data-i18n="d.adjust.mu">恢复后的正常月产能</label><b id="v-mu">172 份/月</b></div>
+          <input type="range" id="s-mu" min="120" max="380" step="1" value="172"></div>
+        <div class="sl"><div class="top"><label for="s-half" data-i18n="d.adjust.half">超额新增申请量减半需要多久</label><b id="v-half">3 个月</b></div>
           <input type="range" id="s-half" min="1" max="12" step="1" value="3"></div>
         <div class="sl"><div class="top"><label for="s-min" data-i18n="d.adjust.min">最快也要审这么久</label><b id="v-min">1 个月</b></div>
           <input type="range" id="s-min" min="1" max="4" step="1" value="1"></div>
@@ -517,7 +519,7 @@ footer{padding-top:24px;border-top:.5px solid var(--sep);font-size:12px;color:va
     <summary><h2 data-i18n="d.how.title">这个日期是怎么算出来的</h2></summary>
     <div class="dbody">
       <h3 data-i18n="d.how.h1">基本思路</h3>
-      <p data-i18n="d.how.p1">移民局公开数据只有月度汇总，没有逐笔记录。这里用的是排队论：<b>你前面还排着多少人，移民局每月能处理多少</b>。递交时排在你前面的人数 = 上月末在办量 + 当月受理量 × 你在当月的先后位置。之后模拟未来每个月的决定量，累计处理量首次超过你的排队位置的那个月，就是你拿到决定的月份。每次估算跑 20,000 条路径。</p>
+      <p data-i18n="d.how.p1">移民局公开数据只有月度汇总，没有逐笔记录。这里用的是排队论：<b>你前面还排着多少人，移民局每月能处理多少</b>。递交时排在你前面的人数 = 上月末在办量 + 当月新增申请量 × 你在当月的先后位置。2026 年 8 月的超额新增申请假设在 8 月 24—30 日逐步进入；逐日分布没有公开数据，这只是情景假设。之后模拟未来每个月的决定量，累计处理量首次超过你的排队位置的那个月，就是你拿到决定的月份。每次估算跑 20,000 条路径。</p>
       <h3 data-i18n="d.how.h2">具体到「几月几日」是怎么来的</h3>
       <p data-i18n="d.how.p2">模型的原生分辨率是<b>月</b>——公开数据只有月度汇总，没有更细的。日期是清队那个月内部按工作日插值出来的参考点，不是预约时间。把它当作 <b>±2 周</b> 的锚点来读；要做实际安排，请用「最慢」那一列。</p>
       <h3 data-i18n="d.how.h3">产能怎么模拟</h3>
@@ -533,7 +535,7 @@ footer{padding-top:24px;border-top:.5px solid var(--sep);font-size:12px;color:va
         <li data-i18n="d.how.l6"><b>恢复较慢</b>：先持续若干个月低产能，再按历史估计恢复。</li>
         <li data-i18n="d.how.l7"><b>最可能</b>：混合上述两种路径，较慢情景默认权重 35%，属于可调假设。</li>
       </ul>
-      <p class="hint" data-i18n="d.how.codes">数据来源：移民局 R1（决定量）、R7（受理量）、R8（在办量），已按中国国籍筛选。</p>
+      <p class="hint" data-i18n="d.how.codes">数据来源：移民局 R1（决定量）、R7（新增申请量）、R8（在办量），已按中国国籍筛选。</p>
     </div>
   </details>
 
@@ -549,7 +551,7 @@ footer{padding-top:24px;border-top:.5px solid var(--sep);font-size:12px;color:va
       <h3 data-i18n="d.limits.h4" id="limits-scope-h">口径提醒</h3>
       <p data-i18n="d.limits.scope" id="limits-scope-p">本次 R1、R7、R8 均筛选同一 SMC Skilled Residence 子类别。CSV 不含国籍及主副申请人筛选信息：中国籍由下载条件及历史对照支持，计数是否只含主申请人无法从文件独立确认。</p>
       <h3 data-i18n="d.limits.h5">递交日期越靠后，结果越依赖外推</h3>
-      <p data-i18n="d.limits.p4" id="limits-extrap">未来受理量逐步回归新政前水平、产能从低谷恢复，均属于情景假设。新政后目前只有两个月数据，无法验证回落速度或长期产能。递交日期越远，结果越依赖这些假设；最短审核耗时可在「微调假设」中调整。</p>
+      <p data-i18n="d.limits.p4" id="limits-extrap">未来新增申请量逐步回归新政前水平、产能从低谷恢复，均属于情景假设。目前新政后的月度数据仍然有限，无法验证回落速度或长期产能。递交日期越远，结果越依赖这些假设；最短审核耗时可在「微调假设」中调整。</p>
       <h3 data-i18n="d.limits.h6">数据本身</h3>
       <p id="limits-data" data-i18n-fmt="d.limits.p5">数据覆盖至 — ；新数据公布后需要重新估参。</p>
       <p id="limits-flow"></p>
@@ -558,7 +560,7 @@ footer{padding-top:24px;border-top:.5px solid var(--sep);font-size:12px;color:va
 </section>
 
 <footer data-i18n="footer.text">
-  数据来源：新西兰移民局公开月度统计 R1（决定量）、R7（受理量）、R8（在办量），已按中国国籍筛选。<br>
+  数据来源：新西兰移民局公开月度统计 R1（决定量）、R7（新增申请量）、R8（在办量），已按中国国籍筛选。<br>
   本工具给出的是概率区间，不是承诺，也不构成移民或法律建议。个人案件的实际处理时间受材料完整度、补件、体检、背景核查等多种因素影响。
 </footer>
 
@@ -577,7 +579,7 @@ const DATASETS = {
         zh: "中国",
         en: "China"
       },
-      updatedTo: "2026-09",
+      updatedTo: "2026-10",
       firstMonth: "2023-11"
     },
     series: {
@@ -616,34 +618,35 @@ const DATASETS = {
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
-      dec: [6,27,6,18,21,48,12,21,51,87,30,78,33,27,21,156,171,150,219,111,102,90,27,42,108,174,15,201,249,204,294,354,162,204,84],
-      approved: [0,27,6,12,18,42,12,18,48,84,24,66,30,27,15,153,171,144,216,102,102,84,18,30,96,156,15,186,246,201,294,348,150,201,78],
-      declined: [6,0,0,6,3,6,0,3,3,3,6,12,3,0,6,3,0,6,3,9,0,6,9,12,12,18,0,15,3,3,0,6,12,3,6],
-      acc: [45,30,30,60,27,51,42,48,30,57,129,24,81,99,90,120,129,111,135,114,135,219,171,168,168,171,153,177,189,216,222,192,210,1041,792],
-      oh: [99,99,123,156,165,165,192,216,195,168,261,210,255,330,396,360,321,288,186,189,216,345,345,624,669,675,813,792,789,723,720,510,549,1176,2010]
+      dec: [6,27,6,18,21,48,12,21,51,87,30,78,33,27,21,156,171,150,219,111,102,90,27,42,108,174,15,201,249,204,294,354,162,204,84,150],
+      approved: [0,27,6,12,18,42,12,18,48,84,24,66,30,27,15,153,171,144,216,102,102,84,18,30,96,156,15,186,246,201,294,348,150,201,78,135],
+      declined: [6,0,0,6,3,6,0,3,3,3,6,12,3,0,6,3,0,6,3,9,0,6,9,12,12,18,0,15,3,3,0,6,12,3,6,15],
+      acc: [45,30,30,60,27,51,42,48,30,57,129,24,81,99,90,120,129,111,135,114,135,216,171,168,168,171,153,177,189,216,222,195,210,1044,795,426],
+      oh: [99,99,123,156,165,165,192,216,195,168,261,210,255,330,396,360,321,288,186,189,216,345,345,624,669,675,813,792,789,723,720,510,549,1176,2010,2370]
     },
     quality: {
-      stockFlowResidual: 126
+      stockFlowResidual: 84
     },
     params: {
-      mu: 240.0,
-      sd_mu: 58.28,
-      pool: [1.1209,0.9161,0.8036,1.3376,0.9161,0.9161,1.476,0.3159,1.062,0.9647,0.7506,1.0817,1.5898,0.7275,1.0213],
-      accPool: [177,189,216,222,192,210],
+      mu: 172.0,
+      sd_mu: 16.37,
+      pool: [0.3311,0.9565,1.1703,0.9565,0.8391,1.3965,0.9565,0.9565,0.9565,1.5411,0.3298,1.1088,1.0072,0.7837,1.1294,1.6598,0.7596,1.2045,0.9565],
+      accPool: [177,189,216,222,195,210],
       arrivals: {
         mode: "mean-reversion",
-        baseline: 201.0,
-        latest: 792.0,
-        asOf: "2026-09",
+        baseline: 201.5,
+        latest: 426.0,
+        asOf: "2026-10",
         baselineFrom: "2026-02",
         baselineTo: "2026-07",
         halfLifeMonths: 3
       },
-      initialDisrupted: true,
-      p_enter: 0.0625,
-      p_exit: 0.5,
+      initialDisrupted: false,
+      p_enter: 0.0606,
+      p_exit: 0.6667,
       lo: 0.324,
       seas: {
         "1": 0.25,
@@ -666,11 +669,11 @@ const DATASETS = {
       "2026-08": {
         day: 24,
         baseline: 210,
-        spreadDays: 2
+        spreadDays: 7
       }
     },
     shock: {
-      fromMonth: "2026-10",
+      fromMonth: "2026-11",
       defaultP: 0.35,
       defaultDur: 2
     }
@@ -1503,14 +1506,14 @@ const I18N_ZH={
   "group.compare":"早交晚交差多少","group.about":"关于这个估算",
   "history.title":"最近 6 个月的实际趋势",
   "history.period":"中国籍 SMC，{from}至{to}实际统计",
-  "history.acc":"受理量","history.dec":"决定量（批准＋拒绝）",
-  "history.latest.acc":"最新月受理","history.latest.dec":"最新月决定","history.latest.oh":"月末在办",
+  "history.acc":"新增申请量","history.dec":"决定量（批准＋拒绝）",
+  "history.latest.acc":"最新月新增申请","history.latest.dec":"最新月决定","history.latest.oh":"月末在办",
   "history.change":"较上月 {pct}",
-  "history.flow.title":"每月受理与决定量","history.stock.title":"月末在办量",
-  "history.flow.detail":"{month}：受理 {acc}，决定 {dec}（批准 {approved}，拒绝 {declined}）。",
+  "history.flow.title":"每月新增申请与决定量","history.stock.title":"月末在办量",
+  "history.flow.detail":"{month}：新增申请 {acc}，决定 {dec}（批准 {approved}，拒绝 {declined}）。",
   "history.stock.detail":"{month}：月末在办 {oh}。",
-  "history.baseline":"虚线：{from}至{to}平均受理量 {n}。",
-  "history.foot":"中国籍 SMC 汇总计数。点击、悬停或用键盘选中月份可查看数值。决定量包含批准与拒绝；在办量为实际月末快照，三表存在口径差额，不能由受理减决定直接累加推算。",
+  "history.baseline":"虚线：{from}至{to}平均新增申请量 {n}。",
+  "history.foot":"中国籍 SMC 汇总计数，新增申请指已正式受理的申请。点击、悬停或用键盘选中月份可查看数值。决定量包含批准与拒绝；在办量为实际月末快照，三表存在口径差额，不能由新增申请减决定直接累加推算。",
   "scen.group":"情景选择",
   "prob.gt99":">99%","prob.lt1":"<1%","approx.prefix":"约",
   "sticky.label":"最可能",
@@ -1520,7 +1523,7 @@ const I18N_ZH={
   "input.label":"你交上申请的日期",
   "input.hint":"↳ 指你正式提交居留申请那天，不是递交 EOI，也不是收到 ITA 的日子",
   "notice.scope":"仅适用于中国籍申请人",
-  "notice.updated":"数据更新到 {date}，移民局通常每月中旬公布上月数据",
+  "notice.updated":"数据截至 {date}",
   "answer.cap":"最可能在这天有结果",
   "answer.range":"80% 模拟结果落在以下时间区间",
   "answer.conservative":"↳ 这个估算偏保守，实际往往会早一点",
@@ -1540,14 +1543,14 @@ const I18N_ZH={
   "d.adjust.title":"微调假设",
   "d.adjust.p":"恢复较慢情景的权重","d.adjust.dur":"较慢情景先持续低产能多久",
   "d.adjust.mu":"恢复后的正常月产能","d.adjust.min":"最快也要审这么久",
-  "d.adjust.half":"超额受理量减半需要多久",
-  "d.adjust.arrivalNote":"受理量从最近的 {latest} 逐步回归历史月均 {baseline}；超额部分每 {half} 个月减半。该假设下，第 1、3 个未来月的均值约为 {next}、{third}，并叠加历史波动。此速度是情景假设，未由新政后两个月的数据验证。",
+  "d.adjust.half":"超额新增申请量减半需要多久",
+  "d.adjust.arrivalNote":"新增申请量从最近的 {latest} 逐步回归历史月均 {baseline}；超额部分每 {half} 个月减半。该假设下，第 1、3 个未来月的均值约为 {next}、{third}，并叠加历史波动。此速度是情景假设，未由有限的新政后数据验证。",
   "d.adjust.capacityNote":"最近一个月实际决定量为 {actual}；{normal} 是正常月份产能估计，并非每月固定值。模拟继承最近的低产能状态；基准路径中，低产能状态每月约有 {recovery}% 的机会恢复，来自少量历史记录，恢复时间仍不确定。",
   "d.adjust.cal.b":"按历史偏差修正","d.adjust.cal.tag":"（按回测分位数调整）",
   "d.adjust.cal.note":"↳ 过去的验证显示这个模型总是估得偏慢。勾上就按这个规律往前调。",
   "d.adjust.reset":"恢复默认设定",
   "d.how.title":"这个日期是怎么算出来的",
-  "d.how.h1":"基本思路","d.how.p1":"移民局公开数据只有月度汇总，没有逐笔记录。这里用的是排队论：<b>你前面还排着多少人，移民局每月能处理多少</b>。递交时排在你前面的人数 = 上月末在办量 + 当月受理量 × 你在当月的先后位置。之后模拟未来每个月的决定量，累计处理量首次超过你的排队位置的那个月，就是你拿到决定的月份。每次估算跑 20,000 条路径。",
+  "d.how.h1":"基本思路","d.how.p1":"移民局公开数据只有月度汇总，没有逐笔记录。这里用的是排队论：<b>你前面还排着多少人，移民局每月能处理多少</b>。递交时排在你前面的人数 = 上月末在办量 + 当月新增申请量 × 你在当月的先后位置。2026 年 8 月的超额新增申请假设在 8 月 24—30 日逐步进入；逐日分布没有公开数据，这只是情景假设。之后模拟未来每个月的决定量，累计处理量首次超过你的排队位置的那个月，就是你拿到决定的月份。每次估算跑 20,000 条路径。",
   "d.how.h2":"具体到「几月几日」是怎么来的","d.how.p2":"模型的原生分辨率是<b>月</b>——公开数据只有月度汇总，没有更细的。日期是清队那个月内部按工作日插值出来的参考点，不是预约时间。把它当作 <b>±2 周</b> 的锚点来读；要做实际安排，可参考区间中「较晚」的一端，但仍可能超出这个区间。",
   "d.how.h3":"产能怎么模拟",
   "d.how.l1":"正常产能取近期 3 个非中断月的季节调整值。最近实际状态作为模拟起点，低产能可能延续，也可能逐步恢复；不会把低谷产能永久外推。",
@@ -1558,17 +1561,17 @@ const I18N_ZH={
   "d.how.l5":"<b>逐步恢复</b>：从最近实际产能状态出发，按历史估计恢复，也保留再次放缓的风险。",
   "d.how.l6":"<b>恢复较慢</b>：先持续若干个月低产能，再按历史估计恢复。",
   "d.how.l7":"<b>最可能</b>：混合上述两种路径，较慢情景默认权重 35%，属于可调假设，不是从新政后两个月样本估出的发生概率。",
-  "d.how.codes":"数据来源：移民局 R1（决定量）、R7（受理量）、R8（在办量），已按中国国籍筛选。",
+  "d.how.codes":"数据来源：移民局 R1（决定量）、R7（新增申请量）、R8（在办量），已按中国国籍筛选。",
   "d.limits.title":"这个估算有哪些做不到的",
   "d.limits.h1":"历史回测中预测偏慢","d.limits.p1":"过去的验证显示，实际落点比预测偏早——原因可辨识：移民局产能有几次在 2–4 个月内近乎翻倍，任何只看历史数据的模型都预判不了这种跃升。所以真实落点更可能靠近区间的偏早一端。",
   "d.limits.h2":"假设先进先出","d.limits.p2":"移民局是否严格按递交顺序处理未知，也可能按 EOI 分数或案件复杂度调整顺序。排队位置的估算只部分覆盖了这个风险。",
   "d.limits.h3":"「在办」里有不消耗产能的案子","d.limits.p3":"在办量包含等待补件、体检的滞留案。这些案子占着队列但不消耗当期处理产能，所以对材料齐全的申请人来说，真实排在前面的人可能少于账面值——这是一个方向明确的乐观因素。",
   "d.limits.scope":"本次 R1、R7、R8 均筛选同一 SMC Skilled Residence 子类别。CSV 不含国籍及主副申请人筛选信息：中国籍由下载条件及历史对照支持，计数是否只含主申请人无法从文件独立确认。",
   "d.limits.h4":"口径提醒",
-  "d.limits.h5":"递交日期越靠后，结果越依赖外推","d.limits.p4":"未来受理量逐步回归新政前水平、产能从低谷恢复，均属于情景假设。新政后目前只有两个月数据，无法验证回落速度或长期产能。递交日期越远，结果越依赖这些假设；最短审核耗时可在「微调假设」中调整。",
+  "d.limits.h5":"递交日期越靠后，结果越依赖外推","d.limits.p4":"未来新增申请量逐步回归新政前水平、产能从低谷恢复，均属于情景假设。目前新政后的月度数据仍然有限，无法验证回落速度或长期产能。递交日期越远，结果越依赖这些假设；最短审核耗时可在「微调假设」中调整。",
   "d.limits.h6":"数据本身","d.limits.p5":"数据覆盖至 {updated}；新数据公布后需要重新估参。",
-  "d.limits.flow":"最新月 R8 在办量与「上月在办 + 受理 − 决定」相差 {residual}，超过随机取整的量级。官方 R8 报表可包含尚未正式受理的递交记录；这可能造成三表不闭合，但差额的具体构成仍无法确认。未强行修正任何实际数据。",
-  "footer.text":"数据来源：新西兰移民局公开月度统计 R1（决定量）、R7（受理量）、R8（在办量），已按中国国籍筛选。<br>本工具给出的是概率区间，不是承诺，也不构成移民或法律建议。个人案件的实际处理时间受材料完整度、补件、体检、背景核查等多种因素影响。",
+  "d.limits.flow":"最新月 R8 在办量与「上月在办 + 新增申请 − 决定」相差 {residual}，超过随机取整的量级。官方 R8 报表可包含尚未正式受理的递交记录；这可能造成三表不闭合，但差额的具体构成仍无法确认。未强行修正任何实际数据。",
+  "footer.text":"数据来源：新西兰移民局公开月度统计 R1（决定量）、R7（新增申请量）、R8（在办量），已按中国国籍筛选。<br>本工具给出的是概率区间，不是承诺，也不构成移民或法律建议。个人案件的实际处理时间受材料完整度、补件、体检、背景核查等多种因素影响。",
   "err.tooEarly":"这个日期早于可用数据（最早支持 {min}）。",
   "err.empty":"请先选择正式递交居留申请的日期。",
   "err.tooLate":"递交日期超出本工具支持的范围（最晚 {max}）。",
@@ -1580,7 +1583,7 @@ const I18N_ZH={
   "done.banner":"按模型口径，这个递交时点前面的 {n} 件在 {date} 前后处理完——属于已经出结果的批次，下面的模拟不适用。",
   "done.wait":"据历史实际决定量回推，等待约 {n} 个月",
   "note.shock":"当前显示的是「恢复较慢」的条件情景：先持续低产能 {n} 个月，再按历史估计恢复。",
-  "note.extrapolate":"递交日期距数据截止已超过半年，积压演变依赖受理量回落与产能恢复的假设。请当作条件结论读。",
+  "note.extrapolate":"递交日期距数据截止已超过半年，积压演变依赖新增申请量回落与产能恢复的假设。请当作条件结论读。",
   "note.floor":"这个日期的排队时间已经短到被「最快也要审这么久」顶住了。模型只算排队，不含审核本身的固有耗时，建议把这个值调到 2–3 个月再看。",
   "tl.fastest":"较早参考 {date}","tl.slowest":"较晚参考 {date}","tl.today":"今天",
   "tl.tooltip":"到 {date} 为止，出结果的可能约 {pct}",
@@ -1618,7 +1621,7 @@ const I18N_EN={
   "input.label":"Residence application date",
   "input.hint":"Use the day you submitted your residence application, rather than your EOI or ITA date.",
   "notice.scope":"For Chinese nationals only",
-  "notice.updated":"Data through {date}. The previous month’s statistics are usually published around mid-month.",
+  "notice.updated":"Data through {date}",
   "answer.cap":"Central estimate for a decision","answer.range":"80% of simulated decisions fall in this range",
   "answer.conservative":"This estimate tends to be conservative; actual decisions may arrive earlier.",
   "answer.foot":"A decision includes approval or decline. This tool estimates <b>when you might hear back</b>; it does not estimate whether your application will succeed.",
@@ -1636,13 +1639,13 @@ const I18N_EN={
   "d.adjust.title":"Adjust assumptions","d.adjust.p":"Slower-recovery weight",
   "d.adjust.dur":"Initial low-capacity period","d.adjust.mu":"Normal capacity after recovery",
   "d.adjust.min":"Minimum processing time","d.adjust.half":"Months for excess acceptances to halve",
-  "d.adjust.arrivalNote":"Acceptances gradually return from {latest} to the historical monthly average of {baseline}; the excess halves every {half} months. Under this assumption, future months 1 and 3 average about {next} and {third}, with historical variation added. This is a scenario assumption, unverified by the two post-policy months.",
+  "d.adjust.arrivalNote":"Acceptances gradually return from {latest} to the historical monthly average of {baseline}; the excess halves every {half} months. Under this assumption, future months 1 and 3 average about {next} and {third}, with historical variation added. This is a scenario assumption, unverified by the limited post-policy data.",
   "d.adjust.capacityNote":"The latest month had {actual} actual decisions. {normal} estimates normal capacity; it is not fixed monthly output. Simulations start in the latest low-capacity state. In the baseline paths, that state has about a {recovery}% monthly recovery chance, estimated from limited history; recovery timing remains uncertain.",
   "d.adjust.cal.b":"Adjust for historical bias","d.adjust.cal.tag":" (backtest quantile adjustment)",
   "d.adjust.cal.note":"Past validation found later predictions than actual outcomes. Enable this to adjust dates earlier using that pattern.",
   "d.adjust.reset":"Restore default assumptions",
   "d.how.title":"How is the date estimated?","d.how.h1":"The basic idea",
-  "d.how.p1":"The published data is monthly, without individual application records. The queue model combines <b>applications ahead of you and monthly processing capacity</b>. Initial queue position is the previous month’s on-hand count plus a share of current-month acceptances based on your submission date. The decision month is when simulated cumulative processing reaches that position. Each estimate uses 20,000 paths.",
+  "d.how.p1":"The published data is monthly, without individual application records. The queue model combines <b>applications ahead of you and monthly processing capacity</b>. Initial queue position is the previous month’s on-hand count plus a share of current-month acceptances based on your submission date. For August 2026, the excess is assumed to arrive gradually from August 24 to 30. Daily data is not publicly available, so this is a scenario assumption. The decision month is when simulated cumulative processing reaches that position. Each estimate uses 20,000 paths.",
   "d.how.h2":"Why show a specific day?",
   "d.how.p2":"The model’s underlying resolution is <b>monthly</b>. A day is interpolated over working days in the estimated decision month. Treat it as a reference point with about <b>±2 weeks</b> of precision. The later end may help with planning, but a decision can still fall outside the range.",
   "d.how.h3":"How capacity is simulated",
@@ -1653,7 +1656,7 @@ const I18N_EN={
   "d.how.h4":"How the scenarios differ",
   "d.how.l5":"<b>Recovery:</b> starts from the latest observed state and follows historical recovery patterns, retaining the risk of further slowdowns.",
   "d.how.l6":"<b>Slower recovery:</b> adds several low-capacity months before following historical recovery patterns.",
-  "d.how.l7":"<b>Central:</b> combines the two paths. The default 35% slower-recovery weight is an adjustable assumption, not an observed probability from the two post-policy months.",
+  "d.how.l7":"<b>Central:</b> combines the two paths. The default 35% slower-recovery weight is an adjustable assumption, not an observed probability from the limited post-policy data.",
   "d.how.codes":"Sources: INZ R1 (decisions), R7 (acceptances) and R8 (on hand), filtered for Chinese nationals.",
   "d.limits.title":"What this estimate cannot tell you","d.limits.h1":"Predictions have been late in backtests",
   "d.limits.p1":"Past validation found earlier actual outcomes than predicted. Capacity nearly doubled within 2–4 months on several occasions, jumps a history-only model could not anticipate. This has tended to move actual outcomes toward the earlier end of the range.",
@@ -1664,7 +1667,7 @@ const I18N_EN={
   "d.limits.p3":"On-hand counts include cases awaiting documents or medical checks. These occupy the recorded queue without using current processing capacity. Complete applications may therefore have fewer active cases ahead than the headline count suggests.",
   "d.limits.scope":"All three reports use the same SMC Skilled Residence substream. The CSV files omit nationality and principal/secondary-applicant filter details. Chinese-national scope is supported by download settings and historical comparisons; principal-applicant-only counting cannot be independently confirmed from the files.",
   "d.limits.h5":"Later submission dates rely more on extrapolation",
-  "d.limits.p4":"The return of acceptances toward pre-policy levels and recovery from low capacity are scenario assumptions. Two post-policy months cannot validate the decline rate or long-run capacity. Later dates rely more on these assumptions. Minimum processing time is adjustable above.",
+  "d.limits.p4":"The return of acceptances toward pre-policy levels and recovery from low capacity are scenario assumptions. The limited post-policy data cannot validate the decline rate or long-run capacity. Later dates rely more on these assumptions. Minimum processing time is adjustable above.",
   "d.limits.h6":"The data itself","d.limits.p5":"Data runs through {updated}. Parameters need updating when new statistics are published.",
   "d.limits.flow":"The latest R8 on-hand count differs by {residual} from the previous on-hand count plus acceptances minus decisions, beyond random-rounding scale. R8 may include submissions not yet formally accepted. This could explain part of the mismatch, but its exact composition is unconfirmed. Actual figures have not been forced to reconcile.",
   "footer.text":"Sources: Immigration New Zealand’s published monthly R1 (decisions), R7 (acceptances) and R8 (on-hand) statistics, filtered for Chinese nationals.<br>This tool gives probability ranges, not commitments or immigration/legal advice. Individual timing depends on documents, further information, medical checks, background checks and other case-specific factors.",

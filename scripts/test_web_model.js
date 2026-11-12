@@ -9,7 +9,7 @@ new vm.Script(html.match(/<script>([\s\S]*?)<\/script>/)[1]);
 const start = html.indexOf('/* DATA:START');
 const end = html.indexOf('/* ---------- 状态 ---------- */');
 const code = html.slice(start, end) + '\n' + html.match(/function KSTR\(k\)\{[^\n]*\}/)[0] + `
-globalThis.M = {DATASETS, ctxFor, plan, simulate, sortAsc, qt, estQueue, DN,
+globalThis.M = {DATASETS, ctxFor, plan, simulate, sortAsc, qt, estQueue, DN, accArrived,
   acceptanceMean: typeof acceptanceMean === 'function' ? acceptanceMean : null,
   acceptedAt: typeof acceptedAt === 'function' ? acceptedAt : null};`;
 const sandbox = {Intl, Math, Date, Int32Array};
@@ -19,27 +19,33 @@ const M = sandbox.M;
 assert.equal(typeof M.acceptanceMean, 'function', '网页必须采用显式的受理量逐步回落情景');
 assert.equal(typeof M.acceptedAt, 'function');
 const ds = M.DATASETS.CN, ctx = M.ctxFor('CN');
-assert.equal(ds.meta.updatedTo, '2026-09');
-assert.equal(ds.series.dec.at(-1), 84);
-assert.equal(ds.series.acc.at(-1), 792);
-assert.equal(ds.series.oh.at(-1), 2010);
-assert.equal(ds.params.mu, 240);
-assert.equal(ds.params.initialDisrupted, true);
-assert.equal(ds.params.arrivals.baseline, 201);
-assert.equal(M.acceptanceMean(ds, 0, 3), 792);
-assert.equal(M.acceptanceMean(ds, 3, 3), 496.5);
-assert.equal(M.acceptanceMean(ds, 6, 6), 496.5);
-assert.equal(M.acceptedAt(ds, ctx, ctx.LASTK + 3, 201, 3), 496.5);
+assert.equal(ds.meta.updatedTo, '2026-10');
+assert.equal(ds.series.dec.at(-1), 150);
+assert.equal(ds.series.approved.at(-1), 135);
+assert.equal(ds.series.declined.at(-1), 15);
+assert.equal(ds.series.acc.at(-1), 426);
+assert.equal(ds.series.acc.at(-2), 795, '保留本次重下文件中的9月受理量');
+assert.equal(ds.series.oh.at(-1), 2370);
+assert.equal(ds.quality.stockFlowResidual, 84);
+assert.equal(ds.params.mu, 172);
+assert.equal(ds.params.initialDisrupted, false);
+assert.equal(ds.params.arrivals.baseline, 201.5);
+assert.equal(M.acceptanceMean(ds, 0, 3), 426);
+assert.equal(M.acceptanceMean(ds, 3, 3), 313.75);
+assert.equal(M.acceptanceMean(ds, 6, 6), 313.75);
+assert.equal(M.acceptedAt(ds, ctx, ctx.LASTK + 3, 201.5, 3), 313.75);
 assert.ok(M.acceptanceMean(ds, 3, 6) > M.acceptanceMean(ds, 3, 3));
 
 const future = M.plan(ds, ctx, '2027-03-15');
-const fast = M.estQueue(ds, ctx, 0.35, 2, 240, future, 1);
-const slow = M.estQueue(ds, ctx, 0.35, 2, 240, future, 6);
+const fast = M.estQueue(ds, ctx, 0.35, 2, ds.params.mu, future, 1);
+const slow = M.estQueue(ds, ctx, 0.35, 2, ds.params.mu, future, 6);
 assert.ok(slow > fast, '受理量回落更慢时，后续递交者前面的积压必须增加');
 
 const synthetic = JSON.parse(JSON.stringify(ds));
-Object.assign(synthetic.params, {pool:[1,1,1,1,1,1], sd_mu:0, qsd:0, p_enter:0, p_exit:0, lo:0.3});
-const options = {mode:'past', queue:720, joinKey:ctx.START, subDay:M.DN(2026,10,1),
+// 单独检验低产能恢复，固定季节因子，避免每月更新后碰到1月改变测试总产能。
+Object.assign(synthetic.params, {pool:[1,1,1,1,1,1], sd_mu:0, qsd:0, p_enter:0, p_exit:0, lo:0.3,
+  initialDisrupted:true, seas:{}});
+const options = {mode:'past', queue:720, joinKey:ctx.START, subDay:M.DN(2026,11,1),
   shockP:0, shockDur:2, mu:240, minService:0, nPaths:20, seed:99, H:3};
 assert.ok(Array.from(M.simulate(synthetic, ctx, options)).every(d => d === 999999),
   '低产能状态不能在数据截止月后自动清零');
@@ -47,18 +53,22 @@ synthetic.params.p_exit = 1;
 assert.ok(Array.from(M.simulate(synthetic, ctx, options)).every(d => d < 999999),
   '暂时低产能应能恢复正常，而非永久保持低产能');
 
-const early = M.plan(ds, ctx, '2026-08-22');
-const late = M.plan(ds, ctx, '2026-08-26');
-assert.ok(late.queue - early.queue > 800, '8/24 政策日拆分必须保留');
+assert.equal(ds.policy['2026-08'].spreadDays, 7);
+const augKey=2026*12+7, aug=ds.series.acc[ds.series.months.indexOf('2026-08')];
+const arrivals=Array.from({length:8},(_,i)=>M.accArrived(ds,augKey,(23+i)/31,aug));
+const daily=210/31+(aug-210)/7;
+for(let i=1;i<arrivals.length;i++)assert.ok(Math.abs(arrivals[i]-arrivals[i-1]-daily)<1e-8);
+assert.ok(Math.abs(M.accArrived(ds,augKey,1,aug)-aug)<1e-8,'月末累计应等于8月原始总量');
 assert.ok(M.plan(ds, ctx, '2023-12-01').mode);
 assert.ok(M.plan(ds, ctx, '2028-02-29').mode);
-assert.ok(M.plan(ds, ctx, '2028-03-01').err !== undefined);
-for (const date of ['2026-09-15','2026-10-14','2027-03-15']) {
+assert.ok(M.plan(ds, ctx, '2028-03-31').mode);
+assert.ok(M.plan(ds, ctx, '2028-04-01').err !== undefined);
+for (const date of ['2026-09-15','2026-10-15','2026-11-13','2027-03-15']) {
   const pl = M.plan(ds, ctx, date);
-  const o = {...options, ...pl, shockP:0.35, nPaths:20000, H:54, halfLife:3};
+  const o = {...options, ...pl, mu:ds.params.mu, shockP:0.35, nPaths:20000, H:54, halfLife:3};
   const sorted = M.sortAsc(M.simulate(ds, ctx, o));
   const iso = n => n >= 999999 ? 'censored' : new Date(n * 86400000).toISOString().slice(0,10);
-  console.log(JSON.stringify({date, queue:pl.mode==='past'?pl.queue:M.estQueue(ds,ctx,0.35,2,240,pl,3),
+  console.log(JSON.stringify({date, queue:pl.mode==='past'?pl.queue:M.estQueue(ds,ctx,0.35,2,ds.params.mu,pl,3),
     p10:iso(M.qt(sorted,0.1)),p50:iso(M.qt(sorted,0.5)),p90:iso(M.qt(sorted,0.9))}));
 }
 console.log('PASS: webpage model, arrival-speed sensitivity, capacity recovery, policy split, date bounds.');
@@ -81,8 +91,9 @@ const document = {createElementNS(ns,tag){return element(tag);},getElementById(i
 const uiSandbox = {Intl, Math, Date, Int32Array, window:{addEventListener(){}}, document};
 vm.createContext(uiSandbox);
 const script = html.match(/<script>([\s\S]*?)<\/script>/)[1].replace(/\ninit\(\);\n/, `
-Object.assign(STR.zh,I18N_ZH);
+Object.assign(STR.zh,I18N_ZH); Object.assign(STR.en,I18N_EN);
 globalThis.UI = {S, bindEvents, opts, ctxFor, plan, DATASETS,
+  updateDataLabels, setTestLang(lang) {LANG=lang;},
   historyRows:typeof historyRows==='function'?historyRows:null,
   renderHistory:typeof renderHistory==='function'?renderHistory:null,
   setSchedule(fn) {schedule=fn;}};
@@ -100,9 +111,9 @@ assert.equal(UI.opts(uiCtx, UI.plan(UI.DATASETS.CN,uiCtx,'2027-03-15'),20).halfL
 elements.get('s-mu').events.input({target:{value:'300'}});
 elements.get('reset').events.click();
 assert.equal(UI.S.halfLife, 3);
-assert.equal(UI.S.mu, 240);
+assert.equal(UI.S.mu, 172);
 assert.equal(elements.get('s-half').value, 3);
-assert.equal(elements.get('s-mu').value, 240);
+assert.equal(elements.get('s-mu').value, 172);
 console.log('PASS: real input callbacks update simulation options; reset restores generated defaults.');
 
 assert.equal(typeof UI.historyRows,'function','需要最新六个月实际数据图表');
@@ -112,12 +123,13 @@ assert.ok(html.indexOf('id="s-history"')<html.indexOf('id="s-explainer"'),
   '历史图必须放在“这个数是怎么来的”之前');
 const history = UI.historyRows(UI.DATASETS.CN);
 assert.equal(history.length,6);
-assert.equal(history[0].month,'2026-04');
-assert.equal(history[5].month,'2026-09');
-assert.equal(history[5].approved,78);
-assert.equal(history[5].declined,6);
-assert.equal(history[5].oh,2010);
-assert.equal(history[5].dec,84);
+assert.equal(history[0].month,'2026-05');
+assert.equal(history[5].month,'2026-10');
+assert.equal(history[5].approved,135);
+assert.equal(history[5].declined,15);
+assert.equal(history[5].acc,426);
+assert.equal(history[5].oh,2370);
+assert.equal(history[5].dec,150);
 const snapshot=JSON.stringify(history);
 UI.S.halfLife=12;UI.S.mu=300;
 assert.equal(JSON.stringify(UI.historyRows(UI.DATASETS.CN)),snapshot,
@@ -135,7 +147,19 @@ for(const width of [340,740]){
   assert.equal(elements.get('history-stock').attrs['data-axis-min'],'0');
   assert.ok(!JSON.stringify([...flow,...stock].map(e=>e.attrs)).includes('NaN'));
   flow.filter(e=>e.attrs.role==='button').at(-1).events.click({});
-  assert.match(elements.get('history-flow-detail').textContent,/批准.*78/);
-  assert.match(elements.get('history-flow-detail').textContent,/拒绝.*6/);
+  assert.match(elements.get('history-flow-detail').textContent,/批准.*135/);
+  assert.match(elements.get('history-flow-detail').textContent,/拒绝.*15/);
 }
 console.log('PASS: chart placement, six actual months, decision breakdown, responsive SVGs and interaction.');
+
+assert.ok(html.indexOf('id="notice-updated"') < html.indexOf('id="s-input"'), '数据截止月份应显示在页面顶部');
+UI.updateDataLabels();
+assert.match(elements.get('notice-updated').textContent, /2026.*10/);
+const originalMonth=UI.DATASETS.CN.meta.updatedTo;
+UI.DATASETS.CN.meta.updatedTo='2026-11';
+UI.updateDataLabels();
+assert.match(elements.get('notice-updated').textContent, /2026.*11/);
+UI.DATASETS.CN.meta.updatedTo=originalMonth;
+UI.setTestLang('en'); UI.updateDataLabels();
+assert.match(elements.get('notice-updated').textContent, /October 2026/);
+console.log('PASS: prominent data date follows the dataset and language.');

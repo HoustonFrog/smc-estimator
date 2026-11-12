@@ -73,6 +73,15 @@ class DataLoadingTests(unittest.TestCase):
 
 
 class ScenarioTests(unittest.TestCase):
+    def test_august_surge_spreads_over_seven_days_without_changing_monthly_total(self):
+        period = pd.Period('2026-08', 'M')
+        with patch.object(smc, 'ACC', pd.Series([1044], index=[period]), create=True):
+            self.assertEqual(smc.POLICY['2026-08']['spread'], 7)
+            daily = 210 / 31 + (1044 - 210) / 7
+            amounts = [smc.acc_arrived(period, (23 + i) / 31) for i in range(8)]
+            np.testing.assert_allclose(np.diff(amounts), daily)
+            self.assertAlmostEqual(smc.acc_arrived(period, 1), 1044)
+
     def test_latest_low_capacity_month_sets_initial_state(self):
         periods = pd.period_range("2025-01", "2026-09", freq="M")
         decisions = pd.Series([240 * smc.s_of(p) for p in periods], index=periods)

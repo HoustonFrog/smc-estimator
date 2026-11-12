@@ -2023,33 +2023,52 @@
 2026-08-31,"Parent","Approved",102
 2026-08-31,"Parent","Declined",3
 2026-08-31,"Parent Retirement","Approved",15
-2026-08-31,"Parent Retirement","Declined",3
-2026-08-31,"Partnership","Approved",90
+2026-08-31,"Parent Retirement","Declined",6
+2026-08-31,"Partnership","Approved",93
 2026-08-31,"Partnership","Declined",3
 2026-08-31,"Partnership Deferral Skilled","Approved",3
 2026-08-31,"Refugee Family Support Tiers","Approved",3
 2026-08-31,"SMC Skilled Residence","Approved",201
 2026-08-31,"SMC Skilled Residence","Declined",3
-2026-08-31,"Section 61","Approved",3
+2026-08-31,"Section 61","Approved",0
 2026-08-31,"Straight to Residence","Approved",60
-2026-08-31,"Straight to Residence","Declined",0
+2026-08-31,"Straight to Residence","Declined",3
 2026-09-30,"Dependant Child","Approved",48
-2026-09-30,"Dependant Child","Declined",3
-2026-09-30,"Green List","Approved",9
+2026-09-30,"Dependant Child","Declined",0
+2026-09-30,"Green List","Approved",6
 2026-09-30,"Green List","Declined",0
 2026-09-30,"Investor Category","Approved",18
-2026-09-30,"Investor Category","Declined",9
-2026-09-30,"Other","Approved",21
+2026-09-30,"Investor Category","Declined",6
+2026-09-30,"Other","Approved",18
 2026-09-30,"Parent","Approved",108
 2026-09-30,"Parent","Declined",6
 2026-09-30,"Parent Retirement","Approved",18
-2026-09-30,"Parent Retirement","Declined",6
-2026-09-30,"Partnership","Approved",75
-2026-09-30,"Partnership","Declined",6
+2026-09-30,"Parent Retirement","Declined",9
+2026-09-30,"Partnership","Approved",78
+2026-09-30,"Partnership","Declined",9
 2026-09-30,"Refugee Family Support Tiers","Approved",0
 2026-09-30,"SMC Skilled Residence","Approved",78
 2026-09-30,"SMC Skilled Residence","Declined",6
 2026-09-30,"Skilled Migrant","Declined",3
-2026-09-30,"Straight to Residence","Approved",36
+2026-09-30,"Straight to Residence","Approved",30
 2026-09-30,"Straight to Residence","Declined",6
-2026-09-30,"Transport Sector","Approved",0
+2026-09-30,"Transport Sector","Approved",3
+2026-10-31,"Care Workforce Sector","Approved",3
+2026-10-31,"Dependant Child","Approved",30
+2026-10-31,"Dependant Child","Declined",3
+2026-10-31,"Green List","Approved",9
+2026-10-31,"Investor Category","Approved",12
+2026-10-31,"Investor Category","Declined",6
+2026-10-31,"Other","Approved",21
+2026-10-31,"Parent","Approved",102
+2026-10-31,"Parent","Declined",6
+2026-10-31,"Parent Retirement","Approved",18
+2026-10-31,"Parent Retirement","Declined",9
+2026-10-31,"Partnership","Approved",81
+2026-10-31,"Partnership","Declined",6
+2026-10-31,"Partnership Deferral Skilled","Approved",0
+2026-10-31,"SMC Skilled Residence","Approved",135
+2026-10-31,"SMC Skilled Residence","Declined",15
+2026-10-31,"Straight to Residence","Approved",30
+2026-10-31,"Straight to Residence","Declined",3
+2026-10-31,"Transport Sector","Approved",3
