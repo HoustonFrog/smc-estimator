@@ -47,7 +47,7 @@
 2016-11-30,"Partnership",132
 2016-11-30,"Partnership Deferral Skilled",0
 2016-11-30,"Residence from Work",54
-2016-11-30,"Skilled Migrant",318
+2016-11-30,"Skilled Migrant",315
 2016-12-31,"Dependant Child",12
 2016-12-31,"Entrepreneur Category",54
 2016-12-31,"Investor Category",87
@@ -1132,7 +1132,7 @@
 2026-04-30,"Other",24
 2026-04-30,"Parent",99
 2026-04-30,"Parent Retirement",12
-2026-04-30,"Partnership",117
+2026-04-30,"Partnership",114
 2026-04-30,"Partnership Deferral Skilled",3
 2026-04-30,"Refugee Family Support Tiers",0
 2026-04-30,"SMC Skilled Residence",216
@@ -1145,7 +1145,7 @@
 2026-05-31,"Other",9
 2026-05-31,"Parent",96
 2026-05-31,"Parent Retirement",9
-2026-05-31,"Partnership",132
+2026-05-31,"Partnership",135
 2026-05-31,"Partnership Deferral Skilled",3
 2026-05-31,"Refugee Family Support Tiers",0
 2026-05-31,"SMC Skilled Residence",222
@@ -1158,21 +1158,21 @@
 2026-06-30,"Other",36
 2026-06-30,"Parent",117
 2026-06-30,"Parent Retirement",15
-2026-06-30,"Partnership",126
-2026-06-30,"SMC Skilled Residence",195
+2026-06-30,"Partnership",123
+2026-06-30,"SMC Skilled Residence",192
 2026-06-30,"Straight to Residence",78
 2026-06-30,"Transport Sector",3
 2026-07-31,"Care Workforce Sector",6
 2026-07-31,"Dependant Child",36
 2026-07-31,"Entrepreneur Category",0
-2026-07-31,"Green List",6
+2026-07-31,"Green List",9
 2026-07-31,"Investor Category",42
 2026-07-31,"Other",36
-2026-07-31,"Parent",87
+2026-07-31,"Parent",90
 2026-07-31,"Parent Retirement",24
-2026-07-31,"Partnership",141
-2026-07-31,"SMC Skilled Residence",210
-2026-07-31,"Straight to Residence",96
+2026-07-31,"Partnership",144
+2026-07-31,"SMC Skilled Residence",207
+2026-07-31,"Straight to Residence",99
 2026-07-31,"Transport Sector",3
 2026-08-31,"Care Workforce Sector",6
 2026-08-31,"Dependant Child",24
@@ -1182,25 +1182,39 @@
 2026-08-31,"Parent",99
 2026-08-31,"Parent Retirement",18
 2026-08-31,"Partnership",120
-2026-08-31,"SMC Skilled Residence",1044
+2026-08-31,"SMC Skilled Residence",1041
 2026-08-31,"Straight to Residence",96
 2026-09-30,"Care Workforce Sector",21
 2026-09-30,"Dependant Child",54
-2026-09-30,"Green List",3
+2026-09-30,"Green List",6
 2026-09-30,"Investor Category",51
 2026-09-30,"Other",33
 2026-09-30,"Parent",105
-2026-09-30,"Parent Retirement",9
-2026-09-30,"Partnership",132
+2026-09-30,"Parent Retirement",12
+2026-09-30,"Partnership",129
 2026-09-30,"SMC Skilled Residence",795
-2026-09-30,"Straight to Residence",120
+2026-09-30,"Straight to Residence",117
 2026-10-31,"Care Workforce Sector",21
 2026-10-31,"Dependant Child",27
-2026-10-31,"Green List",9
+2026-10-31,"Green List",6
 2026-10-31,"Investor Category",48
-2026-10-31,"Other",36
-2026-10-31,"Parent",57
-2026-10-31,"Parent Retirement",9
+2026-10-31,"Other",33
+2026-10-31,"Parent",87
+2026-10-31,"Parent Retirement",15
 2026-10-31,"Partnership",111
-2026-10-31,"SMC Skilled Residence",426
+2026-10-31,"Partnership Deferral Skilled",3
+2026-10-31,"SMC Skilled Residence",429
 2026-10-31,"Straight to Residence",66
+2026-11-30,"Care Workforce Sector",18
+2026-11-30,"Dependant Child",27
+2026-11-30,"Entrepreneur Category",3
+2026-11-30,"IPT Order",0
+2026-11-30,"Investor Category",30
+2026-11-30,"Other",15
+2026-11-30,"Parent",99
+2026-11-30,"Parent Retirement",0
+2026-11-30,"Partnership",120
+2026-11-30,"Refugee Family Support Tiers",3
+2026-11-30,"SMC Skilled Residence",360
+2026-11-30,"Section 61",3
+2026-11-30,"Straight to Residence",105

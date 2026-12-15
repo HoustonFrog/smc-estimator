@@ -19,21 +19,22 @@ const M = sandbox.M;
 assert.equal(typeof M.acceptanceMean, 'function', '网页必须采用显式的受理量逐步回落情景');
 assert.equal(typeof M.acceptedAt, 'function');
 const ds = M.DATASETS.CN, ctx = M.ctxFor('CN');
-assert.equal(ds.meta.updatedTo, '2026-10');
-assert.equal(ds.series.dec.at(-1), 150);
-assert.equal(ds.series.approved.at(-1), 135);
+assert.equal(ds.meta.updatedTo, '2026-11');
+assert.equal(ds.series.dec.at(-1), 156);
+assert.equal(ds.series.approved.at(-1), 141);
 assert.equal(ds.series.declined.at(-1), 15);
-assert.equal(ds.series.acc.at(-1), 426);
-assert.equal(ds.series.acc.at(-2), 795, '保留本次重下文件中的9月受理量');
-assert.equal(ds.series.oh.at(-1), 2370);
-assert.equal(ds.quality.stockFlowResidual, 84);
-assert.equal(ds.params.mu, 172);
+assert.equal(ds.series.acc.at(-1), 360);
+assert.equal(ds.series.acc.at(-2), 429, '10月环比基数采用同次导出');
+assert.equal(ds.series.dec.at(-2), 144, '10月决定量采用同次导出');
+assert.equal(ds.series.oh.at(-1), 2553);
+assert.equal(ds.quality.stockFlowResidual, -21);
+assert.equal(ds.params.mu, 166);
 assert.equal(ds.params.initialDisrupted, false);
-assert.equal(ds.params.arrivals.baseline, 201.5);
-assert.equal(M.acceptanceMean(ds, 0, 3), 426);
-assert.equal(M.acceptanceMean(ds, 3, 3), 313.75);
-assert.equal(M.acceptanceMean(ds, 6, 6), 313.75);
-assert.equal(M.acceptedAt(ds, ctx, ctx.LASTK + 3, 201.5, 3), 313.75);
+assert.equal(ds.params.arrivals.baseline, 200.5);
+assert.equal(M.acceptanceMean(ds, 0, 3), 360);
+assert.equal(M.acceptanceMean(ds, 3, 3), 280.25);
+assert.equal(M.acceptanceMean(ds, 6, 6), 280.25);
+assert.equal(M.acceptedAt(ds, ctx, ctx.LASTK + 3, 200.5, 3), 280.25);
 assert.ok(M.acceptanceMean(ds, 3, 6) > M.acceptanceMean(ds, 3, 3));
 
 const future = M.plan(ds, ctx, '2027-03-15');
@@ -61,8 +62,8 @@ for(let i=1;i<arrivals.length;i++)assert.ok(Math.abs(arrivals[i]-arrivals[i-1]-d
 assert.ok(Math.abs(M.accArrived(ds,augKey,1,aug)-aug)<1e-8,'月末累计应等于8月原始总量');
 assert.ok(M.plan(ds, ctx, '2023-12-01').mode);
 assert.ok(M.plan(ds, ctx, '2028-02-29').mode);
-assert.ok(M.plan(ds, ctx, '2028-03-31').mode);
-assert.ok(M.plan(ds, ctx, '2028-04-01').err !== undefined);
+assert.ok(M.plan(ds, ctx, '2028-04-30').mode);
+assert.ok(M.plan(ds, ctx, '2028-05-01').err !== undefined);
 for (const date of ['2026-09-15','2026-10-15','2026-11-13','2027-03-15']) {
   const pl = M.plan(ds, ctx, date);
   const o = {...options, ...pl, mu:ds.params.mu, shockP:0.35, nPaths:20000, H:54, halfLife:3};
@@ -111,9 +112,9 @@ assert.equal(UI.opts(uiCtx, UI.plan(UI.DATASETS.CN,uiCtx,'2027-03-15'),20).halfL
 elements.get('s-mu').events.input({target:{value:'300'}});
 elements.get('reset').events.click();
 assert.equal(UI.S.halfLife, 3);
-assert.equal(UI.S.mu, 172);
+assert.equal(UI.S.mu, 166);
 assert.equal(elements.get('s-half').value, 3);
-assert.equal(elements.get('s-mu').value, 172);
+assert.equal(elements.get('s-mu').value, 166);
 console.log('PASS: real input callbacks update simulation options; reset restores generated defaults.');
 
 assert.equal(typeof UI.historyRows,'function','需要最新六个月实际数据图表');
@@ -123,13 +124,13 @@ assert.ok(html.indexOf('id="s-history"')<html.indexOf('id="s-explainer"'),
   '历史图必须放在“这个数是怎么来的”之前');
 const history = UI.historyRows(UI.DATASETS.CN);
 assert.equal(history.length,6);
-assert.equal(history[0].month,'2026-05');
-assert.equal(history[5].month,'2026-10');
-assert.equal(history[5].approved,135);
+assert.equal(history[0].month,'2026-06');
+assert.equal(history[5].month,'2026-11');
+assert.equal(history[5].approved,141);
 assert.equal(history[5].declined,15);
-assert.equal(history[5].acc,426);
-assert.equal(history[5].oh,2370);
-assert.equal(history[5].dec,150);
+assert.equal(history[5].acc,360);
+assert.equal(history[5].oh,2553);
+assert.equal(history[5].dec,156);
 const snapshot=JSON.stringify(history);
 UI.S.halfLife=12;UI.S.mu=300;
 assert.equal(JSON.stringify(UI.historyRows(UI.DATASETS.CN)),snapshot,
@@ -147,19 +148,19 @@ for(const width of [340,740]){
   assert.equal(elements.get('history-stock').attrs['data-axis-min'],'0');
   assert.ok(!JSON.stringify([...flow,...stock].map(e=>e.attrs)).includes('NaN'));
   flow.filter(e=>e.attrs.role==='button').at(-1).events.click({});
-  assert.match(elements.get('history-flow-detail').textContent,/批准.*135/);
+  assert.match(elements.get('history-flow-detail').textContent,/批准.*141/);
   assert.match(elements.get('history-flow-detail').textContent,/拒绝.*15/);
 }
 console.log('PASS: chart placement, six actual months, decision breakdown, responsive SVGs and interaction.');
 
 assert.ok(html.indexOf('id="notice-updated"') < html.indexOf('id="s-input"'), '数据截止月份应显示在页面顶部');
 UI.updateDataLabels();
-assert.match(elements.get('notice-updated').textContent, /2026.*10/);
-const originalMonth=UI.DATASETS.CN.meta.updatedTo;
-UI.DATASETS.CN.meta.updatedTo='2026-11';
-UI.updateDataLabels();
 assert.match(elements.get('notice-updated').textContent, /2026.*11/);
+const originalMonth=UI.DATASETS.CN.meta.updatedTo;
+UI.DATASETS.CN.meta.updatedTo='2026-12';
+UI.updateDataLabels();
+assert.match(elements.get('notice-updated').textContent, /2026.*12/);
 UI.DATASETS.CN.meta.updatedTo=originalMonth;
 UI.setTestLang('en'); UI.updateDataLabels();
-assert.match(elements.get('notice-updated').textContent, /October 2026/);
+assert.match(elements.get('notice-updated').textContent, /November 2026/);
 console.log('PASS: prominent data date follows the dataset and language.');

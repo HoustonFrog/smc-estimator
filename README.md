@@ -10,24 +10,24 @@ monthly statistics — no build step, no framework, just `index.html`.
 
 ## Current version
 
-Data covers **October 2026**. The latest SMC counts are 426 accepted,
-150 decisions (135 approved and 15 declined), and 2,370 on hand. The
+Data covers **November 2026**. The latest SMC counts are 360 accepted,
+156 decisions (141 approved and 15 declined), and 2,553 on hand. The
 home page prominently displays the data cutoff month.
 
 - Six months of actual new applications, decisions, and month-end on-hand
   counts appear after the estimate.
 - Future acceptances are assumed to return toward the February–July 2026
-  mean of 201.5, with the excess halving every three months by default.
-- The latest normal-month processing capacity estimate is 172. The
+  mean of 200.5, with the excess halving every three months by default.
+- The latest normal-month processing capacity estimate is 166. The
   slower-recovery scenario has a 35% default weight.
 - August 2026 excess arrivals are assumed to spread over August 24–30,
   rather than two days. Daily arrivals are not published; this is an
   modelling assumption, not an observed daily distribution.
 
 All three reports select `SMC Skilled Residence`. The CSVs do not retain
-nationality or principal/secondary-applicant filter settings. The October
-stock-flow reconciliation has an unexplained difference of 84. See the
-[October data validation report](data/validation_2026-10.md) for source
+nationality or principal/secondary-applicant filter settings. The November
+stock-flow reconciliation has an unexplained difference of −21. See the
+[November data validation report](data/validation_2026-11.md) for source
 hashes, historical comparisons, scope limitations, and assumptions.
 
 ## Layout
@@ -39,6 +39,7 @@ data/
   README.md        download steps + a data-quality pitfall worth reading
   validation_2026-09.md  the September data audit
   validation_2026-10.md  the October data audit and assumptions
+  validation_2026-11.md  the November data audit and assumptions
 scripts/
   smc_model_v2.py    the estimation model (queueing + Markov-chain capacity)
   build_web_data.py  monthly update entry point — writes computed params

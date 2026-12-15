@@ -1,2074 +1,2092 @@
-"Date","Application Substream","Decision Type","Count"
-2016-07-31,"Adult Child","Approved",15
-2016-07-31,"Dependant Child","Approved",21
-2016-07-31,"Dependant Child","Declined",3
-2016-07-31,"Entrepreneur Category","Approved",69
-2016-07-31,"Entrepreneur Category","Declined",9
-2016-07-31,"Investor Category","Approved",66
-2016-07-31,"Investor Category","Declined",33
-2016-07-31,"Other","Approved",12
-2016-07-31,"Parent","Approved",441
-2016-07-31,"Parent","Declined",12
-2016-07-31,"Partnership","Approved",159
-2016-07-31,"Partnership","Declined",15
-2016-07-31,"Partnership Deferral Skilled","Approved",0
-2016-07-31,"Refugee Quota","Approved",3
-2016-07-31,"Residence from Work","Approved",30
-2016-07-31,"Sibling","Approved",135
-2016-07-31,"Sibling","Declined",12
-2016-07-31,"Skilled Migrant","Approved",186
-2016-07-31,"Skilled Migrant","Declined",39
-2016-08-31,"Adult Child","Approved",3
-2016-08-31,"Adult Child","Declined",3
-2016-08-31,"Dependant Child","Approved",27
-2016-08-31,"Entrepreneur Category","Approved",45
-2016-08-31,"Entrepreneur Category","Declined",12
-2016-08-31,"Investor Category","Approved",90
-2016-08-31,"Investor Category","Declined",66
-2016-08-31,"Other","Approved",9
-2016-08-31,"Parent","Approved",219
-2016-08-31,"Parent","Declined",18
-2016-08-31,"Parent Retirement","Declined",3
-2016-08-31,"Partnership","Approved",183
-2016-08-31,"Partnership","Declined",9
-2016-08-31,"Residence from Work","Approved",21
-2016-08-31,"Residence from Work","Declined",3
-2016-08-31,"Sibling","Approved",24
-2016-08-31,"Skilled Migrant","Approved",192
-2016-08-31,"Skilled Migrant","Declined",36
-2016-09-30,"Dependant Child","Approved",24
-2016-09-30,"Dependant Child","Declined",0
-2016-09-30,"Entrepreneur Category","Approved",51
-2016-09-30,"Entrepreneur Category","Declined",9
-2016-09-30,"Investor Category","Approved",120
-2016-09-30,"Investor Category","Declined",39
-2016-09-30,"Parent","Approved",168
-2016-09-30,"Parent","Declined",15
-2016-09-30,"Parent Retirement","Approved",0
-2016-09-30,"Partnership","Approved",132
-2016-09-30,"Partnership","Declined",6
-2016-09-30,"Partnership Deferral Skilled","Approved",0
-2016-09-30,"Refugee Family Support Tiers","Approved",3
-2016-09-30,"Residence from Work","Approved",30
-2016-09-30,"Sibling","Approved",6
-2016-09-30,"Skilled Migrant","Approved",288
-2016-09-30,"Skilled Migrant","Declined",30
-2016-10-31,"Adult Child","Approved",3
-2016-10-31,"Dependant Child","Approved",9
-2016-10-31,"Entrepreneur Category","Approved",54
-2016-10-31,"Entrepreneur Category","Declined",9
-2016-10-31,"Investor Category","Approved",135
-2016-10-31,"Investor Category","Declined",15
-2016-10-31,"Other","Approved",3
-2016-10-31,"Parent","Approved",36
-2016-10-31,"Parent","Declined",9
-2016-10-31,"Parent Retirement","Approved",0
-2016-10-31,"Parent Retirement","Declined",3
-2016-10-31,"Partnership","Approved",132
-2016-10-31,"Partnership","Declined",6
-2016-10-31,"Refugee Family Support Tiers","Approved",3
-2016-10-31,"Refugee Family Support Tiers","Declined",3
-2016-10-31,"Residence from Work","Approved",18
-2016-10-31,"Residence from Work","Declined",6
-2016-10-31,"Section 61","Approved",3
-2016-10-31,"Sibling","Approved",6
-2016-10-31,"Skilled Migrant","Approved",153
-2016-10-31,"Skilled Migrant","Declined",36
-2016-11-30,"Dependant Child","Approved",21
-2016-11-30,"Dependant Child","Declined",3
-2016-11-30,"Entrepreneur Category","Approved",33
-2016-11-30,"Entrepreneur Category","Declined",9
-2016-11-30,"Investor Category","Approved",69
-2016-11-30,"Investor Category","Declined",12
-2016-11-30,"Other","Approved",9
-2016-11-30,"Parent","Approved",33
-2016-11-30,"Parent","Declined",6
-2016-11-30,"Parent Retirement","Approved",6
-2016-11-30,"Partnership","Approved",105
-2016-11-30,"Partnership","Declined",3
-2016-11-30,"Refugee Family Support Tiers","Approved",0
-2016-11-30,"Residence from Work","Approved",33
-2016-11-30,"Sibling","Approved",6
-2016-11-30,"Skilled Migrant","Approved",210
-2016-11-30,"Skilled Migrant","Declined",45
-2016-12-31,"Dependant Child","Approved",12
-2016-12-31,"Dependant Child","Declined",0
-2016-12-31,"Entrepreneur Category","Approved",24
-2016-12-31,"Entrepreneur Category","Declined",0
-2016-12-31,"Investor Category","Approved",36
-2016-12-31,"Other","Approved",3
-2016-12-31,"Parent","Approved",42
-2016-12-31,"Parent","Declined",6
-2016-12-31,"Parent Retirement","Approved",3
-2016-12-31,"Partnership","Approved",129
-2016-12-31,"Partnership","Declined",3
-2016-12-31,"Refugee Family Support Tiers","Approved",3
-2016-12-31,"Residence from Work","Approved",12
-2016-12-31,"Sibling","Approved",6
-2016-12-31,"Skilled Migrant","Approved",177
-2016-12-31,"Skilled Migrant","Declined",45
-2017-01-31,"Dependant Child","Approved",18
-2017-01-31,"Dependant Child","Declined",0
-2017-01-31,"Employee of businesses","Declined",3
-2017-01-31,"Entrepreneur Category","Approved",54
-2017-01-31,"Investor Category","Approved",63
-2017-01-31,"Investor Category","Declined",18
-2017-01-31,"Other","Approved",6
-2017-01-31,"Parent","Approved",30
-2017-01-31,"Parent","Declined",3
-2017-01-31,"Parent Retirement","Approved",3
-2017-01-31,"Partnership","Approved",132
-2017-01-31,"Partnership","Declined",3
-2017-01-31,"Partnership Deferral Skilled","Approved",0
-2017-01-31,"Residence from Work","Approved",27
-2017-01-31,"Skilled Migrant","Approved",198
-2017-01-31,"Skilled Migrant","Declined",36
-2017-02-28,"Dependant Child","Approved",30
-2017-02-28,"Dependant Child","Declined",0
-2017-02-28,"Entrepreneur Category","Approved",27
-2017-02-28,"Investor Category","Approved",126
-2017-02-28,"Investor Category","Declined",60
-2017-02-28,"Other","Approved",3
-2017-02-28,"Parent","Approved",30
-2017-02-28,"Parent","Declined",3
-2017-02-28,"Parent Retirement","Approved",0
-2017-02-28,"Partnership","Approved",162
-2017-02-28,"Partnership","Declined",6
-2017-02-28,"Partnership Deferral Skilled","Approved",3
-2017-02-28,"Residence from Work","Approved",27
-2017-02-28,"Skilled Migrant","Approved",288
-2017-02-28,"Skilled Migrant","Declined",24
-2017-03-31,"Dependant Child","Approved",15
-2017-03-31,"Dependant Child","Declined",3
-2017-03-31,"Entrepreneur Category","Approved",12
-2017-03-31,"Entrepreneur Category","Declined",6
-2017-03-31,"Investor Category","Approved",162
-2017-03-31,"Investor Category","Declined",30
-2017-03-31,"Other","Declined",3
-2017-03-31,"Parent","Approved",33
-2017-03-31,"Parent","Declined",3
-2017-03-31,"Parent Retirement","Declined",3
-2017-03-31,"Partnership","Approved",117
-2017-03-31,"Partnership","Declined",6
-2017-03-31,"Partnership Deferral Family","Approved",0
-2017-03-31,"Partnership Deferral Skilled","Approved",3
-2017-03-31,"Residence from Work","Approved",45
-2017-03-31,"Residence from Work","Declined",6
-2017-03-31,"Skilled Migrant","Approved",285
-2017-03-31,"Skilled Migrant","Declined",45
-2017-04-30,"Dependant Child","Approved",12
-2017-04-30,"Dependant Child","Declined",3
-2017-04-30,"Entrepreneur Category","Approved",12
-2017-04-30,"Entrepreneur Category","Declined",3
-2017-04-30,"Investor Category","Approved",93
-2017-04-30,"Investor Category","Declined",72
-2017-04-30,"Parent","Approved",15
-2017-04-30,"Partnership","Approved",60
-2017-04-30,"Partnership","Declined",3
-2017-04-30,"Partnership Deferral Skilled","Approved",0
-2017-04-30,"Residence from Work","Approved",21
-2017-04-30,"Residence from Work","Declined",6
-2017-04-30,"Section 61","Approved",0
-2017-04-30,"Skilled Migrant","Approved",162
-2017-04-30,"Skilled Migrant","Declined",33
-2017-05-31,"Dependant Child","Approved",15
-2017-05-31,"Dependant Child","Declined",0
-2017-05-31,"Entrepreneur Category","Approved",36
-2017-05-31,"Investor Category","Approved",81
-2017-05-31,"Investor Category","Declined",18
-2017-05-31,"Other","Approved",0
-2017-05-31,"Other","Declined",3
-2017-05-31,"Parent","Approved",6
-2017-05-31,"Parent","Declined",3
-2017-05-31,"Parent Retirement","Approved",3
-2017-05-31,"Partnership","Approved",153
-2017-05-31,"Partnership","Declined",12
-2017-05-31,"Partnership Deferral Skilled","Approved",3
-2017-05-31,"Partnership Deferral Skilled","Declined",3
-2017-05-31,"Refugee Family Support Tiers","Approved",0
-2017-05-31,"Residence from Work","Approved",39
-2017-05-31,"Skilled Migrant","Approved",312
-2017-05-31,"Skilled Migrant","Declined",69
-2017-06-30,"Dependant Child","Approved",9
-2017-06-30,"Dependant Child","Declined",6
-2017-06-30,"Entrepreneur Category","Approved",45
-2017-06-30,"Entrepreneur Category","Declined",12
-2017-06-30,"Investor Category","Approved",108
-2017-06-30,"Investor Category","Declined",42
-2017-06-30,"Other","Approved",0
-2017-06-30,"Parent","Approved",3
-2017-06-30,"Parent","Declined",3
-2017-06-30,"Partnership","Approved",213
-2017-06-30,"Partnership","Declined",9
-2017-06-30,"Partnership Deferral Skilled","Approved",0
-2017-06-30,"Partnership Deferral Skilled","Declined",3
-2017-06-30,"Residence from Work","Approved",27
-2017-06-30,"Residence from Work","Declined",0
-2017-06-30,"Section 61","Approved",3
-2017-06-30,"Sibling","Approved",3
-2017-06-30,"Skilled Migrant","Approved",426
-2017-06-30,"Skilled Migrant","Declined",114
-2017-07-31,"Dependant Child","Approved",9
-2017-07-31,"Dependant Child","Declined",6
-2017-07-31,"Entrepreneur Category","Approved",12
-2017-07-31,"Entrepreneur Category","Declined",15
-2017-07-31,"Investor Category","Approved",93
-2017-07-31,"Investor Category","Declined",9
-2017-07-31,"Other","Approved",6
-2017-07-31,"Parent","Approved",15
-2017-07-31,"Parent","Declined",3
-2017-07-31,"Parent Retirement","Approved",6
-2017-07-31,"Parent Retirement","Declined",0
-2017-07-31,"Partnership","Approved",117
-2017-07-31,"Partnership","Declined",0
-2017-07-31,"Partnership Deferral Family","Approved",3
-2017-07-31,"Residence from Work","Approved",21
-2017-07-31,"Section 61","Approved",0
-2017-07-31,"Sibling","Approved",3
-2017-07-31,"Skilled Migrant","Approved",87
-2017-07-31,"Skilled Migrant","Declined",54
-2017-08-31,"Dependant Child","Approved",12
-2017-08-31,"Dependant Child","Declined",3
-2017-08-31,"Entrepreneur Category","Approved",12
-2017-08-31,"Entrepreneur Category","Declined",15
-2017-08-31,"Investor Category","Approved",81
-2017-08-31,"Investor Category","Declined",6
-2017-08-31,"Other","Approved",6
-2017-08-31,"Other","Declined",3
-2017-08-31,"Parent","Approved",9
-2017-08-31,"Parent","Declined",3
-2017-08-31,"Partnership","Approved",78
-2017-08-31,"Partnership","Declined",6
-2017-08-31,"Residence from Work","Approved",9
-2017-08-31,"Residence from Work","Declined",0
-2017-08-31,"Section 61","Approved",0
-2017-08-31,"Sibling","Approved",3
-2017-08-31,"Skilled Migrant","Approved",135
-2017-08-31,"Skilled Migrant","Declined",60
-2017-09-30,"Dependant Child","Approved",21
-2017-09-30,"Dependant Child","Declined",3
-2017-09-30,"Entrepreneur Category","Approved",9
-2017-09-30,"Entrepreneur Category","Declined",15
-2017-09-30,"Investor Category","Approved",48
-2017-09-30,"Investor Category","Declined",51
-2017-09-30,"Other","Approved",6
-2017-09-30,"Parent","Approved",12
-2017-09-30,"Parent","Declined",6
-2017-09-30,"Parent Retirement","Approved",6
-2017-09-30,"Parent Retirement","Declined",9
-2017-09-30,"Partnership","Approved",33
-2017-09-30,"Partnership","Declined",6
-2017-09-30,"Partnership Deferral Family","Approved",0
-2017-09-30,"Residence from Work","Approved",27
-2017-09-30,"Residence from Work","Declined",3
-2017-09-30,"Skilled Migrant","Approved",81
-2017-09-30,"Skilled Migrant","Declined",54
-2017-10-31,"Dependant Child","Approved",18
-2017-10-31,"Dependant Child","Declined",3
-2017-10-31,"Entrepreneur Category","Approved",15
-2017-10-31,"Entrepreneur Category","Declined",18
-2017-10-31,"Investor Category","Approved",60
-2017-10-31,"Investor Category","Declined",24
-2017-10-31,"Parent","Approved",39
-2017-10-31,"Parent","Declined",3
-2017-10-31,"Parent Retirement","Approved",3
-2017-10-31,"Parent Retirement","Declined",9
-2017-10-31,"Partnership","Approved",60
-2017-10-31,"Partnership","Declined",3
-2017-10-31,"Residence from Work","Approved",33
-2017-10-31,"Residence from Work","Declined",0
-2017-10-31,"Skilled Migrant","Approved",105
-2017-10-31,"Skilled Migrant","Declined",66
-2017-11-30,"Dependant Child","Approved",21
-2017-11-30,"Dependant Child","Declined",6
-2017-11-30,"Entrepreneur Category","Approved",12
-2017-11-30,"Entrepreneur Category","Declined",30
-2017-11-30,"Investor Category","Approved",48
-2017-11-30,"Investor Category","Declined",6
-2017-11-30,"Other","Approved",9
-2017-11-30,"Parent","Approved",72
-2017-11-30,"Parent","Declined",12
-2017-11-30,"Parent Retirement","Declined",3
-2017-11-30,"Partnership","Approved",33
-2017-11-30,"Partnership","Declined",6
-2017-11-30,"Residence from Work","Approved",63
-2017-11-30,"Residence from Work","Declined",3
-2017-11-30,"Sibling","Approved",3
-2017-11-30,"Skilled Migrant","Approved",72
-2017-11-30,"Skilled Migrant","Declined",69
-2017-12-31,"Dependant Child","Approved",9
-2017-12-31,"Dependant Child","Declined",3
-2017-12-31,"Entrepreneur Category","Approved",9
-2017-12-31,"Entrepreneur Category","Declined",15
-2017-12-31,"Investor Category","Approved",21
-2017-12-31,"Investor Category","Declined",51
-2017-12-31,"Parent","Approved",42
-2017-12-31,"Parent","Declined",6
-2017-12-31,"Parent Retirement","Approved",3
-2017-12-31,"Parent Retirement","Declined",3
-2017-12-31,"Partnership","Approved",75
-2017-12-31,"Partnership","Declined",6
-2017-12-31,"Partnership Deferral Skilled","Approved",3
-2017-12-31,"Residence from Work","Approved",48
-2017-12-31,"Residence from Work","Declined",6
-2017-12-31,"Skilled Migrant","Approved",159
-2017-12-31,"Skilled Migrant","Declined",42
-2018-01-31,"Dependant Child","Approved",12
-2018-01-31,"Dependant Child","Declined",3
-2018-01-31,"Entrepreneur Category","Approved",6
-2018-01-31,"Entrepreneur Category","Declined",15
-2018-01-31,"Investor Category","Approved",12
-2018-01-31,"Investor Category","Declined",33
-2018-01-31,"Other","Approved",6
-2018-01-31,"Parent","Approved",33
-2018-01-31,"Parent","Declined",9
-2018-01-31,"Parent Retirement","Approved",6
-2018-01-31,"Parent Retirement","Declined",0
-2018-01-31,"Partnership","Approved",108
-2018-01-31,"Partnership","Declined",9
-2018-01-31,"Residence from Work","Approved",36
-2018-01-31,"Section 61","Approved",3
-2018-01-31,"Skilled Migrant","Approved",225
-2018-01-31,"Skilled Migrant","Declined",33
-2018-02-28,"Dependant Child","Approved",9
-2018-02-28,"Dependant Child","Declined",3
-2018-02-28,"Employee of businesses","Declined",3
-2018-02-28,"Entrepreneur Category","Approved",24
-2018-02-28,"Entrepreneur Category","Declined",18
-2018-02-28,"Investor Category","Approved",24
-2018-02-28,"Investor Category","Declined",36
-2018-02-28,"Other","Approved",3
-2018-02-28,"Parent","Approved",51
-2018-02-28,"Parent","Declined",9
-2018-02-28,"Partnership","Approved",96
-2018-02-28,"Partnership","Declined",12
-2018-02-28,"Residence from Work","Approved",66
-2018-02-28,"Skilled Migrant","Approved",426
-2018-02-28,"Skilled Migrant","Declined",42
-2018-03-31,"Dependant Child","Approved",18
-2018-03-31,"Dependant Child","Declined",6
-2018-03-31,"Entrepreneur Category","Approved",24
-2018-03-31,"Entrepreneur Category","Declined",27
-2018-03-31,"Investor Category","Approved",60
-2018-03-31,"Investor Category","Declined",27
-2018-03-31,"Other","Approved",12
-2018-03-31,"Parent","Approved",42
-2018-03-31,"Parent","Declined",3
-2018-03-31,"Partnership","Approved",219
-2018-03-31,"Partnership","Declined",6
-2018-03-31,"Partnership Deferral Skilled","Approved",3
-2018-03-31,"Residence from Work","Approved",75
-2018-03-31,"Skilled Migrant","Approved",447
-2018-03-31,"Skilled Migrant","Declined",36
-2018-04-30,"Dependant Child","Approved",21
-2018-04-30,"Entrepreneur Category","Approved",12
-2018-04-30,"Entrepreneur Category","Declined",9
-2018-04-30,"Investor Category","Approved",81
-2018-04-30,"Investor Category","Declined",12
-2018-04-30,"Other","Approved",0
-2018-04-30,"Parent","Approved",183
-2018-04-30,"Parent","Declined",15
-2018-04-30,"Parent Retirement","Approved",6
-2018-04-30,"Partnership","Approved",138
-2018-04-30,"Partnership","Declined",6
-2018-04-30,"Partnership Deferral Skilled","Approved",0
-2018-04-30,"Residence from Work","Approved",24
-2018-04-30,"Section 61","Approved",6
-2018-04-30,"Skilled Migrant","Approved",375
-2018-04-30,"Skilled Migrant","Declined",27
-2018-05-31,"Dependant Child","Approved",18
-2018-05-31,"Dependant Child","Declined",3
-2018-05-31,"Entrepreneur Category","Approved",21
-2018-05-31,"Entrepreneur Category","Declined",24
-2018-05-31,"Investor Category","Approved",69
-2018-05-31,"Investor Category","Declined",9
-2018-05-31,"Other","Approved",3
-2018-05-31,"Other","Declined",0
-2018-05-31,"Parent","Approved",180
-2018-05-31,"Parent","Declined",24
-2018-05-31,"Parent Retirement","Approved",15
-2018-05-31,"Partnership","Approved",84
-2018-05-31,"Partnership","Declined",9
-2018-05-31,"Partnership Deferral Skilled","Approved",0
-2018-05-31,"Refugee Family Support Tiers","Approved",6
-2018-05-31,"Residence from Work","Approved",21
-2018-05-31,"Skilled Migrant","Approved",246
-2018-05-31,"Skilled Migrant","Declined",36
-2018-06-30,"Dependant Child","Approved",21
-2018-06-30,"Dependant Child","Declined",3
-2018-06-30,"Entrepreneur Category","Approved",21
-2018-06-30,"Entrepreneur Category","Declined",18
-2018-06-30,"Investor Category","Approved",87
-2018-06-30,"Investor Category","Declined",30
-2018-06-30,"Other","Approved",9
-2018-06-30,"Parent","Approved",141
-2018-06-30,"Parent","Declined",15
-2018-06-30,"Parent Retirement","Approved",9
-2018-06-30,"Parent Retirement","Declined",3
-2018-06-30,"Partnership","Approved",15
-2018-06-30,"Partnership","Declined",3
-2018-06-30,"Refugee Family Support Tiers","Approved",3
-2018-06-30,"Residence from Work","Approved",9
-2018-06-30,"Section 61","Approved",6
-2018-06-30,"Skilled Migrant","Approved",138
-2018-06-30,"Skilled Migrant","Declined",33
-2018-07-31,"Dependant Child","Approved",27
-2018-07-31,"Dependant Child","Declined",3
-2018-07-31,"Entrepreneur Category","Approved",3
-2018-07-31,"Entrepreneur Category","Declined",9
-2018-07-31,"Investor Category","Approved",57
-2018-07-31,"Investor Category","Declined",3
-2018-07-31,"Other","Approved",3
-2018-07-31,"Parent","Approved",48
-2018-07-31,"Parent","Declined",6
-2018-07-31,"Parent Retirement","Approved",9
-2018-07-31,"Parent Retirement","Declined",3
-2018-07-31,"Partnership","Approved",78
-2018-07-31,"Partnership","Declined",9
-2018-07-31,"Partnership Deferral Skilled","Approved",0
-2018-07-31,"Residence from Work","Approved",21
-2018-07-31,"Section 61","Approved",3
-2018-07-31,"Skilled Migrant","Approved",78
-2018-07-31,"Skilled Migrant","Declined",33
-2018-08-31,"Dependant Child","Approved",21
-2018-08-31,"Dependant Child","Declined",6
-2018-08-31,"Entrepreneur Category","Approved",12
-2018-08-31,"Entrepreneur Category","Declined",12
-2018-08-31,"Investor Category","Approved",39
-2018-08-31,"Investor Category","Declined",9
-2018-08-31,"Other","Approved",9
-2018-08-31,"Parent","Approved",66
-2018-08-31,"Parent","Declined",3
-2018-08-31,"Parent Retirement","Approved",3
-2018-08-31,"Partnership","Approved",111
-2018-08-31,"Partnership","Declined",12
-2018-08-31,"Partnership Deferral Skilled","Approved",0
-2018-08-31,"Residence from Work","Approved",24
-2018-08-31,"Skilled Migrant","Approved",63
-2018-08-31,"Skilled Migrant","Declined",21
-2018-09-30,"Dependant Child","Approved",12
-2018-09-30,"Dependant Child","Declined",3
-2018-09-30,"Entrepreneur Category","Declined",15
-2018-09-30,"Investor Category","Approved",30
-2018-09-30,"Investor Category","Declined",3
-2018-09-30,"Other","Approved",6
-2018-09-30,"Other","Declined",0
-2018-09-30,"Parent","Approved",21
-2018-09-30,"Parent","Declined",3
-2018-09-30,"Parent Retirement","Approved",0
-2018-09-30,"Parent Retirement","Declined",6
-2018-09-30,"Partnership","Approved",51
-2018-09-30,"Partnership","Declined",6
-2018-09-30,"Residence from Work","Approved",6
-2018-09-30,"Section 61","Approved",0
-2018-09-30,"Skilled Migrant","Approved",39
-2018-09-30,"Skilled Migrant","Declined",9
-2018-10-31,"Dependant Child","Approved",12
-2018-10-31,"Dependant Child","Declined",3
-2018-10-31,"Entrepreneur Category","Approved",3
-2018-10-31,"Entrepreneur Category","Declined",9
-2018-10-31,"Investor Category","Approved",30
-2018-10-31,"Investor Category","Declined",6
-2018-10-31,"Other","Approved",9
-2018-10-31,"Other","Declined",3
-2018-10-31,"Parent","Approved",24
-2018-10-31,"Parent","Declined",3
-2018-10-31,"Parent Retirement","Approved",3
-2018-10-31,"Partnership","Approved",102
-2018-10-31,"Partnership","Declined",12
-2018-10-31,"Residence from Work","Approved",15
-2018-10-31,"Residence from Work","Declined",3
-2018-10-31,"Skilled Migrant","Approved",63
-2018-10-31,"Skilled Migrant","Declined",6
-2018-11-30,"Dependant Child","Approved",21
-2018-11-30,"Dependant Child","Declined",6
-2018-11-30,"Entrepreneur Category","Approved",0
-2018-11-30,"Entrepreneur Category","Declined",18
-2018-11-30,"Investor Category","Approved",21
-2018-11-30,"Investor Category","Declined",3
-2018-11-30,"Other","Approved",12
-2018-11-30,"Parent","Approved",21
-2018-11-30,"Parent","Declined",3
-2018-11-30,"Parent Retirement","Approved",9
-2018-11-30,"Partnership","Approved",327
-2018-11-30,"Partnership","Declined",9
-2018-11-30,"Residence from Work","Approved",129
-2018-11-30,"Residence from Work","Declined",3
-2018-11-30,"Skilled Migrant","Approved",393
-2018-11-30,"Skilled Migrant","Declined",21
-2018-12-31,"Dependant Child","Approved",15
-2018-12-31,"Dependant Child","Declined",3
-2018-12-31,"Entrepreneur Category","Approved",3
-2018-12-31,"Entrepreneur Category","Declined",6
-2018-12-31,"Investor Category","Approved",15
-2018-12-31,"Investor Category","Declined",21
-2018-12-31,"Other","Approved",12
-2018-12-31,"Parent","Approved",18
-2018-12-31,"Parent","Declined",3
-2018-12-31,"Partnership","Approved",174
-2018-12-31,"Partnership","Declined",0
-2018-12-31,"Residence from Work","Approved",75
-2018-12-31,"Residence from Work","Declined",6
-2018-12-31,"Section 61","Approved",3
-2018-12-31,"Skilled Migrant","Approved",204
-2018-12-31,"Skilled Migrant","Declined",21
-2019-01-31,"Dependant Child","Approved",15
-2019-01-31,"Dependant Child","Declined",3
-2019-01-31,"Entrepreneur Category","Approved",6
-2019-01-31,"Entrepreneur Category","Declined",18
-2019-01-31,"Investor Category","Approved",18
-2019-01-31,"Investor Category","Declined",24
-2019-01-31,"Other","Approved",9
-2019-01-31,"Parent","Approved",6
-2019-01-31,"Parent","Declined",3
-2019-01-31,"Parent Retirement","Approved",3
-2019-01-31,"Parent Retirement","Declined",0
-2019-01-31,"Partnership","Approved",120
-2019-01-31,"Partnership","Declined",3
-2019-01-31,"Residence from Work","Approved",24
-2019-01-31,"Skilled Migrant","Approved",132
-2019-01-31,"Skilled Migrant","Declined",24
-2019-02-28,"Dependant Child","Approved",6
-2019-02-28,"Dependant Child","Declined",3
-2019-02-28,"Entrepreneur Category","Approved",6
-2019-02-28,"Entrepreneur Category","Declined",9
-2019-02-28,"Investor Category","Approved",9
-2019-02-28,"Investor Category","Declined",21
-2019-02-28,"Other","Approved",6
-2019-02-28,"Parent","Approved",9
-2019-02-28,"Parent","Declined",3
-2019-02-28,"Parent Retirement","Declined",0
-2019-02-28,"Partnership","Approved",114
-2019-02-28,"Partnership","Declined",9
-2019-02-28,"Residence from Work","Approved",45
-2019-02-28,"Skilled Migrant","Approved",147
-2019-02-28,"Skilled Migrant","Declined",6
-2019-03-31,"Dependant Child","Approved",6
-2019-03-31,"Dependant Child","Declined",0
-2019-03-31,"Entrepreneur Category","Approved",12
-2019-03-31,"Entrepreneur Category","Declined",9
-2019-03-31,"Investor Category","Approved",33
-2019-03-31,"Investor Category","Declined",27
-2019-03-31,"Other","Approved",9
-2019-03-31,"Parent","Approved",3
-2019-03-31,"Parent Retirement","Approved",6
-2019-03-31,"Parent Retirement","Declined",9
-2019-03-31,"Partnership","Approved",102
-2019-03-31,"Partnership","Declined",6
-2019-03-31,"Refugee Family Support Tiers","Approved",3
-2019-03-31,"Residence from Work","Approved",48
-2019-03-31,"Residence from Work","Declined",0
-2019-03-31,"Skilled Migrant","Approved",171
-2019-03-31,"Skilled Migrant","Declined",33
-2019-04-30,"Dependant Child","Approved",12
-2019-04-30,"Dependant Child","Declined",3
-2019-04-30,"Entrepreneur Category","Approved",3
-2019-04-30,"Entrepreneur Category","Declined",9
-2019-04-30,"Investor Category","Approved",24
-2019-04-30,"Investor Category","Declined",24
-2019-04-30,"Other","Approved",3
-2019-04-30,"Parent","Approved",3
-2019-04-30,"Parent Retirement","Declined",3
-2019-04-30,"Partnership","Approved",93
-2019-04-30,"Partnership","Declined",6
-2019-04-30,"Refugee Family Support Tiers","Approved",3
-2019-04-30,"Residence from Work","Approved",27
-2019-04-30,"Section 61","Approved",3
-2019-04-30,"Skilled Migrant","Approved",117
-2019-04-30,"Skilled Migrant","Declined",24
-2019-05-31,"Dependant Child","Approved",15
-2019-05-31,"Dependant Child","Declined",3
-2019-05-31,"Entrepreneur Category","Approved",9
-2019-05-31,"Entrepreneur Category","Declined",9
-2019-05-31,"Investor Category","Approved",27
-2019-05-31,"Investor Category","Declined",15
-2019-05-31,"Other","Approved",9
-2019-05-31,"Parent Retirement","Approved",3
-2019-05-31,"Parent Retirement","Declined",6
-2019-05-31,"Partnership","Approved",129
-2019-05-31,"Partnership","Declined",9
-2019-05-31,"Partnership Deferral Skilled","Approved",0
-2019-05-31,"Refugee Family Support Tiers","Approved",6
-2019-05-31,"Residence from Work","Approved",57
-2019-05-31,"Skilled Migrant","Approved",150
-2019-05-31,"Skilled Migrant","Declined",9
-2019-06-30,"Dependant Child","Approved",12
-2019-06-30,"Dependant Child","Declined",3
-2019-06-30,"Entrepreneur Category","Approved",3
-2019-06-30,"Entrepreneur Category","Declined",15
-2019-06-30,"Investor Category","Approved",24
-2019-06-30,"Investor Category","Declined",9
-2019-06-30,"Other","Approved",9
-2019-06-30,"Parent Retirement","Approved",3
-2019-06-30,"Parent Retirement","Declined",0
-2019-06-30,"Partnership","Approved",72
-2019-06-30,"Partnership","Declined",6
-2019-06-30,"Residence from Work","Approved",39
-2019-06-30,"Section 61","Approved",3
-2019-06-30,"Skilled Migrant","Approved",111
-2019-06-30,"Skilled Migrant","Declined",18
-2019-07-31,"Dependant Child","Approved",36
-2019-07-31,"Dependant Child","Declined",6
-2019-07-31,"Entrepreneur Category","Approved",12
-2019-07-31,"Entrepreneur Category","Declined",15
-2019-07-31,"Investor Category","Approved",33
-2019-07-31,"Investor Category","Declined",9
-2019-07-31,"Other","Approved",12
-2019-07-31,"Parent","Approved",3
-2019-07-31,"Parent Retirement","Declined",3
-2019-07-31,"Partnership","Approved",81
-2019-07-31,"Partnership","Declined",15
-2019-07-31,"Residence from Work","Approved",51
-2019-07-31,"Skilled Migrant","Approved",135
-2019-07-31,"Skilled Migrant","Declined",21
-2019-08-31,"Dependant Child","Approved",15
-2019-08-31,"Dependant Child","Declined",3
-2019-08-31,"Employee of businesses","Declined",3
-2019-08-31,"Entrepreneur Category","Approved",18
-2019-08-31,"Entrepreneur Category","Declined",12
-2019-08-31,"Investor Category","Approved",30
-2019-08-31,"Investor Category","Declined",30
-2019-08-31,"Other","Approved",15
-2019-08-31,"Parent Retirement","Approved",9
-2019-08-31,"Parent Retirement","Declined",12
-2019-08-31,"Partnership","Approved",135
-2019-08-31,"Partnership","Declined",9
-2019-08-31,"Residence from Work","Approved",54
-2019-08-31,"Section 61","Approved",3
-2019-08-31,"Skilled Migrant","Approved",93
-2019-08-31,"Skilled Migrant","Declined",21
-2019-09-30,"Dependant Child","Approved",6
-2019-09-30,"Dependant Child","Declined",3
-2019-09-30,"Entrepreneur Category","Approved",18
-2019-09-30,"Entrepreneur Category","Declined",15
-2019-09-30,"Investor Category","Approved",21
-2019-09-30,"Investor Category","Declined",6
-2019-09-30,"Other","Approved",12
-2019-09-30,"Parent Retirement","Approved",3
-2019-09-30,"Parent Retirement","Declined",6
-2019-09-30,"Partnership","Approved",90
-2019-09-30,"Partnership","Declined",18
-2019-09-30,"Residence from Work","Approved",33
-2019-09-30,"Section 61","Approved",0
-2019-09-30,"Skilled Migrant","Approved",78
-2019-09-30,"Skilled Migrant","Declined",30
-2019-10-31,"Dependant Child","Approved",15
-2019-10-31,"Dependant Child","Declined",3
-2019-10-31,"Entrepreneur Category","Approved",12
-2019-10-31,"Entrepreneur Category","Declined",27
-2019-10-31,"Investor Category","Approved",48
-2019-10-31,"Investor Category","Declined",36
-2019-10-31,"Other","Approved",3
-2019-10-31,"Other","Declined",0
-2019-10-31,"Parent","Approved",0
-2019-10-31,"Parent Retirement","Approved",12
-2019-10-31,"Parent Retirement","Declined",6
-2019-10-31,"Partnership","Approved",111
-2019-10-31,"Partnership","Declined",6
-2019-10-31,"Residence from Work","Approved",33
-2019-10-31,"Skilled Migrant","Approved",138
-2019-10-31,"Skilled Migrant","Declined",24
-2019-11-30,"Dependant Child","Approved",12
-2019-11-30,"Dependant Child","Declined",6
-2019-11-30,"Entrepreneur Category","Approved",45
-2019-11-30,"Entrepreneur Category","Declined",27
-2019-11-30,"Investor Category","Approved",27
-2019-11-30,"Investor Category","Declined",6
-2019-11-30,"Other","Approved",12
-2019-11-30,"Parent Retirement","Approved",9
-2019-11-30,"Partnership","Approved",111
-2019-11-30,"Partnership","Declined",9
-2019-11-30,"Residence from Work","Approved",24
-2019-11-30,"Sibling","Declined",3
-2019-11-30,"Skilled Migrant","Approved",63
-2019-11-30,"Skilled Migrant","Declined",15
-2019-12-31,"Dependant Child","Approved",12
-2019-12-31,"Entrepreneur Category","Approved",30
-2019-12-31,"Entrepreneur Category","Declined",12
-2019-12-31,"Investor Category","Approved",12
-2019-12-31,"Investor Category","Declined",3
-2019-12-31,"Other","Approved",3
-2019-12-31,"Parent Retirement","Approved",3
-2019-12-31,"Partnership","Approved",93
-2019-12-31,"Partnership","Declined",6
-2019-12-31,"Residence from Work","Approved",51
-2019-12-31,"Skilled Migrant","Approved",102
-2019-12-31,"Skilled Migrant","Declined",9
-2020-01-31,"Dependant Child","Approved",12
-2020-01-31,"Dependant Child","Declined",3
-2020-01-31,"Entrepreneur Category","Approved",27
-2020-01-31,"Entrepreneur Category","Declined",6
-2020-01-31,"IPT Order","Approved",3
-2020-01-31,"Investor Category","Approved",18
-2020-01-31,"Investor Category","Declined",9
-2020-01-31,"Other","Approved",6
-2020-01-31,"Parent","Approved",0
-2020-01-31,"Parent Retirement","Approved",3
-2020-01-31,"Partnership","Approved",90
-2020-01-31,"Partnership","Declined",9
-2020-01-31,"Refugee Quota","Approved",0
-2020-01-31,"Residence from Work","Approved",39
-2020-01-31,"Skilled Migrant","Approved",90
-2020-01-31,"Skilled Migrant","Declined",18
-2020-02-29,"Dependant Child","Approved",15
-2020-02-29,"Dependant Child","Declined",0
-2020-02-29,"Entrepreneur Category","Approved",18
-2020-02-29,"Entrepreneur Category","Declined",6
-2020-02-29,"Investor Category","Approved",9
-2020-02-29,"Investor Category","Declined",27
-2020-02-29,"Other","Approved",6
-2020-02-29,"Parent Retirement","Declined",3
-2020-02-29,"Partnership","Approved",99
-2020-02-29,"Partnership","Declined",6
-2020-02-29,"Residence from Work","Approved",33
-2020-02-29,"Skilled Migrant","Approved",66
-2020-02-29,"Skilled Migrant","Declined",18
-2020-03-31,"Dependant Child","Approved",9
-2020-03-31,"Entrepreneur Category","Approved",6
-2020-03-31,"Entrepreneur Category","Declined",3
-2020-03-31,"IPT Order","Approved",3
-2020-03-31,"Investor Category","Approved",24
-2020-03-31,"Investor Category","Declined",6
-2020-03-31,"Other","Approved",3
-2020-03-31,"Parent","Approved",0
-2020-03-31,"Parent Retirement","Approved",0
-2020-03-31,"Partnership","Approved",78
-2020-03-31,"Partnership","Declined",9
-2020-03-31,"Residence from Work","Approved",12
-2020-03-31,"Residence from Work","Declined",9
-2020-03-31,"Skilled Migrant","Approved",45
-2020-03-31,"Skilled Migrant","Declined",12
-2020-04-30,"Section 61","Approved",0
-2020-05-31,"Dependant Child","Approved",9
-2020-05-31,"Entrepreneur Category","Declined",3
-2020-05-31,"IPT Order","Approved",0
-2020-05-31,"Investor Category","Declined",3
-2020-05-31,"Other","Approved",3
-2020-05-31,"Parent Retirement","Declined",0
-2020-05-31,"Partnership","Approved",24
-2020-05-31,"Residence from Work","Approved",21
-2020-05-31,"Skilled Migrant","Approved",42
-2020-05-31,"Skilled Migrant","Declined",9
-2020-06-30,"Dependant Child","Approved",12
-2020-06-30,"Dependant Child","Declined",0
-2020-06-30,"Entrepreneur Category","Approved",6
-2020-06-30,"Entrepreneur Category","Declined",3
-2020-06-30,"Investor Category","Approved",18
-2020-06-30,"Investor Category","Declined",3
-2020-06-30,"Other","Approved",9
-2020-06-30,"Partnership","Approved",141
-2020-06-30,"Partnership","Declined",3
-2020-06-30,"Residence from Work","Approved",33
-2020-06-30,"Skilled Migrant","Approved",120
-2020-06-30,"Skilled Migrant","Declined",12
-2020-07-31,"Dependant Child","Approved",21
-2020-07-31,"Dependant Child","Declined",6
-2020-07-31,"Entrepreneur Category","Approved",9
-2020-07-31,"Entrepreneur Category","Declined",9
-2020-07-31,"Investor Category","Approved",3
-2020-07-31,"Investor Category","Declined",6
-2020-07-31,"Other","Approved",18
-2020-07-31,"Partnership","Approved",123
-2020-07-31,"Partnership","Declined",12
-2020-07-31,"Residence from Work","Approved",18
-2020-07-31,"Section 61","Approved",6
-2020-07-31,"Skilled Migrant","Approved",114
-2020-07-31,"Skilled Migrant","Declined",15
-2020-08-31,"Dependant Child","Approved",21
-2020-08-31,"Dependant Child","Declined",0
-2020-08-31,"Entrepreneur Category","Approved",9
-2020-08-31,"Entrepreneur Category","Declined",3
-2020-08-31,"Investor Category","Approved",9
-2020-08-31,"Investor Category","Declined",3
-2020-08-31,"Other","Approved",12
-2020-08-31,"Other","Declined",3
-2020-08-31,"Parent Retirement","Approved",0
-2020-08-31,"Partnership","Approved",123
-2020-08-31,"Partnership","Declined",9
-2020-08-31,"Residence from Work","Approved",18
-2020-08-31,"Section 61","Approved",6
-2020-08-31,"Skilled Migrant","Approved",114
-2020-08-31,"Skilled Migrant","Declined",21
-2020-09-30,"Dependant Child","Approved",15
-2020-09-30,"Entrepreneur Category","Approved",9
-2020-09-30,"Entrepreneur Category","Declined",3
-2020-09-30,"Investor Category","Approved",6
-2020-09-30,"Other","Approved",18
-2020-09-30,"Parent Retirement","Approved",3
-2020-09-30,"Partnership","Approved",129
-2020-09-30,"Partnership","Declined",12
-2020-09-30,"Residence from Work","Approved",33
-2020-09-30,"Section 61","Approved",12
-2020-09-30,"Skilled Migrant","Approved",198
-2020-09-30,"Skilled Migrant","Declined",18
-2020-10-31,"Dependant Child","Approved",12
-2020-10-31,"Dependant Child","Declined",9
-2020-10-31,"Entrepreneur Category","Approved",3
-2020-10-31,"Entrepreneur Category","Declined",15
-2020-10-31,"Investor Category","Approved",3
-2020-10-31,"Investor Category","Declined",3
-2020-10-31,"Other","Approved",18
-2020-10-31,"Partnership","Approved",165
-2020-10-31,"Partnership","Declined",21
-2020-10-31,"Residence from Work","Approved",36
-2020-10-31,"Residence from Work","Declined",3
-2020-10-31,"Section 61","Approved",3
-2020-10-31,"Skilled Migrant","Approved",192
-2020-10-31,"Skilled Migrant","Declined",33
-2020-11-30,"Dependant Child","Approved",15
-2020-11-30,"Dependant Child","Declined",15
-2020-11-30,"Entrepreneur Category","Approved",3
-2020-11-30,"Investor Category","Approved",3
-2020-11-30,"Investor Category","Declined",3
-2020-11-30,"Other","Approved",3
-2020-11-30,"Parent Retirement","Approved",3
-2020-11-30,"Partnership","Approved",183
-2020-11-30,"Partnership","Declined",15
-2020-11-30,"Residence from Work","Approved",78
-2020-11-30,"Section 61","Approved",12
-2020-11-30,"Skilled Migrant","Approved",285
-2020-11-30,"Skilled Migrant","Declined",24
-2020-12-31,"Dependant Child","Approved",18
-2020-12-31,"Dependant Child","Declined",3
-2020-12-31,"Entrepreneur Category","Approved",3
-2020-12-31,"Entrepreneur Category","Declined",3
-2020-12-31,"Investor Category","Approved",3
-2020-12-31,"Investor Category","Declined",9
-2020-12-31,"Other","Approved",6
-2020-12-31,"Parent Retirement","Approved",3
-2020-12-31,"Partnership","Approved",117
-2020-12-31,"Partnership","Declined",9
-2020-12-31,"Residence from Work","Approved",57
-2020-12-31,"Section 61","Approved",15
-2020-12-31,"Skilled Migrant","Approved",174
-2020-12-31,"Skilled Migrant","Declined",18
-2021-01-31,"Dependant Child","Approved",18
-2021-01-31,"Dependant Child","Declined",9
-2021-01-31,"Entrepreneur Category","Approved",6
-2021-01-31,"Entrepreneur Category","Declined",6
-2021-01-31,"Investor Category","Approved",9
-2021-01-31,"Other","Approved",6
-2021-01-31,"Parent Retirement","Approved",3
-2021-01-31,"Parent Retirement","Declined",3
-2021-01-31,"Partnership","Approved",144
-2021-01-31,"Partnership","Declined",9
-2021-01-31,"Residence from Work","Approved",42
-2021-01-31,"Section 61","Approved",3
-2021-01-31,"Skilled Migrant","Approved",174
-2021-01-31,"Skilled Migrant","Declined",33
-2021-02-28,"Dependant Child","Approved",6
-2021-02-28,"Dependant Child","Declined",3
-2021-02-28,"Entrepreneur Category","Approved",0
-2021-02-28,"Investor Category","Declined",12
-2021-02-28,"Other","Approved",6
-2021-02-28,"Partnership","Approved",117
-2021-02-28,"Partnership","Declined",3
-2021-02-28,"Residence from Work","Approved",30
-2021-02-28,"Residence from Work","Declined",3
-2021-02-28,"Section 61","Approved",0
-2021-02-28,"Skilled Migrant","Approved",105
-2021-02-28,"Skilled Migrant","Declined",21
-2021-03-31,"Dependant Child","Approved",9
-2021-03-31,"Entrepreneur Category","Declined",6
-2021-03-31,"Investor Category","Approved",6
-2021-03-31,"Investor Category","Declined",3
-2021-03-31,"Other","Approved",18
-2021-03-31,"Parent Retirement","Approved",0
-2021-03-31,"Parent Retirement","Declined",3
-2021-03-31,"Partnership","Approved",174
-2021-03-31,"Partnership","Declined",18
-2021-03-31,"Residence from Work","Approved",27
-2021-03-31,"Section 61","Approved",3
-2021-03-31,"Skilled Migrant","Approved",111
-2021-03-31,"Skilled Migrant","Declined",18
-2021-04-30,"Dependant Child","Approved",15
-2021-04-30,"Dependant Child","Declined",0
-2021-04-30,"Entrepreneur Category","Declined",3
-2021-04-30,"Investor Category","Approved",6
-2021-04-30,"Investor Category","Declined",3
-2021-04-30,"Other","Approved",3
-2021-04-30,"Parent Retirement","Declined",3
-2021-04-30,"Partnership","Approved",126
-2021-04-30,"Partnership","Declined",15
-2021-04-30,"Residence from Work","Approved",63
-2021-04-30,"Residence from Work","Declined",6
-2021-04-30,"Skilled Migrant","Approved",69
-2021-04-30,"Skilled Migrant","Declined",21
-2021-05-31,"Dependant Child","Approved",12
-2021-05-31,"Dependant Child","Declined",3
-2021-05-31,"Investor Category","Approved",9
-2021-05-31,"Investor Category","Declined",12
-2021-05-31,"Other","Approved",6
-2021-05-31,"Other","Declined",3
-2021-05-31,"Parent Retirement","Approved",6
-2021-05-31,"Partnership","Approved",93
-2021-05-31,"Partnership","Declined",12
-2021-05-31,"Residence from Work","Approved",9
-2021-05-31,"Residence from Work","Declined",3
-2021-05-31,"Section 61","Approved",6
-2021-05-31,"Skilled Migrant","Approved",162
-2021-05-31,"Skilled Migrant","Declined",15
-2021-06-30,"Dependant Child","Approved",24
-2021-06-30,"Dependant Child","Declined",3
-2021-06-30,"Entrepreneur Category","Approved",3
-2021-06-30,"Investor Category","Approved",0
-2021-06-30,"Investor Category","Declined",21
-2021-06-30,"Other","Approved",9
-2021-06-30,"Parent Retirement","Approved",3
-2021-06-30,"Parent Retirement","Declined",0
-2021-06-30,"Partnership","Approved",93
-2021-06-30,"Partnership","Declined",12
-2021-06-30,"Residence from Work","Approved",27
-2021-06-30,"Section 61","Approved",3
-2021-06-30,"Skilled Migrant","Approved",300
-2021-06-30,"Skilled Migrant","Declined",15
-2021-07-31,"Dependant Child","Approved",9
-2021-07-31,"Investor Category","Approved",3
-2021-07-31,"Investor Category","Declined",12
-2021-07-31,"Other","Approved",24
-2021-07-31,"Parent Retirement","Approved",3
-2021-07-31,"Parent Retirement","Declined",0
-2021-07-31,"Partnership","Approved",105
-2021-07-31,"Partnership","Declined",6
-2021-07-31,"Residence from Work","Approved",9
-2021-07-31,"Residence from Work","Declined",0
-2021-07-31,"Section 61","Approved",9
-2021-07-31,"Skilled Migrant","Approved",105
-2021-07-31,"Skilled Migrant","Declined",18
-2021-08-31,"Dependant Child","Approved",15
-2021-08-31,"Dependant Child","Declined",3
-2021-08-31,"Other","Approved",3
-2021-08-31,"Parent Retirement","Declined",0
-2021-08-31,"Partnership","Approved",51
-2021-08-31,"Partnership","Declined",6
-2021-08-31,"Residence from Work","Approved",9
-2021-08-31,"Section 61","Approved",3
-2021-08-31,"Skilled Migrant","Approved",42
-2021-08-31,"Skilled Migrant","Declined",0
-2021-09-30,"Dependant Child","Approved",9
-2021-09-30,"Dependant Child","Declined",3
-2021-09-30,"Investor Category","Declined",12
-2021-09-30,"Other","Approved",15
-2021-09-30,"Parent Retirement","Approved",0
-2021-09-30,"Partnership","Approved",42
-2021-09-30,"Partnership","Declined",9
-2021-09-30,"Section 61","Approved",3
-2021-09-30,"Skilled Migrant","Approved",3
-2021-09-30,"Skilled Migrant","Declined",0
-2021-10-31,"Dependant Child","Approved",6
-2021-10-31,"Entrepreneur Category","Declined",3
-2021-10-31,"Investor Category","Approved",6
-2021-10-31,"Investor Category","Declined",3
-2021-10-31,"Parent Retirement","Approved",0
-2021-10-31,"Partnership","Approved",48
-2021-10-31,"Partnership","Declined",12
-2021-10-31,"Partnership Deferral Skilled","Approved",0
-2021-10-31,"Residence from Work","Approved",6
-2021-10-31,"Section 61","Approved",3
-2021-10-31,"Skilled Migrant","Approved",30
-2021-11-30,"Dependant Child","Approved",3
-2021-11-30,"Dependant Child","Declined",3
-2021-11-30,"Investor Category","Declined",9
-2021-11-30,"Other","Approved",6
-2021-11-30,"Other","Declined",0
-2021-11-30,"Parent Retirement","Approved",3
-2021-11-30,"Partnership","Approved",93
-2021-11-30,"Partnership","Declined",3
-2021-11-30,"Partnership Deferral Skilled","Approved",3
-2021-11-30,"Residence from Work","Approved",15
-2021-11-30,"Section 61","Approved",0
-2021-11-30,"Skilled Migrant","Approved",78
-2021-12-31,"2021 Resident Visa","Approved",9
-2021-12-31,"2021 Resident Visa","Declined",84
-2021-12-31,"Dependant Child","Approved",6
-2021-12-31,"Dependant Child","Declined",3
-2021-12-31,"Other","Approved",6
-2021-12-31,"Partnership","Approved",69
-2021-12-31,"Partnership","Declined",6
-2021-12-31,"Section 61","Approved",3
-2021-12-31,"Skilled Migrant","Approved",12
-2021-12-31,"Skilled Migrant","Declined",0
-2022-01-31,"2021 Resident Visa","Approved",93
-2022-01-31,"2021 Resident Visa","Declined",12
-2022-01-31,"Dependant Child","Approved",0
-2022-01-31,"Dependant Child","Declined",0
-2022-01-31,"Entrepreneur Category","Declined",3
-2022-01-31,"Investor Category","Approved",6
-2022-01-31,"Investor Category","Declined",3
-2022-01-31,"Other","Approved",3
-2022-01-31,"Partnership","Approved",36
-2022-01-31,"Partnership","Declined",3
-2022-01-31,"Partnership Deferral Skilled","Approved",0
-2022-01-31,"Residence from Work","Declined",3
-2022-01-31,"Section 61","Approved",3
-2022-01-31,"Skilled Migrant","Approved",6
-2022-02-28,"2021 Resident Visa","Approved",210
-2022-02-28,"2021 Resident Visa","Declined",6
-2022-02-28,"Dependant Child","Approved",3
-2022-02-28,"Dependant Child","Declined",3
-2022-02-28,"Entrepreneur Category","Approved",3
-2022-02-28,"Investor Category","Approved",24
-2022-02-28,"Investor Category","Declined",3
-2022-02-28,"Other","Approved",3
-2022-02-28,"Parent Retirement","Approved",12
-2022-02-28,"Parent Retirement","Declined",3
-2022-02-28,"Partnership","Approved",78
-2022-02-28,"Partnership","Declined",6
-2022-02-28,"Partnership Deferral Skilled","Approved",3
-2022-02-28,"Residence from Work","Approved",3
-2022-02-28,"Residence from Work","Declined",3
-2022-02-28,"Skilled Migrant","Approved",9
-2022-02-28,"Skilled Migrant","Declined",0
-2022-03-31,"2021 Resident Visa","Approved",1323
-2022-03-31,"2021 Resident Visa","Declined",21
-2022-03-31,"Dependant Child","Approved",3
-2022-03-31,"Entrepreneur Category","Approved",3
-2022-03-31,"Investor Category","Approved",72
-2022-03-31,"Other","Approved",6
-2022-03-31,"Parent","Approved",0
-2022-03-31,"Parent Retirement","Approved",27
-2022-03-31,"Partnership","Approved",87
-2022-03-31,"Partnership","Declined",6
-2022-03-31,"Residence from Work","Approved",0
-2022-03-31,"Residence from Work","Declined",3
-2022-03-31,"Section 61","Approved",0
-2022-03-31,"Skilled Migrant","Approved",3
-2022-03-31,"Skilled Migrant","Declined",6
-2022-04-30,"2021 Resident Visa","Approved",1575
-2022-04-30,"2021 Resident Visa","Declined",6
-2022-04-30,"Dependant Child","Approved",3
-2022-04-30,"Entrepreneur Category","Approved",6
-2022-04-30,"Investor Category","Approved",33
-2022-04-30,"Investor Category","Declined",9
-2022-04-30,"Other","Approved",3
-2022-04-30,"Parent Retirement","Approved",9
-2022-04-30,"Partnership","Approved",51
-2022-04-30,"Partnership","Declined",3
-2022-04-30,"Partnership Deferral Skilled","Declined",0
-2022-04-30,"Residence from Work","Declined",6
-2022-04-30,"Skilled Migrant","Approved",3
-2022-04-30,"Skilled Migrant","Declined",3
-2022-05-31,"2021 Resident Visa","Approved",1683
-2022-05-31,"2021 Resident Visa","Declined",3
-2022-05-31,"Dependant Child","Approved",6
-2022-05-31,"Dependant Child","Declined",3
-2022-05-31,"Investor Category","Approved",21
-2022-05-31,"Investor Category","Declined",15
-2022-05-31,"Other","Approved",18
-2022-05-31,"Parent","Declined",0
-2022-05-31,"Parent Retirement","Approved",9
-2022-05-31,"Partnership","Approved",63
-2022-05-31,"Partnership","Declined",6
-2022-05-31,"Residence from Work","Approved",6
-2022-05-31,"Skilled Migrant","Declined",21
-2022-06-30,"2021 Resident Visa","Approved",585
-2022-06-30,"2021 Resident Visa","Declined",3
-2022-06-30,"Dependant Child","Approved",18
-2022-06-30,"Entrepreneur Category","Approved",6
-2022-06-30,"Investor Category","Approved",27
-2022-06-30,"Other","Approved",3
-2022-06-30,"Parent Retirement","Approved",6
-2022-06-30,"Parent Retirement","Declined",6
-2022-06-30,"Partnership","Approved",36
-2022-06-30,"Partnership","Declined",3
-2022-06-30,"Refugee Family Support Tiers","Approved",3
-2022-06-30,"Residence from Work","Approved",3
-2022-06-30,"Residence from Work","Declined",9
-2022-06-30,"Section 61","Approved",0
-2022-06-30,"Skilled Migrant","Approved",3
-2022-06-30,"Skilled Migrant","Declined",21
-2022-07-31,"2021 Resident Visa","Approved",819
-2022-07-31,"2021 Resident Visa","Declined",15
-2022-07-31,"Dependant Child","Approved",9
-2022-07-31,"Dependant Child","Declined",3
-2022-07-31,"Investor Category","Approved",24
-2022-07-31,"Investor Category","Declined",3
-2022-07-31,"Other","Approved",3
-2022-07-31,"Other","Declined",0
-2022-07-31,"Parent Retirement","Approved",9
-2022-07-31,"Partnership","Approved",45
-2022-07-31,"Partnership","Declined",0
-2022-07-31,"Partnership Deferral Skilled","Approved",0
-2022-07-31,"Refugee Family Support Tiers","Approved",0
-2022-07-31,"Residence from Work","Declined",12
-2022-07-31,"Skilled Migrant","Declined",12
-2022-08-31,"2021 Resident Visa","Approved",549
-2022-08-31,"2021 Resident Visa","Declined",3
-2022-08-31,"Dependant Child","Approved",3
-2022-08-31,"Entrepreneur Category","Approved",6
-2022-08-31,"Investor Category","Approved",42
-2022-08-31,"Investor Category","Declined",3
-2022-08-31,"Other","Approved",9
-2022-08-31,"Parent Retirement","Approved",6
-2022-08-31,"Partnership","Approved",102
-2022-08-31,"Partnership","Declined",3
-2022-08-31,"Partnership Deferral Skilled","Approved",0
-2022-08-31,"Residence from Work","Approved",0
-2022-08-31,"Residence from Work","Declined",0
-2022-08-31,"Section 61","Approved",0
-2022-08-31,"Skilled Migrant","Approved",15
-2022-08-31,"Skilled Migrant","Declined",21
-2022-09-30,"2021 Resident Visa","Approved",324
-2022-09-30,"2021 Resident Visa","Declined",3
-2022-09-30,"Dependant Child","Approved",12
-2022-09-30,"Dependant Child","Declined",3
-2022-09-30,"Entrepreneur Category","Approved",6
-2022-09-30,"IPT Order","Approved",3
-2022-09-30,"Investor Category","Approved",15
-2022-09-30,"Other","Approved",3
-2022-09-30,"Parent Retirement","Approved",6
-2022-09-30,"Parent Retirement","Declined",3
-2022-09-30,"Partnership","Approved",42
-2022-09-30,"Partnership","Declined",6
-2022-09-30,"Residence from Work","Approved",0
-2022-09-30,"Section 61","Declined",0
-2022-09-30,"Skilled Migrant","Approved",6
-2022-09-30,"Skilled Migrant","Declined",18
-2022-09-30,"Straight to Residence","Approved",3
-2022-10-31,"2021 Resident Visa","Approved",330
-2022-10-31,"2021 Resident Visa","Declined",3
-2022-10-31,"Dependant Child","Approved",21
-2022-10-31,"Dependant Child","Declined",0
-2022-10-31,"Investor Category","Approved",6
-2022-10-31,"Investor Category","Declined",3
-2022-10-31,"Other","Approved",3
-2022-10-31,"Parent Retirement","Declined",3
-2022-10-31,"Partnership","Approved",48
-2022-10-31,"Partnership","Declined",3
-2022-10-31,"Refugee Family Support Tiers","Approved",0
-2022-10-31,"Skilled Migrant","Approved",6
-2022-10-31,"Skilled Migrant","Declined",15
-2022-11-30,"2021 Resident Visa","Approved",423
-2022-11-30,"2021 Resident Visa","Declined",3
-2022-11-30,"Dependant Child","Approved",27
-2022-11-30,"Dependant Child","Declined",6
-2022-11-30,"IPT Order","Approved",0
-2022-11-30,"Investor Category","Approved",9
-2022-11-30,"Investor Category","Declined",9
-2022-11-30,"Other","Approved",9
-2022-11-30,"Parent Retirement","Declined",3
-2022-11-30,"Partnership","Approved",30
-2022-11-30,"Partnership","Declined",3
-2022-11-30,"Residence from Work","Approved",3
-2022-11-30,"Residence from Work","Declined",3
-2022-11-30,"Skilled Migrant","Approved",12
-2022-11-30,"Skilled Migrant","Declined",21
-2022-11-30,"Straight to Residence","Approved",3
-2022-12-31,"2021 Resident Visa","Approved",1227
-2022-12-31,"2021 Resident Visa","Declined",0
-2022-12-31,"Dependant Child","Approved",15
-2022-12-31,"Investor Category","Approved",12
-2022-12-31,"Other","Approved",9
-2022-12-31,"Parent Retirement","Approved",12
-2022-12-31,"Partnership","Approved",15
-2022-12-31,"Partnership","Declined",0
-2022-12-31,"Partnership Deferral Skilled","Approved",0
-2022-12-31,"Residence from Work","Declined",3
-2022-12-31,"Section 61","Approved",3
-2022-12-31,"Skilled Migrant","Approved",9
-2022-12-31,"Skilled Migrant","Declined",18
-2023-01-31,"2021 Resident Visa","Approved",1038
-2023-01-31,"Dependant Child","Approved",12
-2023-01-31,"Dependant Child","Declined",3
-2023-01-31,"Investor Category","Approved",30
-2023-01-31,"Investor Category","Declined",6
-2023-01-31,"Other","Approved",3
-2023-01-31,"Parent Retirement","Approved",6
-2023-01-31,"Partnership","Approved",9
-2023-01-31,"Partnership","Declined",3
-2023-01-31,"Skilled Migrant","Approved",9
-2023-01-31,"Skilled Migrant","Declined",9
-2023-01-31,"Straight to Residence","Approved",6
-2023-01-31,"Straight to Residence","Declined",0
-2023-02-28,"2021 Resident Visa","Approved",840
-2023-02-28,"2021 Resident Visa","Declined",3
-2023-02-28,"Dependant Child","Approved",18
-2023-02-28,"Dependant Child","Declined",3
-2023-02-28,"Investor Category","Approved",24
-2023-02-28,"Investor Category","Declined",3
-2023-02-28,"Other","Approved",3
-2023-02-28,"Parent Retirement","Approved",15
-2023-02-28,"Parent Retirement","Declined",3
-2023-02-28,"Partnership","Approved",12
-2023-02-28,"Partnership","Declined",3
-2023-02-28,"Partnership Deferral Skilled","Approved",0
-2023-02-28,"Partnership Deferral Skilled","Declined",3
-2023-02-28,"Refugee Family Support Tiers","Approved",0
-2023-02-28,"Residence from Work","Approved",3
-2023-02-28,"Section 61","Approved",6
-2023-02-28,"Skilled Migrant","Approved",15
-2023-02-28,"Skilled Migrant","Declined",12
-2023-02-28,"Straight to Residence","Declined",3
-2023-03-31,"2021 Resident Visa","Approved",1905
-2023-03-31,"2021 Resident Visa","Declined",18
-2023-03-31,"Dependant Child","Approved",27
-2023-03-31,"Dependant Child","Declined",6
-2023-03-31,"Investor Category","Approved",6
-2023-03-31,"Investor Category","Declined",12
-2023-03-31,"Other","Approved",0
-2023-03-31,"Parent","Approved",0
-2023-03-31,"Parent Retirement","Approved",9
-2023-03-31,"Partnership","Approved",3
-2023-03-31,"Partnership","Declined",3
-2023-03-31,"Partnership Deferral Skilled","Approved",0
-2023-03-31,"Partnership Deferral Skilled","Declined",0
-2023-03-31,"Residence from Work","Declined",3
-2023-03-31,"Section 61","Approved",0
-2023-03-31,"Skilled Migrant","Approved",18
-2023-03-31,"Skilled Migrant","Declined",3
-2023-04-30,"2021 Resident Visa","Approved",1359
-2023-04-30,"2021 Resident Visa","Declined",3
-2023-04-30,"Dependant Child","Approved",9
-2023-04-30,"Dependant Child","Declined",6
-2023-04-30,"IPT Order","Approved",3
-2023-04-30,"Investor Category","Approved",21
-2023-04-30,"Investor Category","Declined",18
-2023-04-30,"Other","Approved",3
-2023-04-30,"Other","Declined",3
-2023-04-30,"Parent","Approved",0
-2023-04-30,"Parent","Declined",3
-2023-04-30,"Parent Retirement","Approved",6
-2023-04-30,"Parent Retirement","Declined",3
-2023-04-30,"Partnership","Approved",6
-2023-04-30,"Partnership","Declined",0
-2023-04-30,"Refugee Family Support Tiers","Approved",3
-2023-04-30,"Residence from Work","Declined",0
-2023-04-30,"Skilled Migrant","Approved",9
-2023-04-30,"Skilled Migrant","Declined",3
-2023-04-30,"Straight to Residence","Declined",3
-2023-05-31,"2021 Resident Visa","Approved",1890
-2023-05-31,"2021 Resident Visa","Declined",9
-2023-05-31,"Dependant Child","Approved",21
-2023-05-31,"Dependant Child","Declined",3
-2023-05-31,"Investor Category","Approved",6
-2023-05-31,"Investor Category","Declined",12
-2023-05-31,"Other","Approved",9
-2023-05-31,"Parent Retirement","Approved",21
-2023-05-31,"Parent Retirement","Declined",6
-2023-05-31,"Partnership","Approved",3
-2023-05-31,"Partnership","Declined",3
-2023-05-31,"Residence from Work","Approved",6
-2023-05-31,"Skilled Migrant","Approved",33
-2023-05-31,"Skilled Migrant","Declined",12
-2023-05-31,"Straight to Residence","Declined",3
-2023-06-30,"2021 Resident Visa","Approved",2901
-2023-06-30,"2021 Resident Visa","Declined",12
-2023-06-30,"Dependant Child","Approved",21
-2023-06-30,"Dependant Child","Declined",0
-2023-06-30,"Entrepreneur Category","Declined",3
-2023-06-30,"Other","Approved",6
-2023-06-30,"Parent","Approved",3
-2023-06-30,"Parent","Declined",3
-2023-06-30,"Parent Retirement","Approved",6
-2023-06-30,"Partnership","Approved",48
-2023-06-30,"Partnership","Declined",6
-2023-06-30,"Partnership Deferral Skilled","Approved",3
-2023-06-30,"Residence from Work","Approved",0
-2023-06-30,"Residence from Work","Declined",0
-2023-06-30,"Skilled Migrant","Approved",12
-2023-06-30,"Skilled Migrant","Declined",18
-2023-06-30,"Straight to Residence","Approved",3
-2023-06-30,"Straight to Residence","Declined",3
-2023-07-31,"2021 Resident Visa","Approved",837
-2023-07-31,"2021 Resident Visa","Declined",9
-2023-07-31,"Dependant Child","Approved",15
-2023-07-31,"Dependant Child","Declined",3
-2023-07-31,"Investor Category","Approved",9
-2023-07-31,"Investor Category","Declined",6
-2023-07-31,"Other","Approved",0
-2023-07-31,"Other","Declined",0
-2023-07-31,"Parent","Declined",0
-2023-07-31,"Parent Retirement","Approved",12
-2023-07-31,"Parent Retirement","Declined",6
-2023-07-31,"Partnership","Approved",60
-2023-07-31,"Partnership","Declined",6
-2023-07-31,"Residence from Work","Approved",3
-2023-07-31,"Skilled Migrant","Approved",18
-2023-07-31,"Skilled Migrant","Declined",6
-2023-07-31,"Straight to Residence","Approved",63
-2023-08-31,"2021 Resident Visa","Approved",228
-2023-08-31,"2021 Resident Visa","Declined",12
-2023-08-31,"Dependant Child","Approved",27
-2023-08-31,"Dependant Child","Declined",0
-2023-08-31,"Investor Category","Approved",21
-2023-08-31,"Investor Category","Declined",9
-2023-08-31,"Other","Approved",6
-2023-08-31,"Parent Retirement","Approved",18
-2023-08-31,"Parent Retirement","Declined",6
-2023-08-31,"Partnership","Approved",123
-2023-08-31,"Partnership","Declined",3
-2023-08-31,"Partnership Deferral Skilled","Approved",3
-2023-08-31,"Refugee Family Support Tiers","Approved",3
-2023-08-31,"Residence from Work","Approved",9
-2023-08-31,"Section 61","Approved",0
-2023-08-31,"Skilled Migrant","Approved",9
-2023-08-31,"Skilled Migrant","Declined",9
-2023-08-31,"Straight to Residence","Approved",120
-2023-08-31,"Straight to Residence","Declined",3
-2023-09-30,"2021 Resident Visa","Approved",276
-2023-09-30,"2021 Resident Visa","Declined",12
-2023-09-30,"Dependant Child","Approved",36
-2023-09-30,"Dependant Child","Declined",0
-2023-09-30,"IPT Order","Approved",3
-2023-09-30,"Investor Category","Approved",21
-2023-09-30,"Investor Category","Declined",9
-2023-09-30,"Other","Approved",18
-2023-09-30,"Parent","Approved",3
-2023-09-30,"Parent","Declined",3
-2023-09-30,"Parent Retirement","Approved",9
-2023-09-30,"Parent Retirement","Declined",0
-2023-09-30,"Partnership","Approved",75
-2023-09-30,"Partnership","Declined",9
-2023-09-30,"Residence from Work","Approved",3
-2023-09-30,"Skilled Migrant","Approved",6
-2023-09-30,"Skilled Migrant","Declined",6
-2023-09-30,"Straight to Residence","Approved",39
-2023-10-31,"2021 Resident Visa","Approved",366
-2023-10-31,"2021 Resident Visa","Declined",9
-2023-10-31,"Dependant Child","Approved",27
-2023-10-31,"Dependant Child","Declined",3
-2023-10-31,"Investor Category","Approved",15
-2023-10-31,"Investor Category","Declined",3
-2023-10-31,"Parent","Approved",3
-2023-10-31,"Parent","Declined",3
-2023-10-31,"Parent Retirement","Approved",18
-2023-10-31,"Parent Retirement","Declined",3
-2023-10-31,"Partnership","Approved",42
-2023-10-31,"Partnership","Declined",6
-2023-10-31,"Skilled Migrant","Approved",120
-2023-10-31,"Skilled Migrant","Declined",0
-2023-10-31,"Straight to Residence","Approved",39
-2023-10-31,"Straight to Residence","Declined",6
-2023-11-30,"2021 Resident Visa","Approved",915
-2023-11-30,"Dependant Child","Approved",39
-2023-11-30,"Dependant Child","Declined",0
-2023-11-30,"Investor Category","Approved",24
-2023-11-30,"Investor Category","Declined",6
-2023-11-30,"Other","Approved",18
-2023-11-30,"Other","Declined",0
-2023-11-30,"Parent","Approved",213
-2023-11-30,"Parent","Declined",3
-2023-11-30,"Parent Retirement","Approved",18
-2023-11-30,"Parent Retirement","Declined",3
-2023-11-30,"Partnership","Approved",279
-2023-11-30,"Partnership","Declined",12
-2023-11-30,"Partnership Deferral Skilled","Approved",3
-2023-11-30,"Refugee Family Support Tiers","Approved",3
-2023-11-30,"Residence from Work","Approved",6
-2023-11-30,"SMC Skilled Residence","Declined",6
-2023-11-30,"Skilled Migrant","Approved",753
-2023-11-30,"Skilled Migrant","Declined",6
-2023-11-30,"Straight to Residence","Approved",186
-2023-11-30,"Straight to Residence","Declined",0
-2023-12-31,"2021 Resident Visa","Approved",222
-2023-12-31,"2021 Resident Visa","Declined",3
-2023-12-31,"Dependant Child","Approved",27
-2023-12-31,"Dependant Child","Declined",6
-2023-12-31,"Entrepreneur Category","Approved",3
-2023-12-31,"Investor Category","Approved",18
-2023-12-31,"Investor Category","Declined",12
-2023-12-31,"Other","Approved",9
-2023-12-31,"Parent","Approved",300
-2023-12-31,"Parent","Declined",6
-2023-12-31,"Parent Retirement","Approved",18
-2023-12-31,"Partnership","Approved",162
-2023-12-31,"Partnership","Declined",9
-2023-12-31,"Residence from Work","Approved",3
-2023-12-31,"SMC Skilled Residence","Approved",27
-2023-12-31,"SMC Skilled Residence","Declined",0
-2023-12-31,"Skilled Migrant","Approved",405
-2023-12-31,"Skilled Migrant","Declined",6
-2023-12-31,"Straight to Residence","Approved",99
-2023-12-31,"Straight to Residence","Declined",9
-2024-01-31,"2021 Resident Visa","Approved",243
-2024-01-31,"2021 Resident Visa","Declined",6
-2024-01-31,"Dependant Child","Approved",27
-2024-01-31,"Dependant Child","Declined",0
-2024-01-31,"Entrepreneur Category","Approved",3
-2024-01-31,"Investor Category","Approved",6
-2024-01-31,"Investor Category","Declined",9
-2024-01-31,"Other","Approved",6
-2024-01-31,"Parent","Approved",171
-2024-01-31,"Parent Retirement","Approved",18
-2024-01-31,"Parent Retirement","Declined",3
-2024-01-31,"Partnership","Approved",99
-2024-01-31,"Partnership","Declined",3
-2024-01-31,"Residence from Work","Declined",6
-2024-01-31,"SMC Skilled Residence","Approved",6
-2024-01-31,"Skilled Migrant","Approved",312
-2024-01-31,"Skilled Migrant","Declined",15
-2024-01-31,"Straight to Residence","Approved",51
-2024-01-31,"Straight to Residence","Declined",0
-2024-02-29,"2021 Resident Visa","Approved",90
-2024-02-29,"2021 Resident Visa","Declined",0
-2024-02-29,"Care Workforce Sector","Declined",0
-2024-02-29,"Dependant Child","Approved",45
-2024-02-29,"Dependant Child","Declined",9
-2024-02-29,"Green List","Approved",0
-2024-02-29,"Investor Category","Approved",18
-2024-02-29,"Investor Category","Declined",3
-2024-02-29,"Other","Approved",15
-2024-02-29,"Parent","Approved",81
-2024-02-29,"Parent","Declined",6
-2024-02-29,"Parent Retirement","Approved",18
-2024-02-29,"Parent Retirement","Declined",9
-2024-02-29,"Partnership","Approved",102
-2024-02-29,"Partnership","Declined",15
-2024-02-29,"Partnership Deferral Skilled","Approved",0
-2024-02-29,"Refugee Quota","Approved",6
-2024-02-29,"SMC Skilled Residence","Approved",12
-2024-02-29,"SMC Skilled Residence","Declined",6
-2024-02-29,"Section 61","Approved",3
-2024-02-29,"Skilled Migrant","Approved",150
-2024-02-29,"Skilled Migrant","Declined",18
-2024-02-29,"Straight to Residence","Approved",18
-2024-02-29,"Straight to Residence","Declined",3
-2024-03-31,"2021 Resident Visa","Approved",27
-2024-03-31,"Dependant Child","Approved",36
-2024-03-31,"Dependant Child","Declined",0
-2024-03-31,"Green List","Declined",0
-2024-03-31,"Investor Category","Approved",18
-2024-03-31,"Investor Category","Declined",6
-2024-03-31,"Other","Approved",15
-2024-03-31,"Parent","Approved",51
-2024-03-31,"Parent","Declined",3
-2024-03-31,"Parent Retirement","Approved",9
-2024-03-31,"Parent Retirement","Declined",12
-2024-03-31,"Partnership","Approved",90
-2024-03-31,"Partnership","Declined",6
-2024-03-31,"SMC Skilled Residence","Approved",18
-2024-03-31,"SMC Skilled Residence","Declined",3
-2024-03-31,"Section 61","Approved",0
-2024-03-31,"Skilled Migrant","Approved",90
-2024-03-31,"Skilled Migrant","Declined",15
-2024-03-31,"Straight to Residence","Approved",18
-2024-04-30,"2021 Resident Visa","Approved",27
-2024-04-30,"Dependant Child","Approved",30
-2024-04-30,"Dependant Child","Declined",6
-2024-04-30,"Entrepreneur Category","Approved",3
-2024-04-30,"Investor Category","Approved",9
-2024-04-30,"Investor Category","Declined",6
-2024-04-30,"Other","Approved",15
-2024-04-30,"Other","Declined",6
-2024-04-30,"Parent","Approved",471
-2024-04-30,"Parent","Declined",6
-2024-04-30,"Parent Retirement","Approved",6
-2024-04-30,"Parent Retirement","Declined",6
-2024-04-30,"Partnership","Approved",108
-2024-04-30,"Partnership","Declined",3
-2024-04-30,"Partnership Deferral Skilled","Approved",0
-2024-04-30,"SMC Skilled Residence","Approved",42
-2024-04-30,"SMC Skilled Residence","Declined",6
-2024-04-30,"Section 61","Approved",3
-2024-04-30,"Skilled Migrant","Approved",60
-2024-04-30,"Skilled Migrant","Declined",15
-2024-04-30,"Straight to Residence","Approved",60
-2024-04-30,"Straight to Residence","Declined",12
-2024-05-31,"2021 Resident Visa","Approved",30
-2024-05-31,"2021 Resident Visa","Declined",3
-2024-05-31,"Care Workforce Sector","Approved",0
-2024-05-31,"Dependant Child","Approved",36
-2024-05-31,"Dependant Child","Declined",3
-2024-05-31,"Investor Category","Approved",18
-2024-05-31,"Investor Category","Declined",3
-2024-05-31,"Other","Approved",9
-2024-05-31,"Parent","Approved",69
-2024-05-31,"Parent","Declined",6
-2024-05-31,"Parent Retirement","Approved",9
-2024-05-31,"Parent Retirement","Declined",6
-2024-05-31,"Partnership","Approved",105
-2024-05-31,"Partnership","Declined",9
-2024-05-31,"Partnership Deferral Skilled","Approved",0
-2024-05-31,"SMC Skilled Residence","Approved",12
-2024-05-31,"SMC Skilled Residence","Declined",0
-2024-05-31,"Skilled Migrant","Approved",57
-2024-05-31,"Skilled Migrant","Declined",12
-2024-05-31,"Straight to Residence","Approved",18
-2024-05-31,"Straight to Residence","Declined",3
-2024-06-30,"2021 Resident Visa","Approved",3
-2024-06-30,"Dependant Child","Approved",36
-2024-06-30,"Dependant Child","Declined",3
-2024-06-30,"Entrepreneur Category","Approved",3
-2024-06-30,"Green List","Approved",0
-2024-06-30,"Green List","Declined",3
-2024-06-30,"IPT Order","Approved",0
-2024-06-30,"Investor Category","Approved",21
-2024-06-30,"Investor Category","Declined",6
-2024-06-30,"Other","Approved",6
-2024-06-30,"Parent","Approved",66
-2024-06-30,"Parent","Declined",3
-2024-06-30,"Parent Retirement","Approved",18
-2024-06-30,"Parent Retirement","Declined",12
-2024-06-30,"Partnership","Approved",99
-2024-06-30,"Partnership","Declined",6
-2024-06-30,"SMC Skilled Residence","Approved",18
-2024-06-30,"SMC Skilled Residence","Declined",3
-2024-06-30,"Skilled Migrant","Approved",48
-2024-06-30,"Skilled Migrant","Declined",12
-2024-06-30,"Straight to Residence","Approved",45
-2024-06-30,"Straight to Residence","Declined",3
-2024-07-31,"2021 Resident Visa","Declined",6
-2024-07-31,"Dependant Child","Approved",18
-2024-07-31,"Green List","Declined",0
-2024-07-31,"IPT Order","Approved",0
-2024-07-31,"Investor Category","Approved",12
-2024-07-31,"Investor Category","Declined",6
-2024-07-31,"Other","Approved",9
-2024-07-31,"Parent","Approved",279
-2024-07-31,"Parent","Declined",3
-2024-07-31,"Parent Retirement","Approved",30
-2024-07-31,"Parent Retirement","Declined",12
-2024-07-31,"Partnership","Approved",81
-2024-07-31,"Partnership","Declined",9
-2024-07-31,"Residence from Work","Approved",3
-2024-07-31,"SMC Skilled Residence","Approved",48
-2024-07-31,"SMC Skilled Residence","Declined",3
-2024-07-31,"Skilled Migrant","Approved",33
-2024-07-31,"Skilled Migrant","Declined",9
-2024-07-31,"Straight to Residence","Approved",51
-2024-07-31,"Straight to Residence","Declined",3
-2024-08-31,"2021 Resident Visa","Approved",3
-2024-08-31,"2021 Resident Visa","Declined",3
-2024-08-31,"Dependant Child","Approved",33
-2024-08-31,"Dependant Child","Declined",3
-2024-08-31,"Green List","Approved",9
-2024-08-31,"IPT Order","Approved",3
-2024-08-31,"Investor Category","Approved",3
-2024-08-31,"Investor Category","Declined",12
-2024-08-31,"Other","Approved",18
-2024-08-31,"Other","Declined",3
-2024-08-31,"Parent","Approved",186
-2024-08-31,"Parent","Declined",6
-2024-08-31,"Parent Retirement","Approved",18
-2024-08-31,"Parent Retirement","Declined",3
-2024-08-31,"Partnership","Approved",99
-2024-08-31,"Partnership","Declined",6
-2024-08-31,"Partnership Deferral Skilled","Declined",0
-2024-08-31,"Residence from Work","Approved",30
-2024-08-31,"SMC Skilled Residence","Approved",84
-2024-08-31,"SMC Skilled Residence","Declined",3
-2024-08-31,"Skilled Migrant","Approved",33
-2024-08-31,"Skilled Migrant","Declined",12
-2024-08-31,"Straight to Residence","Approved",66
-2024-08-31,"Straight to Residence","Declined",9
-2024-09-30,"Dependant Child","Approved",42
-2024-09-30,"Green List","Approved",3
-2024-09-30,"Investor Category","Approved",27
-2024-09-30,"Investor Category","Declined",15
-2024-09-30,"Other","Approved",12
-2024-09-30,"Parent","Approved",264
-2024-09-30,"Parent","Declined",6
-2024-09-30,"Parent Retirement","Approved",12
-2024-09-30,"Parent Retirement","Declined",9
-2024-09-30,"Partnership","Approved",105
-2024-09-30,"Partnership","Declined",3
-2024-09-30,"Residence from Work","Approved",9
-2024-09-30,"SMC Skilled Residence","Approved",24
-2024-09-30,"SMC Skilled Residence","Declined",6
-2024-09-30,"Skilled Migrant","Approved",6
-2024-09-30,"Skilled Migrant","Declined",24
-2024-09-30,"Straight to Residence","Approved",60
-2024-09-30,"Straight to Residence","Declined",3
-2024-10-31,"2021 Resident Visa","Approved",6
-2024-10-31,"Dependant Child","Approved",48
-2024-10-31,"Dependant Child","Declined",0
-2024-10-31,"Entrepreneur Category","Approved",3
-2024-10-31,"Green List","Approved",9
-2024-10-31,"Green List","Declined",0
-2024-10-31,"Investor Category","Approved",27
-2024-10-31,"Other","Approved",15
-2024-10-31,"Parent","Approved",294
-2024-10-31,"Parent","Declined",6
-2024-10-31,"Parent Retirement","Approved",24
-2024-10-31,"Partnership","Approved",117
-2024-10-31,"Partnership","Declined",6
-2024-10-31,"Partnership Deferral Skilled","Approved",0
-2024-10-31,"Residence from Work","Approved",21
-2024-10-31,"SMC Skilled Residence","Approved",66
-2024-10-31,"SMC Skilled Residence","Declined",12
-2024-10-31,"Section 61","Approved",3
-2024-10-31,"Skilled Migrant","Approved",18
-2024-10-31,"Skilled Migrant","Declined",6
-2024-10-31,"Straight to Residence","Approved",117
-2024-10-31,"Straight to Residence","Declined",3
-2024-11-30,"2021 Resident Visa","Approved",3
-2024-11-30,"2021 Resident Visa","Declined",6
-2024-11-30,"Dependant Child","Approved",39
-2024-11-30,"Dependant Child","Declined",0
-2024-11-30,"Green List","Approved",6
-2024-11-30,"Investor Category","Approved",6
-2024-11-30,"Investor Category","Declined",3
-2024-11-30,"Other","Approved",9
-2024-11-30,"Parent","Approved",48
-2024-11-30,"Parent","Declined",3
-2024-11-30,"Parent Retirement","Approved",12
-2024-11-30,"Parent Retirement","Declined",6
-2024-11-30,"Partnership","Approved",144
-2024-11-30,"Partnership","Declined",12
-2024-11-30,"Residence from Work","Approved",12
-2024-11-30,"SMC Skilled Residence","Approved",30
-2024-11-30,"SMC Skilled Residence","Declined",3
-2024-11-30,"Skilled Migrant","Approved",15
-2024-11-30,"Skilled Migrant","Declined",15
-2024-11-30,"Straight to Residence","Approved",36
-2024-11-30,"Straight to Residence","Declined",3
-2024-11-30,"Transport Sector","Approved",3
-2024-12-31,"2021 Resident Visa","Declined",3
-2024-12-31,"Care Workforce Sector","Declined",0
-2024-12-31,"Dependant Child","Approved",33
-2024-12-31,"Entrepreneur Category","Approved",6
-2024-12-31,"Green List","Approved",6
-2024-12-31,"Investor Category","Approved",15
-2024-12-31,"Investor Category","Declined",6
-2024-12-31,"Other","Approved",6
-2024-12-31,"Parent Retirement","Approved",3
-2024-12-31,"Parent Retirement","Declined",6
-2024-12-31,"Partnership","Approved",105
-2024-12-31,"Partnership","Declined",6
-2024-12-31,"Residence from Work","Approved",3
-2024-12-31,"SMC Skilled Residence","Approved",27
-2024-12-31,"SMC Skilled Residence","Declined",0
-2024-12-31,"Skilled Migrant","Approved",15
-2024-12-31,"Skilled Migrant","Declined",3
-2024-12-31,"Straight to Residence","Approved",9
-2024-12-31,"Straight to Residence","Declined",3
-2025-01-31,"Dependant Child","Approved",51
-2025-01-31,"Dependant Child","Declined",3
-2025-01-31,"Green List","Approved",3
-2025-01-31,"Investor Category","Approved",9
-2025-01-31,"Investor Category","Declined",6
-2025-01-31,"Other","Approved",9
-2025-01-31,"Parent","Declined",3
-2025-01-31,"Parent Retirement","Approved",45
-2025-01-31,"Parent Retirement","Declined",9
-2025-01-31,"Partnership","Approved",99
-2025-01-31,"Partnership","Declined",3
-2025-01-31,"SMC Skilled Residence","Approved",15
-2025-01-31,"SMC Skilled Residence","Declined",6
-2025-01-31,"Skilled Migrant","Approved",3
-2025-01-31,"Skilled Migrant","Declined",15
-2025-01-31,"Straight to Residence","Approved",21
-2025-01-31,"Straight to Residence","Declined",3
-2025-02-28,"2021 Resident Visa","Approved",3
-2025-02-28,"Dependant Child","Approved",51
-2025-02-28,"Green List","Approved",3
-2025-02-28,"Green List","Declined",0
-2025-02-28,"Investor Category","Approved",9
-2025-02-28,"Other","Approved",9
-2025-02-28,"Parent","Approved",15
-2025-02-28,"Parent","Declined",3
-2025-02-28,"Parent Retirement","Approved",36
-2025-02-28,"Parent Retirement","Declined",6
-2025-02-28,"Partnership","Approved",120
-2025-02-28,"Partnership","Declined",6
-2025-02-28,"Residence from Work","Approved",9
-2025-02-28,"SMC Skilled Residence","Approved",153
-2025-02-28,"SMC Skilled Residence","Declined",3
-2025-02-28,"Skilled Migrant","Approved",9
-2025-02-28,"Skilled Migrant","Declined",15
-2025-02-28,"Straight to Residence","Approved",123
-2025-02-28,"Straight to Residence","Declined",3
-2025-03-31,"2021 Resident Visa","Approved",0
-2025-03-31,"Care Workforce Sector","Approved",3
-2025-03-31,"Dependant Child","Approved",42
-2025-03-31,"Green List","Approved",30
-2025-03-31,"Green List","Declined",3
-2025-03-31,"Investor Category","Approved",9
-2025-03-31,"Investor Category","Declined",9
-2025-03-31,"Other","Approved",18
-2025-03-31,"Parent","Approved",3
-2025-03-31,"Parent","Declined",0
-2025-03-31,"Parent Retirement","Approved",27
-2025-03-31,"Parent Retirement","Declined",21
-2025-03-31,"Partnership","Approved",180
-2025-03-31,"Partnership","Declined",6
-2025-03-31,"Refugee Family Support Tiers","Approved",3
-2025-03-31,"Residence from Work","Approved",18
-2025-03-31,"SMC Skilled Residence","Approved",171
-2025-03-31,"SMC Skilled Residence","Declined",0
-2025-03-31,"Skilled Migrant","Declined",6
-2025-03-31,"Straight to Residence","Approved",114
-2025-03-31,"Straight to Residence","Declined",3
-2025-04-30,"2021 Resident Visa","Approved",3
-2025-04-30,"Care Workforce Sector","Approved",3
-2025-04-30,"Dependant Child","Approved",39
-2025-04-30,"Dependant Child","Declined",6
-2025-04-30,"Entrepreneur Category","Approved",3
-2025-04-30,"Green List","Approved",9
-2025-04-30,"Investor Category","Approved",9
-2025-04-30,"Investor Category","Declined",3
-2025-04-30,"Other","Approved",9
-2025-04-30,"Parent Retirement","Approved",21
-2025-04-30,"Parent Retirement","Declined",6
-2025-04-30,"Partnership","Approved",153
-2025-04-30,"Partnership","Declined",12
-2025-04-30,"Refugee Family Support Tiers","Approved",0
-2025-04-30,"Residence from Work","Approved",18
-2025-04-30,"SMC Skilled Residence","Approved",144
-2025-04-30,"SMC Skilled Residence","Declined",6
-2025-04-30,"Skilled Migrant","Declined",9
-2025-04-30,"Straight to Residence","Approved",123
-2025-05-31,"Care Workforce Sector","Approved",6
-2025-05-31,"Care Workforce Sector","Declined",3
-2025-05-31,"Dependant Child","Approved",39
-2025-05-31,"Dependant Child","Declined",3
-2025-05-31,"Entrepreneur Category","Approved",3
-2025-05-31,"Green List","Approved",9
-2025-05-31,"IPT Order","Approved",3
-2025-05-31,"Investor Category","Approved",9
-2025-05-31,"Investor Category","Declined",6
-2025-05-31,"Other","Approved",3
-2025-05-31,"Parent","Approved",3
-2025-05-31,"Parent","Declined",0
-2025-05-31,"Parent Retirement","Approved",24
-2025-05-31,"Parent Retirement","Declined",3
-2025-05-31,"Partnership","Approved",159
-2025-05-31,"Partnership","Declined",6
-2025-05-31,"Residence from Work","Approved",3
-2025-05-31,"SMC Skilled Residence","Approved",216
-2025-05-31,"SMC Skilled Residence","Declined",3
-2025-05-31,"Section 61","Approved",0
-2025-05-31,"Straight to Residence","Approved",141
-2025-05-31,"Straight to Residence","Declined",3
-2025-05-31,"Transport Sector","Approved",0
-2025-06-30,"Care Workforce Sector","Approved",0
-2025-06-30,"Dependant Child","Approved",30
-2025-06-30,"Dependant Child","Declined",0
-2025-06-30,"Green List","Approved",6
-2025-06-30,"Investor Category","Approved",12
-2025-06-30,"Investor Category","Declined",6
-2025-06-30,"Other","Approved",3
-2025-06-30,"Parent","Approved",6
-2025-06-30,"Parent","Declined",0
-2025-06-30,"Parent Retirement","Approved",33
-2025-06-30,"Parent Retirement","Declined",3
-2025-06-30,"Partnership","Approved",144
-2025-06-30,"Partnership","Declined",15
-2025-06-30,"Residence from Work","Approved",3
-2025-06-30,"SMC Skilled Residence","Approved",102
-2025-06-30,"SMC Skilled Residence","Declined",9
-2025-06-30,"Skilled Migrant","Declined",3
-2025-06-30,"Straight to Residence","Approved",45
-2025-06-30,"Straight to Residence","Declined",3
-2025-06-30,"Transport Sector","Approved",0
-2025-07-31,"Care Workforce Sector","Approved",6
-2025-07-31,"Care Workforce Sector","Declined",3
-2025-07-31,"Dependant Child","Approved",36
-2025-07-31,"Dependant Child","Declined",3
-2025-07-31,"Green List","Approved",6
-2025-07-31,"Investor Category","Approved",12
-2025-07-31,"Investor Category","Declined",3
-2025-07-31,"Other","Approved",9
-2025-07-31,"Parent","Approved",291
-2025-07-31,"Parent","Declined",3
-2025-07-31,"Parent Retirement","Approved",48
-2025-07-31,"Parent Retirement","Declined",3
-2025-07-31,"Partnership","Approved",126
-2025-07-31,"Partnership","Declined",12
-2025-07-31,"Residence from Work","Approved",6
-2025-07-31,"SMC Skilled Residence","Approved",102
-2025-07-31,"SMC Skilled Residence","Declined",0
-2025-07-31,"Skilled Migrant","Approved",3
-2025-07-31,"Skilled Migrant","Declined",3
-2025-07-31,"Straight to Residence","Approved",93
-2025-07-31,"Straight to Residence","Declined",6
-2025-07-31,"Transport Sector","Approved",0
-2025-08-31,"Care Workforce Sector","Approved",6
-2025-08-31,"Care Workforce Sector","Declined",0
-2025-08-31,"Dependant Child","Approved",27
-2025-08-31,"Dependant Child","Declined",3
-2025-08-31,"Green List","Approved",6
-2025-08-31,"Investor Category","Approved",15
-2025-08-31,"Investor Category","Declined",0
-2025-08-31,"Other","Approved",6
-2025-08-31,"Parent","Approved",60
-2025-08-31,"Parent Retirement","Approved",39
-2025-08-31,"Partnership","Approved",120
-2025-08-31,"Partnership","Declined",9
-2025-08-31,"Residence from Work","Approved",9
-2025-08-31,"SMC Skilled Residence","Approved",84
-2025-08-31,"SMC Skilled Residence","Declined",6
-2025-08-31,"Straight to Residence","Approved",81
-2025-08-31,"Straight to Residence","Declined",0
-2025-08-31,"Transport Sector","Approved",9
-2025-09-30,"Care Workforce Sector","Approved",3
-2025-09-30,"Dependant Child","Approved",21
-2025-09-30,"Dependant Child","Declined",3
-2025-09-30,"Green List","Approved",3
-2025-09-30,"Investor Category","Approved",6
-2025-09-30,"Investor Category","Declined",6
-2025-09-30,"Other","Approved",12
-2025-09-30,"Parent","Approved",96
-2025-09-30,"Parent Retirement","Approved",15
-2025-09-30,"Parent Retirement","Declined",6
-2025-09-30,"Partnership","Approved",144
-2025-09-30,"Partnership","Declined",3
-2025-09-30,"Partnership Deferral Skilled","Approved",0
-2025-09-30,"Residence from Work","Approved",3
-2025-09-30,"SMC Skilled Residence","Approved",18
-2025-09-30,"SMC Skilled Residence","Declined",9
-2025-09-30,"Skilled Migrant","Declined",3
-2025-09-30,"Straight to Residence","Approved",18
-2025-09-30,"Straight to Residence","Declined",9
-2025-09-30,"Transport Sector","Approved",0
-2025-10-31,"Care Workforce Sector","Approved",0
-2025-10-31,"Dependant Child","Approved",27
-2025-10-31,"Dependant Child","Declined",0
-2025-10-31,"Green List","Approved",3
-2025-10-31,"Green List","Declined",3
-2025-10-31,"Investor Category","Approved",18
-2025-10-31,"Investor Category","Declined",3
-2025-10-31,"Other","Approved",12
-2025-10-31,"Parent","Approved",69
-2025-10-31,"Parent","Declined",6
-2025-10-31,"Parent Retirement","Approved",15
-2025-10-31,"Parent Retirement","Declined",3
-2025-10-31,"Partnership","Approved",123
-2025-10-31,"Partnership","Declined",6
-2025-10-31,"Partnership Deferral Skilled","Approved",3
-2025-10-31,"Refugee Quota","Approved",0
-2025-10-31,"Residence from Work","Approved",0
-2025-10-31,"SMC Skilled Residence","Approved",30
-2025-10-31,"SMC Skilled Residence","Declined",12
-2025-10-31,"Skilled Migrant","Declined",3
-2025-10-31,"Straight to Residence","Approved",27
-2025-10-31,"Straight to Residence","Declined",6
-2025-10-31,"Transport Sector","Approved",3
-2025-11-30,"Care Workforce Sector","Approved",9
-2025-11-30,"Dependant Child","Approved",15
-2025-11-30,"Dependant Child","Declined",3
-2025-11-30,"Entrepreneur Category","Approved",3
-2025-11-30,"Green List","Approved",6
-2025-11-30,"Investor Category","Approved",21
-2025-11-30,"Investor Category","Declined",6
-2025-11-30,"Other","Approved",15
-2025-11-30,"Parent","Approved",60
-2025-11-30,"Parent","Declined",0
-2025-11-30,"Parent Retirement","Approved",21
-2025-11-30,"Parent Retirement","Declined",0
-2025-11-30,"Partnership","Approved",108
-2025-11-30,"Partnership","Declined",6
-2025-11-30,"Refugee Family Support Tiers","Approved",0
-2025-11-30,"SMC Skilled Residence","Approved",96
-2025-11-30,"SMC Skilled Residence","Declined",12
-2025-11-30,"Straight to Residence","Approved",57
-2025-11-30,"Straight to Residence","Declined",24
-2025-11-30,"Transport Sector","Approved",12
-2025-12-31,"2021 Resident Visa","Declined",3
-2025-12-31,"Care Workforce Sector","Approved",3
-2025-12-31,"Dependant Child","Approved",21
-2025-12-31,"Green List","Approved",12
-2025-12-31,"Investor Category","Approved",15
-2025-12-31,"Other","Approved",12
-2025-12-31,"Parent","Approved",54
-2025-12-31,"Parent","Declined",3
-2025-12-31,"Parent Retirement","Approved",15
-2025-12-31,"Parent Retirement","Declined",3
-2025-12-31,"Partnership","Approved",48
-2025-12-31,"Partnership","Declined",6
-2025-12-31,"SMC Skilled Residence","Approved",156
-2025-12-31,"SMC Skilled Residence","Declined",18
-2025-12-31,"Skilled Migrant","Approved",3
-2025-12-31,"Straight to Residence","Approved",75
-2025-12-31,"Straight to Residence","Declined",15
-2026-01-31,"Dependant Child","Approved",15
-2026-01-31,"Green List","Approved",3
-2026-01-31,"Investor Category","Declined",3
-2026-01-31,"Other","Approved",6
-2026-01-31,"Parent","Approved",63
-2026-01-31,"Parent","Declined",3
-2026-01-31,"Parent Retirement","Approved",30
-2026-01-31,"Parent Retirement","Declined",3
-2026-01-31,"Partnership","Approved",27
-2026-01-31,"Partnership","Declined",6
-2026-01-31,"Partnership Deferral Skilled","Approved",0
-2026-01-31,"SMC Skilled Residence","Approved",15
-2026-01-31,"SMC Skilled Residence","Declined",0
-2026-01-31,"Section 61","Approved",0
-2026-01-31,"Straight to Residence","Approved",24
-2026-01-31,"Straight to Residence","Declined",9
-2026-02-28,"Care Workforce Sector","Approved",3
-2026-02-28,"Care Workforce Sector","Declined",3
-2026-02-28,"Dependant Child","Approved",21
-2026-02-28,"Dependant Child","Declined",0
-2026-02-28,"Entrepreneur Category","Approved",0
-2026-02-28,"Green List","Approved",18
-2026-02-28,"Investor Category","Approved",24
-2026-02-28,"Investor Category","Declined",6
-2026-02-28,"Other","Approved",9
-2026-02-28,"Parent","Approved",87
-2026-02-28,"Parent Retirement","Approved",24
-2026-02-28,"Parent Retirement","Declined",3
-2026-02-28,"Partnership","Approved",144
-2026-02-28,"Partnership","Declined",6
-2026-02-28,"Partnership Deferral Skilled","Approved",3
-2026-02-28,"Residence from Work","Approved",3
-2026-02-28,"SMC Skilled Residence","Approved",186
-2026-02-28,"SMC Skilled Residence","Declined",15
-2026-02-28,"Straight to Residence","Approved",78
-2026-02-28,"Straight to Residence","Declined",12
-2026-03-31,"Care Workforce Sector","Approved",6
-2026-03-31,"Dependant Child","Approved",18
-2026-03-31,"Dependant Child","Declined",3
-2026-03-31,"Entrepreneur Category","Approved",3
-2026-03-31,"Green List","Approved",12
-2026-03-31,"Investor Category","Approved",6
-2026-03-31,"Investor Category","Declined",9
-2026-03-31,"Other","Approved",18
-2026-03-31,"Parent","Approved",93
-2026-03-31,"Parent","Declined",3
-2026-03-31,"Parent Retirement","Approved",54
-2026-03-31,"Parent Retirement","Declined",3
-2026-03-31,"Partnership","Approved",141
-2026-03-31,"Partnership","Declined",15
-2026-03-31,"Residence from Work","Approved",3
-2026-03-31,"SMC Skilled Residence","Approved",246
-2026-03-31,"SMC Skilled Residence","Declined",3
-2026-03-31,"Straight to Residence","Approved",93
-2026-03-31,"Straight to Residence","Declined",9
-2026-04-30,"Care Workforce Sector","Approved",6
-2026-04-30,"Dependant Child","Approved",15
-2026-04-30,"Dependant Child","Declined",0
-2026-04-30,"Entrepreneur Category","Approved",3
-2026-04-30,"Green List","Approved",12
-2026-04-30,"Investor Category","Approved",27
-2026-04-30,"Investor Category","Declined",21
-2026-04-30,"Other","Approved",6
-2026-04-30,"Parent","Approved",90
-2026-04-30,"Parent","Declined",3
-2026-04-30,"Parent Retirement","Approved",21
-2026-04-30,"Parent Retirement","Declined",3
-2026-04-30,"Partnership","Approved",120
-2026-04-30,"Partnership","Declined",9
-2026-04-30,"Refugee Family Support Tiers","Approved",3
-2026-04-30,"Residence from Work","Approved",3
-2026-04-30,"SMC Skilled Residence","Approved",201
-2026-04-30,"SMC Skilled Residence","Declined",3
-2026-04-30,"Straight to Residence","Approved",105
-2026-04-30,"Straight to Residence","Declined",3
-2026-04-30,"Transport Sector","Approved",3
-2026-05-31,"Care Workforce Sector","Approved",15
-2026-05-31,"Dependant Child","Approved",15
-2026-05-31,"Dependant Child","Declined",3
-2026-05-31,"Entrepreneur Category","Approved",6
-2026-05-31,"Green List","Approved",39
-2026-05-31,"Investor Category","Approved",18
-2026-05-31,"Investor Category","Declined",9
-2026-05-31,"Other","Approved",3
-2026-05-31,"Parent","Approved",123
-2026-05-31,"Parent","Declined",6
-2026-05-31,"Parent Retirement","Approved",15
-2026-05-31,"Parent Retirement","Declined",6
-2026-05-31,"Partnership","Approved",81
-2026-05-31,"Partnership","Declined",3
-2026-05-31,"Refugee Family Support Tiers","Approved",3
-2026-05-31,"Residence from Work","Approved",3
-2026-05-31,"SMC Skilled Residence","Approved",294
-2026-05-31,"Straight to Residence","Approved",186
-2026-05-31,"Straight to Residence","Declined",9
-2026-05-31,"Transport Sector","Approved",12
-2026-06-30,"2021 Resident Visa","Declined",3
-2026-06-30,"Care Workforce Sector","Approved",27
-2026-06-30,"Dependant Child","Approved",18
-2026-06-30,"Dependant Child","Declined",3
-2026-06-30,"Entrepreneur Category","Approved",3
-2026-06-30,"Green List","Approved",21
-2026-06-30,"Green List","Declined",3
-2026-06-30,"Investor Category","Approved",33
-2026-06-30,"Investor Category","Declined",6
-2026-06-30,"Other","Approved",9
-2026-06-30,"Parent","Approved",33
-2026-06-30,"Parent","Declined",0
-2026-06-30,"Parent Retirement","Approved",18
-2026-06-30,"Parent Retirement","Declined",3
-2026-06-30,"Partnership","Approved",90
-2026-06-30,"Partnership","Declined",9
-2026-06-30,"Partnership Deferral Skilled","Declined",3
-2026-06-30,"SMC Skilled Residence","Approved",348
-2026-06-30,"SMC Skilled Residence","Declined",6
-2026-06-30,"Straight to Residence","Approved",159
-2026-06-30,"Straight to Residence","Declined",12
-2026-06-30,"Transport Sector","Approved",0
-2026-07-31,"2021 Resident Visa","Declined",3
-2026-07-31,"Care Workforce Sector","Approved",6
-2026-07-31,"Dependant Child","Approved",27
-2026-07-31,"Dependant Child","Declined",0
-2026-07-31,"Entrepreneur Category","Approved",3
-2026-07-31,"Green List","Approved",12
-2026-07-31,"Green List","Declined",0
-2026-07-31,"Investor Category","Approved",18
-2026-07-31,"Investor Category","Declined",3
-2026-07-31,"Other","Approved",12
-2026-07-31,"Parent","Approved",186
-2026-07-31,"Parent","Declined",3
-2026-07-31,"Parent Retirement","Approved",27
-2026-07-31,"Parent Retirement","Declined",3
-2026-07-31,"Partnership","Approved",123
-2026-07-31,"Partnership","Declined",0
-2026-07-31,"Partnership Deferral Skilled","Approved",0
-2026-07-31,"Refugee Family Support Tiers","Approved",0
-2026-07-31,"SMC Skilled Residence","Approved",150
-2026-07-31,"SMC Skilled Residence","Declined",12
-2026-07-31,"Straight to Residence","Approved",51
-2026-07-31,"Straight to Residence","Declined",6
-2026-07-31,"Transport Sector","Approved",0
-2026-08-31,"2021 Resident Visa","Declined",3
-2026-08-31,"Care Workforce Sector","Approved",3
-2026-08-31,"Dependant Child","Approved",39
-2026-08-31,"Dependant Child","Declined",6
-2026-08-31,"Green List","Approved",9
-2026-08-31,"Investor Category","Approved",18
-2026-08-31,"Investor Category","Declined",9
-2026-08-31,"Other","Approved",9
-2026-08-31,"Parent","Approved",102
-2026-08-31,"Parent","Declined",3
-2026-08-31,"Parent Retirement","Approved",15
-2026-08-31,"Parent Retirement","Declined",6
-2026-08-31,"Partnership","Approved",93
-2026-08-31,"Partnership","Declined",3
-2026-08-31,"Partnership Deferral Skilled","Approved",3
-2026-08-31,"Refugee Family Support Tiers","Approved",3
-2026-08-31,"SMC Skilled Residence","Approved",201
-2026-08-31,"SMC Skilled Residence","Declined",3
-2026-08-31,"Section 61","Approved",0
-2026-08-31,"Straight to Residence","Approved",60
-2026-08-31,"Straight to Residence","Declined",3
-2026-09-30,"Dependant Child","Approved",48
-2026-09-30,"Dependant Child","Declined",0
-2026-09-30,"Green List","Approved",6
-2026-09-30,"Green List","Declined",0
-2026-09-30,"Investor Category","Approved",18
-2026-09-30,"Investor Category","Declined",6
-2026-09-30,"Other","Approved",18
-2026-09-30,"Parent","Approved",108
-2026-09-30,"Parent","Declined",6
-2026-09-30,"Parent Retirement","Approved",18
-2026-09-30,"Parent Retirement","Declined",9
-2026-09-30,"Partnership","Approved",78
-2026-09-30,"Partnership","Declined",9
-2026-09-30,"Refugee Family Support Tiers","Approved",0
-2026-09-30,"SMC Skilled Residence","Approved",78
-2026-09-30,"SMC Skilled Residence","Declined",6
-2026-09-30,"Skilled Migrant","Declined",3
-2026-09-30,"Straight to Residence","Approved",30
-2026-09-30,"Straight to Residence","Declined",6
-2026-09-30,"Transport Sector","Approved",3
-2026-10-31,"Care Workforce Sector","Approved",3
-2026-10-31,"Dependant Child","Approved",30
-2026-10-31,"Dependant Child","Declined",3
-2026-10-31,"Green List","Approved",9
-2026-10-31,"Investor Category","Approved",12
-2026-10-31,"Investor Category","Declined",6
-2026-10-31,"Other","Approved",21
-2026-10-31,"Parent","Approved",102
-2026-10-31,"Parent","Declined",6
-2026-10-31,"Parent Retirement","Approved",18
-2026-10-31,"Parent Retirement","Declined",9
-2026-10-31,"Partnership","Approved",81
-2026-10-31,"Partnership","Declined",6
-2026-10-31,"Partnership Deferral Skilled","Approved",0
-2026-10-31,"SMC Skilled Residence","Approved",135
-2026-10-31,"SMC Skilled Residence","Declined",15
-2026-10-31,"Straight to Residence","Approved",30
-2026-10-31,"Straight to Residence","Declined",3
-2026-10-31,"Transport Sector","Approved",3
+"Date","Decision Type","Application Substream","Count"
+2016-07-31,"Approved","Adult Child",15
+2016-07-31,"Approved","Dependant Child",21
+2016-07-31,"Approved","Entrepreneur Category",69
+2016-07-31,"Approved","Investor Category",66
+2016-07-31,"Approved","Other",12
+2016-07-31,"Approved","Parent",441
+2016-07-31,"Approved","Partnership",156
+2016-07-31,"Approved","Partnership Deferral Skilled",0
+2016-07-31,"Approved","Refugee Quota",0
+2016-07-31,"Approved","Residence from Work",27
+2016-07-31,"Approved","Sibling",135
+2016-07-31,"Approved","Skilled Migrant",183
+2016-07-31,"Declined","Dependant Child",3
+2016-07-31,"Declined","Entrepreneur Category",9
+2016-07-31,"Declined","Investor Category",33
+2016-07-31,"Declined","Parent",12
+2016-07-31,"Declined","Partnership",15
+2016-07-31,"Declined","Sibling",12
+2016-07-31,"Declined","Skilled Migrant",39
+2016-08-31,"Approved","Adult Child",3
+2016-08-31,"Approved","Dependant Child",27
+2016-08-31,"Approved","Entrepreneur Category",45
+2016-08-31,"Approved","Investor Category",87
+2016-08-31,"Approved","Other",9
+2016-08-31,"Approved","Parent",222
+2016-08-31,"Approved","Partnership",183
+2016-08-31,"Approved","Residence from Work",24
+2016-08-31,"Approved","Sibling",24
+2016-08-31,"Approved","Skilled Migrant",195
+2016-08-31,"Declined","Adult Child",3
+2016-08-31,"Declined","Entrepreneur Category",12
+2016-08-31,"Declined","Investor Category",66
+2016-08-31,"Declined","Parent",18
+2016-08-31,"Declined","Parent Retirement",0
+2016-08-31,"Declined","Partnership",9
+2016-08-31,"Declined","Residence from Work",0
+2016-08-31,"Declined","Skilled Migrant",36
+2016-09-30,"Approved","Dependant Child",24
+2016-09-30,"Approved","Entrepreneur Category",51
+2016-09-30,"Approved","Investor Category",117
+2016-09-30,"Approved","Parent",165
+2016-09-30,"Approved","Parent Retirement",3
+2016-09-30,"Approved","Partnership",132
+2016-09-30,"Approved","Partnership Deferral Skilled",3
+2016-09-30,"Approved","Refugee Family Support Tiers",0
+2016-09-30,"Approved","Residence from Work",27
+2016-09-30,"Approved","Sibling",3
+2016-09-30,"Approved","Skilled Migrant",291
+2016-09-30,"Declined","Dependant Child",3
+2016-09-30,"Declined","Entrepreneur Category",6
+2016-09-30,"Declined","Investor Category",39
+2016-09-30,"Declined","Parent",15
+2016-09-30,"Declined","Partnership",6
+2016-09-30,"Declined","Skilled Migrant",30
+2016-10-31,"Approved","Adult Child",3
+2016-10-31,"Approved","Dependant Child",9
+2016-10-31,"Approved","Entrepreneur Category",54
+2016-10-31,"Approved","Investor Category",135
+2016-10-31,"Approved","Other",3
+2016-10-31,"Approved","Parent",36
+2016-10-31,"Approved","Parent Retirement",0
+2016-10-31,"Approved","Partnership",132
+2016-10-31,"Approved","Refugee Family Support Tiers",3
+2016-10-31,"Approved","Residence from Work",18
+2016-10-31,"Approved","Section 61",3
+2016-10-31,"Approved","Sibling",6
+2016-10-31,"Approved","Skilled Migrant",153
+2016-10-31,"Declined","Entrepreneur Category",9
+2016-10-31,"Declined","Investor Category",15
+2016-10-31,"Declined","Parent",9
+2016-10-31,"Declined","Parent Retirement",3
+2016-10-31,"Declined","Partnership",9
+2016-10-31,"Declined","Refugee Family Support Tiers",0
+2016-10-31,"Declined","Residence from Work",6
+2016-10-31,"Declined","Skilled Migrant",36
+2016-11-30,"Approved","Dependant Child",21
+2016-11-30,"Approved","Entrepreneur Category",33
+2016-11-30,"Approved","Investor Category",69
+2016-11-30,"Approved","Other",9
+2016-11-30,"Approved","Parent",33
+2016-11-30,"Approved","Parent Retirement",3
+2016-11-30,"Approved","Partnership",105
+2016-11-30,"Approved","Refugee Family Support Tiers",3
+2016-11-30,"Approved","Residence from Work",33
+2016-11-30,"Approved","Sibling",3
+2016-11-30,"Approved","Skilled Migrant",213
+2016-11-30,"Declined","Dependant Child",3
+2016-11-30,"Declined","Entrepreneur Category",9
+2016-11-30,"Declined","Investor Category",12
+2016-11-30,"Declined","Parent",3
+2016-11-30,"Declined","Partnership",6
+2016-11-30,"Declined","Skilled Migrant",45
+2016-12-31,"Approved","Dependant Child",12
+2016-12-31,"Approved","Entrepreneur Category",27
+2016-12-31,"Approved","Investor Category",33
+2016-12-31,"Approved","Other",3
+2016-12-31,"Approved","Parent",42
+2016-12-31,"Approved","Parent Retirement",3
+2016-12-31,"Approved","Partnership",129
+2016-12-31,"Approved","Refugee Family Support Tiers",3
+2016-12-31,"Approved","Residence from Work",15
+2016-12-31,"Approved","Sibling",9
+2016-12-31,"Approved","Skilled Migrant",180
+2016-12-31,"Declined","Dependant Child",0
+2016-12-31,"Declined","Entrepreneur Category",0
+2016-12-31,"Declined","Parent",6
+2016-12-31,"Declined","Partnership",6
+2016-12-31,"Declined","Skilled Migrant",45
+2017-01-31,"Approved","Dependant Child",18
+2017-01-31,"Approved","Entrepreneur Category",54
+2017-01-31,"Approved","Investor Category",63
+2017-01-31,"Approved","Other",6
+2017-01-31,"Approved","Parent",27
+2017-01-31,"Approved","Parent Retirement",3
+2017-01-31,"Approved","Partnership",132
+2017-01-31,"Approved","Partnership Deferral Skilled",3
+2017-01-31,"Approved","Residence from Work",27
+2017-01-31,"Approved","Skilled Migrant",198
+2017-01-31,"Declined","Dependant Child",3
+2017-01-31,"Declined","Employee of businesses",3
+2017-01-31,"Declined","Investor Category",18
+2017-01-31,"Declined","Parent",0
+2017-01-31,"Declined","Partnership",3
+2017-01-31,"Declined","Skilled Migrant",36
+2017-02-28,"Approved","Dependant Child",30
+2017-02-28,"Approved","Entrepreneur Category",24
+2017-02-28,"Approved","Investor Category",123
+2017-02-28,"Approved","Other",3
+2017-02-28,"Approved","Parent",30
+2017-02-28,"Approved","Parent Retirement",3
+2017-02-28,"Approved","Partnership",162
+2017-02-28,"Approved","Partnership Deferral Skilled",3
+2017-02-28,"Approved","Residence from Work",27
+2017-02-28,"Approved","Skilled Migrant",288
+2017-02-28,"Declined","Dependant Child",3
+2017-02-28,"Declined","Investor Category",60
+2017-02-28,"Declined","Parent",3
+2017-02-28,"Declined","Partnership",6
+2017-02-28,"Declined","Skilled Migrant",24
+2017-03-31,"Approved","Dependant Child",15
+2017-03-31,"Approved","Entrepreneur Category",12
+2017-03-31,"Approved","Investor Category",162
+2017-03-31,"Approved","Parent",33
+2017-03-31,"Approved","Partnership",117
+2017-03-31,"Approved","Partnership Deferral Family",0
+2017-03-31,"Approved","Partnership Deferral Skilled",3
+2017-03-31,"Approved","Residence from Work",45
+2017-03-31,"Approved","Skilled Migrant",285
+2017-03-31,"Declined","Dependant Child",3
+2017-03-31,"Declined","Entrepreneur Category",6
+2017-03-31,"Declined","Investor Category",30
+2017-03-31,"Declined","Other",0
+2017-03-31,"Declined","Parent",3
+2017-03-31,"Declined","Parent Retirement",3
+2017-03-31,"Declined","Partnership",3
+2017-03-31,"Declined","Residence from Work",6
+2017-03-31,"Declined","Skilled Migrant",45
+2017-04-30,"Approved","Dependant Child",12
+2017-04-30,"Approved","Entrepreneur Category",15
+2017-04-30,"Approved","Investor Category",96
+2017-04-30,"Approved","Parent",15
+2017-04-30,"Approved","Partnership",63
+2017-04-30,"Approved","Partnership Deferral Skilled",0
+2017-04-30,"Approved","Residence from Work",21
+2017-04-30,"Approved","Section 61",3
+2017-04-30,"Approved","Skilled Migrant",162
+2017-04-30,"Declined","Dependant Child",0
+2017-04-30,"Declined","Entrepreneur Category",3
+2017-04-30,"Declined","Investor Category",72
+2017-04-30,"Declined","Partnership",6
+2017-04-30,"Declined","Residence from Work",6
+2017-04-30,"Declined","Skilled Migrant",33
+2017-05-31,"Approved","Dependant Child",15
+2017-05-31,"Approved","Entrepreneur Category",36
+2017-05-31,"Approved","Investor Category",84
+2017-05-31,"Approved","Other",3
+2017-05-31,"Approved","Parent",6
+2017-05-31,"Approved","Parent Retirement",0
+2017-05-31,"Approved","Partnership",153
+2017-05-31,"Approved","Partnership Deferral Skilled",0
+2017-05-31,"Approved","Refugee Family Support Tiers",0
+2017-05-31,"Approved","Residence from Work",39
+2017-05-31,"Approved","Skilled Migrant",312
+2017-05-31,"Declined","Dependant Child",0
+2017-05-31,"Declined","Investor Category",18
+2017-05-31,"Declined","Other",0
+2017-05-31,"Declined","Parent",0
+2017-05-31,"Declined","Partnership",12
+2017-05-31,"Declined","Partnership Deferral Skilled",3
+2017-05-31,"Declined","Skilled Migrant",69
+2017-06-30,"Approved","Dependant Child",9
+2017-06-30,"Approved","Entrepreneur Category",45
+2017-06-30,"Approved","Investor Category",108
+2017-06-30,"Approved","Other",3
+2017-06-30,"Approved","Parent",6
+2017-06-30,"Approved","Partnership",216
+2017-06-30,"Approved","Partnership Deferral Skilled",3
+2017-06-30,"Approved","Residence from Work",27
+2017-06-30,"Approved","Section 61",0
+2017-06-30,"Approved","Sibling",3
+2017-06-30,"Approved","Skilled Migrant",426
+2017-06-30,"Declined","Dependant Child",6
+2017-06-30,"Declined","Entrepreneur Category",12
+2017-06-30,"Declined","Investor Category",42
+2017-06-30,"Declined","Parent",3
+2017-06-30,"Declined","Partnership",9
+2017-06-30,"Declined","Partnership Deferral Skilled",0
+2017-06-30,"Declined","Residence from Work",0
+2017-06-30,"Declined","Skilled Migrant",114
+2017-07-31,"Approved","Dependant Child",9
+2017-07-31,"Approved","Entrepreneur Category",9
+2017-07-31,"Approved","Investor Category",93
+2017-07-31,"Approved","Other",6
+2017-07-31,"Approved","Parent",15
+2017-07-31,"Approved","Parent Retirement",6
+2017-07-31,"Approved","Partnership",117
+2017-07-31,"Approved","Partnership Deferral Family",3
+2017-07-31,"Approved","Residence from Work",21
+2017-07-31,"Approved","Section 61",0
+2017-07-31,"Approved","Sibling",3
+2017-07-31,"Approved","Skilled Migrant",87
+2017-07-31,"Declined","Dependant Child",3
+2017-07-31,"Declined","Entrepreneur Category",12
+2017-07-31,"Declined","Investor Category",12
+2017-07-31,"Declined","Parent",6
+2017-07-31,"Declined","Parent Retirement",0
+2017-07-31,"Declined","Partnership",3
+2017-07-31,"Declined","Skilled Migrant",54
+2017-08-31,"Approved","Dependant Child",12
+2017-08-31,"Approved","Entrepreneur Category",12
+2017-08-31,"Approved","Investor Category",81
+2017-08-31,"Approved","Other",6
+2017-08-31,"Approved","Parent",9
+2017-08-31,"Approved","Partnership",78
+2017-08-31,"Approved","Residence from Work",9
+2017-08-31,"Approved","Section 61",0
+2017-08-31,"Approved","Sibling",3
+2017-08-31,"Approved","Skilled Migrant",135
+2017-08-31,"Declined","Dependant Child",3
+2017-08-31,"Declined","Entrepreneur Category",15
+2017-08-31,"Declined","Investor Category",6
+2017-08-31,"Declined","Other",3
+2017-08-31,"Declined","Parent",3
+2017-08-31,"Declined","Partnership",6
+2017-08-31,"Declined","Residence from Work",0
+2017-08-31,"Declined","Skilled Migrant",60
+2017-09-30,"Approved","Dependant Child",21
+2017-09-30,"Approved","Entrepreneur Category",9
+2017-09-30,"Approved","Investor Category",48
+2017-09-30,"Approved","Other",6
+2017-09-30,"Approved","Parent",12
+2017-09-30,"Approved","Parent Retirement",6
+2017-09-30,"Approved","Partnership",30
+2017-09-30,"Approved","Partnership Deferral Family",0
+2017-09-30,"Approved","Residence from Work",27
+2017-09-30,"Approved","Skilled Migrant",81
+2017-09-30,"Declined","Dependant Child",3
+2017-09-30,"Declined","Entrepreneur Category",12
+2017-09-30,"Declined","Investor Category",51
+2017-09-30,"Declined","Parent",6
+2017-09-30,"Declined","Parent Retirement",9
+2017-09-30,"Declined","Partnership",6
+2017-09-30,"Declined","Residence from Work",3
+2017-09-30,"Declined","Skilled Migrant",54
+2017-10-31,"Approved","Dependant Child",18
+2017-10-31,"Approved","Entrepreneur Category",15
+2017-10-31,"Approved","Investor Category",60
+2017-10-31,"Approved","Parent",42
+2017-10-31,"Approved","Parent Retirement",0
+2017-10-31,"Approved","Partnership",57
+2017-10-31,"Approved","Residence from Work",33
+2017-10-31,"Approved","Skilled Migrant",102
+2017-10-31,"Declined","Dependant Child",3
+2017-10-31,"Declined","Entrepreneur Category",15
+2017-10-31,"Declined","Investor Category",21
+2017-10-31,"Declined","Parent",3
+2017-10-31,"Declined","Parent Retirement",9
+2017-10-31,"Declined","Partnership",3
+2017-10-31,"Declined","Residence from Work",0
+2017-10-31,"Declined","Skilled Migrant",66
+2017-11-30,"Approved","Dependant Child",21
+2017-11-30,"Approved","Entrepreneur Category",12
+2017-11-30,"Approved","Investor Category",48
+2017-11-30,"Approved","Other",9
+2017-11-30,"Approved","Parent",72
+2017-11-30,"Approved","Partnership",33
+2017-11-30,"Approved","Residence from Work",63
+2017-11-30,"Approved","Sibling",6
+2017-11-30,"Approved","Skilled Migrant",72
+2017-11-30,"Declined","Dependant Child",6
+2017-11-30,"Declined","Entrepreneur Category",30
+2017-11-30,"Declined","Investor Category",6
+2017-11-30,"Declined","Parent",12
+2017-11-30,"Declined","Parent Retirement",0
+2017-11-30,"Declined","Partnership",6
+2017-11-30,"Declined","Residence from Work",3
+2017-11-30,"Declined","Skilled Migrant",69
+2017-12-31,"Approved","Dependant Child",9
+2017-12-31,"Approved","Entrepreneur Category",9
+2017-12-31,"Approved","Investor Category",21
+2017-12-31,"Approved","Parent",39
+2017-12-31,"Approved","Parent Retirement",3
+2017-12-31,"Approved","Partnership",75
+2017-12-31,"Approved","Partnership Deferral Skilled",0
+2017-12-31,"Approved","Residence from Work",48
+2017-12-31,"Approved","Skilled Migrant",159
+2017-12-31,"Declined","Dependant Child",3
+2017-12-31,"Declined","Entrepreneur Category",18
+2017-12-31,"Declined","Investor Category",51
+2017-12-31,"Declined","Parent",6
+2017-12-31,"Declined","Parent Retirement",6
+2017-12-31,"Declined","Partnership",6
+2017-12-31,"Declined","Residence from Work",6
+2017-12-31,"Declined","Skilled Migrant",42
+2018-01-31,"Approved","Dependant Child",12
+2018-01-31,"Approved","Entrepreneur Category",6
+2018-01-31,"Approved","Investor Category",12
+2018-01-31,"Approved","Other",6
+2018-01-31,"Approved","Parent",33
+2018-01-31,"Approved","Parent Retirement",6
+2018-01-31,"Approved","Partnership",105
+2018-01-31,"Approved","Residence from Work",33
+2018-01-31,"Approved","Section 61",3
+2018-01-31,"Approved","Skilled Migrant",225
+2018-01-31,"Declined","Dependant Child",3
+2018-01-31,"Declined","Entrepreneur Category",12
+2018-01-31,"Declined","Investor Category",30
+2018-01-31,"Declined","Parent",9
+2018-01-31,"Declined","Parent Retirement",3
+2018-01-31,"Declined","Partnership",6
+2018-01-31,"Declined","Skilled Migrant",33
+2018-02-28,"Approved","Dependant Child",9
+2018-02-28,"Approved","Entrepreneur Category",24
+2018-02-28,"Approved","Investor Category",24
+2018-02-28,"Approved","Other",0
+2018-02-28,"Approved","Parent",51
+2018-02-28,"Approved","Partnership",99
+2018-02-28,"Approved","Residence from Work",66
+2018-02-28,"Approved","Skilled Migrant",426
+2018-02-28,"Declined","Dependant Child",3
+2018-02-28,"Declined","Employee of businesses",3
+2018-02-28,"Declined","Entrepreneur Category",18
+2018-02-28,"Declined","Investor Category",36
+2018-02-28,"Declined","Parent",9
+2018-02-28,"Declined","Partnership",12
+2018-02-28,"Declined","Skilled Migrant",42
+2018-03-31,"Approved","Dependant Child",18
+2018-03-31,"Approved","Entrepreneur Category",24
+2018-03-31,"Approved","Investor Category",60
+2018-03-31,"Approved","Other",12
+2018-03-31,"Approved","Parent",42
+2018-03-31,"Approved","Partnership",219
+2018-03-31,"Approved","Partnership Deferral Skilled",3
+2018-03-31,"Approved","Residence from Work",75
+2018-03-31,"Approved","Skilled Migrant",450
+2018-03-31,"Declined","Dependant Child",6
+2018-03-31,"Declined","Entrepreneur Category",27
+2018-03-31,"Declined","Investor Category",27
+2018-03-31,"Declined","Parent",6
+2018-03-31,"Declined","Partnership",6
+2018-03-31,"Declined","Skilled Migrant",36
+2018-04-30,"Approved","Dependant Child",21
+2018-04-30,"Approved","Entrepreneur Category",12
+2018-04-30,"Approved","Investor Category",78
+2018-04-30,"Approved","Other",3
+2018-04-30,"Approved","Parent",183
+2018-04-30,"Approved","Parent Retirement",6
+2018-04-30,"Approved","Partnership",138
+2018-04-30,"Approved","Partnership Deferral Skilled",3
+2018-04-30,"Approved","Residence from Work",24
+2018-04-30,"Approved","Section 61",3
+2018-04-30,"Approved","Skilled Migrant",378
+2018-04-30,"Declined","Entrepreneur Category",6
+2018-04-30,"Declined","Investor Category",12
+2018-04-30,"Declined","Parent",12
+2018-04-30,"Declined","Partnership",9
+2018-04-30,"Declined","Skilled Migrant",27
+2018-05-31,"Approved","Dependant Child",18
+2018-05-31,"Approved","Entrepreneur Category",21
+2018-05-31,"Approved","Investor Category",72
+2018-05-31,"Approved","Other",3
+2018-05-31,"Approved","Parent",180
+2018-05-31,"Approved","Parent Retirement",15
+2018-05-31,"Approved","Partnership",84
+2018-05-31,"Approved","Partnership Deferral Skilled",0
+2018-05-31,"Approved","Refugee Family Support Tiers",6
+2018-05-31,"Approved","Residence from Work",18
+2018-05-31,"Approved","Skilled Migrant",246
+2018-05-31,"Declined","Dependant Child",0
+2018-05-31,"Declined","Entrepreneur Category",21
+2018-05-31,"Declined","Investor Category",6
+2018-05-31,"Declined","Other",0
+2018-05-31,"Declined","Parent",21
+2018-05-31,"Declined","Partnership",9
+2018-05-31,"Declined","Skilled Migrant",36
+2018-06-30,"Approved","Dependant Child",21
+2018-06-30,"Approved","Entrepreneur Category",21
+2018-06-30,"Approved","Investor Category",87
+2018-06-30,"Approved","Other",9
+2018-06-30,"Approved","Parent",144
+2018-06-30,"Approved","Parent Retirement",6
+2018-06-30,"Approved","Partnership",15
+2018-06-30,"Approved","Refugee Family Support Tiers",3
+2018-06-30,"Approved","Residence from Work",6
+2018-06-30,"Approved","Section 61",6
+2018-06-30,"Approved","Skilled Migrant",135
+2018-06-30,"Declined","Dependant Child",0
+2018-06-30,"Declined","Entrepreneur Category",18
+2018-06-30,"Declined","Investor Category",30
+2018-06-30,"Declined","Parent",15
+2018-06-30,"Declined","Parent Retirement",3
+2018-06-30,"Declined","Partnership",6
+2018-06-30,"Declined","Skilled Migrant",33
+2018-07-31,"Approved","Dependant Child",27
+2018-07-31,"Approved","Entrepreneur Category",3
+2018-07-31,"Approved","Investor Category",60
+2018-07-31,"Approved","Other",3
+2018-07-31,"Approved","Parent",48
+2018-07-31,"Approved","Parent Retirement",9
+2018-07-31,"Approved","Partnership",78
+2018-07-31,"Approved","Partnership Deferral Skilled",0
+2018-07-31,"Approved","Residence from Work",18
+2018-07-31,"Approved","Section 61",0
+2018-07-31,"Approved","Skilled Migrant",75
+2018-07-31,"Declined","Dependant Child",3
+2018-07-31,"Declined","Entrepreneur Category",12
+2018-07-31,"Declined","Investor Category",3
+2018-07-31,"Declined","Parent",6
+2018-07-31,"Declined","Parent Retirement",0
+2018-07-31,"Declined","Partnership",9
+2018-07-31,"Declined","Skilled Migrant",33
+2018-08-31,"Approved","Dependant Child",21
+2018-08-31,"Approved","Entrepreneur Category",12
+2018-08-31,"Approved","Investor Category",39
+2018-08-31,"Approved","Other",9
+2018-08-31,"Approved","Parent",66
+2018-08-31,"Approved","Parent Retirement",6
+2018-08-31,"Approved","Partnership",111
+2018-08-31,"Approved","Partnership Deferral Skilled",0
+2018-08-31,"Approved","Residence from Work",27
+2018-08-31,"Approved","Skilled Migrant",63
+2018-08-31,"Declined","Dependant Child",3
+2018-08-31,"Declined","Entrepreneur Category",15
+2018-08-31,"Declined","Investor Category",9
+2018-08-31,"Declined","Parent",3
+2018-08-31,"Declined","Partnership",12
+2018-08-31,"Declined","Skilled Migrant",21
+2018-09-30,"Approved","Dependant Child",12
+2018-09-30,"Approved","Investor Category",30
+2018-09-30,"Approved","Other",6
+2018-09-30,"Approved","Parent",18
+2018-09-30,"Approved","Parent Retirement",3
+2018-09-30,"Approved","Partnership",48
+2018-09-30,"Approved","Residence from Work",6
+2018-09-30,"Approved","Section 61",0
+2018-09-30,"Approved","Skilled Migrant",39
+2018-09-30,"Declined","Dependant Child",0
+2018-09-30,"Declined","Entrepreneur Category",15
+2018-09-30,"Declined","Investor Category",6
+2018-09-30,"Declined","Other",0
+2018-09-30,"Declined","Parent",6
+2018-09-30,"Declined","Parent Retirement",3
+2018-09-30,"Declined","Partnership",9
+2018-09-30,"Declined","Skilled Migrant",9
+2018-10-31,"Approved","Dependant Child",12
+2018-10-31,"Approved","Entrepreneur Category",3
+2018-10-31,"Approved","Investor Category",27
+2018-10-31,"Approved","Other",9
+2018-10-31,"Approved","Parent",21
+2018-10-31,"Approved","Parent Retirement",3
+2018-10-31,"Approved","Partnership",102
+2018-10-31,"Approved","Residence from Work",12
+2018-10-31,"Approved","Skilled Migrant",66
+2018-10-31,"Declined","Dependant Child",3
+2018-10-31,"Declined","Entrepreneur Category",6
+2018-10-31,"Declined","Investor Category",6
+2018-10-31,"Declined","Other",0
+2018-10-31,"Declined","Parent",3
+2018-10-31,"Declined","Partnership",12
+2018-10-31,"Declined","Residence from Work",3
+2018-10-31,"Declined","Skilled Migrant",6
+2018-11-30,"Approved","Dependant Child",21
+2018-11-30,"Approved","Entrepreneur Category",3
+2018-11-30,"Approved","Investor Category",21
+2018-11-30,"Approved","Other",12
+2018-11-30,"Approved","Parent",24
+2018-11-30,"Approved","Parent Retirement",9
+2018-11-30,"Approved","Partnership",327
+2018-11-30,"Approved","Residence from Work",129
+2018-11-30,"Approved","Skilled Migrant",393
+2018-11-30,"Declined","Dependant Child",6
+2018-11-30,"Declined","Entrepreneur Category",18
+2018-11-30,"Declined","Investor Category",6
+2018-11-30,"Declined","Parent",6
+2018-11-30,"Declined","Partnership",9
+2018-11-30,"Declined","Residence from Work",3
+2018-11-30,"Declined","Skilled Migrant",21
+2018-12-31,"Approved","Dependant Child",15
+2018-12-31,"Approved","Entrepreneur Category",3
+2018-12-31,"Approved","Investor Category",12
+2018-12-31,"Approved","Other",12
+2018-12-31,"Approved","Parent",18
+2018-12-31,"Approved","Partnership",174
+2018-12-31,"Approved","Residence from Work",72
+2018-12-31,"Approved","Section 61",3
+2018-12-31,"Approved","Skilled Migrant",204
+2018-12-31,"Declined","Dependant Child",3
+2018-12-31,"Declined","Entrepreneur Category",3
+2018-12-31,"Declined","Investor Category",21
+2018-12-31,"Declined","Parent",6
+2018-12-31,"Declined","Partnership",3
+2018-12-31,"Declined","Residence from Work",3
+2018-12-31,"Declined","Skilled Migrant",21
+2019-01-31,"Approved","Dependant Child",15
+2019-01-31,"Approved","Entrepreneur Category",6
+2019-01-31,"Approved","Investor Category",18
+2019-01-31,"Approved","Other",9
+2019-01-31,"Approved","Parent",6
+2019-01-31,"Approved","Parent Retirement",3
+2019-01-31,"Approved","Partnership",120
+2019-01-31,"Approved","Residence from Work",24
+2019-01-31,"Approved","Skilled Migrant",132
+2019-01-31,"Declined","Dependant Child",3
+2019-01-31,"Declined","Entrepreneur Category",18
+2019-01-31,"Declined","Investor Category",24
+2019-01-31,"Declined","Parent",3
+2019-01-31,"Declined","Parent Retirement",0
+2019-01-31,"Declined","Partnership",3
+2019-01-31,"Declined","Skilled Migrant",24
+2019-02-28,"Approved","Dependant Child",6
+2019-02-28,"Approved","Entrepreneur Category",6
+2019-02-28,"Approved","Investor Category",9
+2019-02-28,"Approved","Other",6
+2019-02-28,"Approved","Parent",6
+2019-02-28,"Approved","Partnership",111
+2019-02-28,"Approved","Residence from Work",45
+2019-02-28,"Approved","Skilled Migrant",147
+2019-02-28,"Declined","Dependant Child",3
+2019-02-28,"Declined","Entrepreneur Category",9
+2019-02-28,"Declined","Investor Category",21
+2019-02-28,"Declined","Parent",0
+2019-02-28,"Declined","Parent Retirement",3
+2019-02-28,"Declined","Partnership",9
+2019-02-28,"Declined","Skilled Migrant",6
+2019-03-31,"Approved","Dependant Child",6
+2019-03-31,"Approved","Entrepreneur Category",9
+2019-03-31,"Approved","Investor Category",33
+2019-03-31,"Approved","Other",9
+2019-03-31,"Approved","Parent",3
+2019-03-31,"Approved","Parent Retirement",6
+2019-03-31,"Approved","Partnership",102
+2019-03-31,"Approved","Refugee Family Support Tiers",0
+2019-03-31,"Approved","Residence from Work",48
+2019-03-31,"Approved","Skilled Migrant",174
+2019-03-31,"Declined","Dependant Child",3
+2019-03-31,"Declined","Entrepreneur Category",12
+2019-03-31,"Declined","Investor Category",30
+2019-03-31,"Declined","Parent Retirement",9
+2019-03-31,"Declined","Partnership",6
+2019-03-31,"Declined","Residence from Work",0
+2019-03-31,"Declined","Skilled Migrant",33
+2019-04-30,"Approved","Dependant Child",12
+2019-04-30,"Approved","Entrepreneur Category",3
+2019-04-30,"Approved","Investor Category",24
+2019-04-30,"Approved","Other",3
+2019-04-30,"Approved","Parent",3
+2019-04-30,"Approved","Partnership",93
+2019-04-30,"Approved","Refugee Family Support Tiers",0
+2019-04-30,"Approved","Residence from Work",27
+2019-04-30,"Approved","Section 61",0
+2019-04-30,"Approved","Skilled Migrant",114
+2019-04-30,"Declined","Dependant Child",3
+2019-04-30,"Declined","Entrepreneur Category",12
+2019-04-30,"Declined","Investor Category",24
+2019-04-30,"Declined","Parent Retirement",3
+2019-04-30,"Declined","Partnership",6
+2019-04-30,"Declined","Skilled Migrant",24
+2019-05-31,"Approved","Dependant Child",15
+2019-05-31,"Approved","Entrepreneur Category",9
+2019-05-31,"Approved","Investor Category",30
+2019-05-31,"Approved","Other",12
+2019-05-31,"Approved","Parent Retirement",6
+2019-05-31,"Approved","Partnership",126
+2019-05-31,"Approved","Partnership Deferral Skilled",0
+2019-05-31,"Approved","Refugee Family Support Tiers",3
+2019-05-31,"Approved","Residence from Work",54
+2019-05-31,"Approved","Skilled Migrant",150
+2019-05-31,"Declined","Dependant Child",3
+2019-05-31,"Declined","Entrepreneur Category",12
+2019-05-31,"Declined","Investor Category",15
+2019-05-31,"Declined","Parent Retirement",3
+2019-05-31,"Declined","Partnership",9
+2019-05-31,"Declined","Skilled Migrant",9
+2019-06-30,"Approved","Dependant Child",12
+2019-06-30,"Approved","Entrepreneur Category",6
+2019-06-30,"Approved","Investor Category",24
+2019-06-30,"Approved","Other",9
+2019-06-30,"Approved","Parent Retirement",6
+2019-06-30,"Approved","Partnership",72
+2019-06-30,"Approved","Residence from Work",39
+2019-06-30,"Approved","Section 61",3
+2019-06-30,"Approved","Skilled Migrant",114
+2019-06-30,"Declined","Dependant Child",3
+2019-06-30,"Declined","Entrepreneur Category",15
+2019-06-30,"Declined","Investor Category",12
+2019-06-30,"Declined","Parent Retirement",0
+2019-06-30,"Declined","Partnership",6
+2019-06-30,"Declined","Skilled Migrant",18
+2019-07-31,"Approved","Dependant Child",36
+2019-07-31,"Approved","Entrepreneur Category",12
+2019-07-31,"Approved","Investor Category",33
+2019-07-31,"Approved","Other",12
+2019-07-31,"Approved","Parent",3
+2019-07-31,"Approved","Partnership",81
+2019-07-31,"Approved","Residence from Work",51
+2019-07-31,"Approved","Skilled Migrant",135
+2019-07-31,"Declined","Dependant Child",6
+2019-07-31,"Declined","Entrepreneur Category",15
+2019-07-31,"Declined","Investor Category",9
+2019-07-31,"Declined","Parent Retirement",3
+2019-07-31,"Declined","Partnership",15
+2019-07-31,"Declined","Skilled Migrant",21
+2019-08-31,"Approved","Dependant Child",15
+2019-08-31,"Approved","Entrepreneur Category",18
+2019-08-31,"Approved","Investor Category",30
+2019-08-31,"Approved","Other",15
+2019-08-31,"Approved","Parent Retirement",6
+2019-08-31,"Approved","Partnership",135
+2019-08-31,"Approved","Residence from Work",54
+2019-08-31,"Approved","Section 61",3
+2019-08-31,"Approved","Skilled Migrant",93
+2019-08-31,"Declined","Dependant Child",3
+2019-08-31,"Declined","Employee of businesses",3
+2019-08-31,"Declined","Entrepreneur Category",15
+2019-08-31,"Declined","Investor Category",30
+2019-08-31,"Declined","Parent Retirement",9
+2019-08-31,"Declined","Partnership",12
+2019-08-31,"Declined","Skilled Migrant",21
+2019-09-30,"Approved","Dependant Child",6
+2019-09-30,"Approved","Entrepreneur Category",18
+2019-09-30,"Approved","Investor Category",21
+2019-09-30,"Approved","Other",12
+2019-09-30,"Approved","Parent Retirement",3
+2019-09-30,"Approved","Partnership",87
+2019-09-30,"Approved","Residence from Work",33
+2019-09-30,"Approved","Section 61",3
+2019-09-30,"Approved","Skilled Migrant",78
+2019-09-30,"Declined","Dependant Child",0
+2019-09-30,"Declined","Entrepreneur Category",15
+2019-09-30,"Declined","Investor Category",6
+2019-09-30,"Declined","Parent Retirement",6
+2019-09-30,"Declined","Partnership",21
+2019-09-30,"Declined","Skilled Migrant",30
+2019-10-31,"Approved","Dependant Child",15
+2019-10-31,"Approved","Entrepreneur Category",15
+2019-10-31,"Approved","Investor Category",45
+2019-10-31,"Approved","Other",3
+2019-10-31,"Approved","Parent",0
+2019-10-31,"Approved","Parent Retirement",9
+2019-10-31,"Approved","Partnership",111
+2019-10-31,"Approved","Residence from Work",30
+2019-10-31,"Approved","Skilled Migrant",135
+2019-10-31,"Declined","Dependant Child",6
+2019-10-31,"Declined","Entrepreneur Category",27
+2019-10-31,"Declined","Investor Category",36
+2019-10-31,"Declined","Other",0
+2019-10-31,"Declined","Parent Retirement",6
+2019-10-31,"Declined","Partnership",6
+2019-10-31,"Declined","Skilled Migrant",24
+2019-11-30,"Approved","Dependant Child",12
+2019-11-30,"Approved","Entrepreneur Category",45
+2019-11-30,"Approved","Investor Category",24
+2019-11-30,"Approved","Other",9
+2019-11-30,"Approved","Parent Retirement",6
+2019-11-30,"Approved","Partnership",108
+2019-11-30,"Approved","Residence from Work",24
+2019-11-30,"Approved","Skilled Migrant",63
+2019-11-30,"Declined","Dependant Child",3
+2019-11-30,"Declined","Entrepreneur Category",27
+2019-11-30,"Declined","Investor Category",6
+2019-11-30,"Declined","Partnership",12
+2019-11-30,"Declined","Sibling",3
+2019-11-30,"Declined","Skilled Migrant",15
+2019-12-31,"Approved","Dependant Child",12
+2019-12-31,"Approved","Entrepreneur Category",30
+2019-12-31,"Approved","Investor Category",12
+2019-12-31,"Approved","Other",3
+2019-12-31,"Approved","Parent Retirement",3
+2019-12-31,"Approved","Partnership",93
+2019-12-31,"Approved","Residence from Work",51
+2019-12-31,"Approved","Skilled Migrant",102
+2019-12-31,"Declined","Entrepreneur Category",12
+2019-12-31,"Declined","Investor Category",6
+2019-12-31,"Declined","Partnership",9
+2019-12-31,"Declined","Skilled Migrant",9
+2020-01-31,"Approved","Dependant Child",12
+2020-01-31,"Approved","Entrepreneur Category",27
+2020-01-31,"Approved","IPT Order",3
+2020-01-31,"Approved","Investor Category",18
+2020-01-31,"Approved","Other",6
+2020-01-31,"Approved","Parent",3
+2020-01-31,"Approved","Parent Retirement",3
+2020-01-31,"Approved","Partnership",90
+2020-01-31,"Approved","Refugee Quota",3
+2020-01-31,"Approved","Residence from Work",39
+2020-01-31,"Approved","Skilled Migrant",90
+2020-01-31,"Declined","Dependant Child",0
+2020-01-31,"Declined","Entrepreneur Category",6
+2020-01-31,"Declined","Investor Category",9
+2020-01-31,"Declined","Partnership",6
+2020-01-31,"Declined","Skilled Migrant",18
+2020-02-29,"Approved","Dependant Child",15
+2020-02-29,"Approved","Entrepreneur Category",21
+2020-02-29,"Approved","Investor Category",9
+2020-02-29,"Approved","Other",6
+2020-02-29,"Approved","Partnership",99
+2020-02-29,"Approved","Residence from Work",30
+2020-02-29,"Approved","Skilled Migrant",66
+2020-02-29,"Declined","Dependant Child",0
+2020-02-29,"Declined","Entrepreneur Category",6
+2020-02-29,"Declined","Investor Category",27
+2020-02-29,"Declined","Parent Retirement",3
+2020-02-29,"Declined","Partnership",6
+2020-02-29,"Declined","Skilled Migrant",18
+2020-03-31,"Approved","Dependant Child",9
+2020-03-31,"Approved","Entrepreneur Category",6
+2020-03-31,"Approved","IPT Order",3
+2020-03-31,"Approved","Investor Category",24
+2020-03-31,"Approved","Other",3
+2020-03-31,"Approved","Parent",0
+2020-03-31,"Approved","Parent Retirement",3
+2020-03-31,"Approved","Partnership",78
+2020-03-31,"Approved","Residence from Work",15
+2020-03-31,"Approved","Skilled Migrant",45
+2020-03-31,"Declined","Entrepreneur Category",3
+2020-03-31,"Declined","Investor Category",6
+2020-03-31,"Declined","Partnership",9
+2020-03-31,"Declined","Residence from Work",9
+2020-03-31,"Declined","Skilled Migrant",12
+2020-04-30,"Approved","Section 61",0
+2020-05-31,"Approved","Dependant Child",9
+2020-05-31,"Approved","IPT Order",0
+2020-05-31,"Approved","Other",0
+2020-05-31,"Approved","Partnership",24
+2020-05-31,"Approved","Residence from Work",24
+2020-05-31,"Approved","Skilled Migrant",42
+2020-05-31,"Declined","Entrepreneur Category",3
+2020-05-31,"Declined","Investor Category",0
+2020-05-31,"Declined","Parent Retirement",3
+2020-05-31,"Declined","Skilled Migrant",9
+2020-06-30,"Approved","Dependant Child",12
+2020-06-30,"Approved","Entrepreneur Category",6
+2020-06-30,"Approved","Investor Category",18
+2020-06-30,"Approved","Other",12
+2020-06-30,"Approved","Partnership",138
+2020-06-30,"Approved","Residence from Work",33
+2020-06-30,"Approved","Skilled Migrant",123
+2020-06-30,"Declined","Dependant Child",3
+2020-06-30,"Declined","Entrepreneur Category",3
+2020-06-30,"Declined","Investor Category",3
+2020-06-30,"Declined","Partnership",3
+2020-06-30,"Declined","Skilled Migrant",12
+2020-07-31,"Approved","Dependant Child",21
+2020-07-31,"Approved","Entrepreneur Category",9
+2020-07-31,"Approved","Investor Category",6
+2020-07-31,"Approved","Other",18
+2020-07-31,"Approved","Partnership",123
+2020-07-31,"Approved","Residence from Work",18
+2020-07-31,"Approved","Section 61",3
+2020-07-31,"Approved","Skilled Migrant",114
+2020-07-31,"Declined","Dependant Child",6
+2020-07-31,"Declined","Entrepreneur Category",9
+2020-07-31,"Declined","Investor Category",6
+2020-07-31,"Declined","Partnership",12
+2020-07-31,"Declined","Skilled Migrant",15
+2020-08-31,"Approved","Dependant Child",21
+2020-08-31,"Approved","Entrepreneur Category",9
+2020-08-31,"Approved","Investor Category",9
+2020-08-31,"Approved","Other",12
+2020-08-31,"Approved","Parent Retirement",0
+2020-08-31,"Approved","Partnership",123
+2020-08-31,"Approved","Residence from Work",18
+2020-08-31,"Approved","Section 61",6
+2020-08-31,"Approved","Skilled Migrant",114
+2020-08-31,"Declined","Dependant Child",3
+2020-08-31,"Declined","Entrepreneur Category",3
+2020-08-31,"Declined","Investor Category",3
+2020-08-31,"Declined","Other",0
+2020-08-31,"Declined","Partnership",9
+2020-08-31,"Declined","Skilled Migrant",21
+2020-09-30,"Approved","Dependant Child",15
+2020-09-30,"Approved","Entrepreneur Category",9
+2020-09-30,"Approved","Investor Category",6
+2020-09-30,"Approved","Other",18
+2020-09-30,"Approved","Parent Retirement",3
+2020-09-30,"Approved","Partnership",129
+2020-09-30,"Approved","Residence from Work",33
+2020-09-30,"Approved","Section 61",12
+2020-09-30,"Approved","Skilled Migrant",198
+2020-09-30,"Declined","Entrepreneur Category",3
+2020-09-30,"Declined","Partnership",12
+2020-09-30,"Declined","Skilled Migrant",18
+2020-10-31,"Approved","Dependant Child",12
+2020-10-31,"Approved","Entrepreneur Category",3
+2020-10-31,"Approved","Investor Category",3
+2020-10-31,"Approved","Other",18
+2020-10-31,"Approved","Partnership",165
+2020-10-31,"Approved","Residence from Work",36
+2020-10-31,"Approved","Section 61",3
+2020-10-31,"Approved","Skilled Migrant",192
+2020-10-31,"Declined","Dependant Child",9
+2020-10-31,"Declined","Entrepreneur Category",15
+2020-10-31,"Declined","Investor Category",3
+2020-10-31,"Declined","Partnership",21
+2020-10-31,"Declined","Residence from Work",3
+2020-10-31,"Declined","Skilled Migrant",33
+2020-11-30,"Approved","Dependant Child",15
+2020-11-30,"Approved","Entrepreneur Category",3
+2020-11-30,"Approved","Investor Category",3
+2020-11-30,"Approved","Other",3
+2020-11-30,"Approved","Parent Retirement",3
+2020-11-30,"Approved","Partnership",186
+2020-11-30,"Approved","Residence from Work",78
+2020-11-30,"Approved","Section 61",12
+2020-11-30,"Approved","Skilled Migrant",285
+2020-11-30,"Declined","Dependant Child",15
+2020-11-30,"Declined","Investor Category",3
+2020-11-30,"Declined","Partnership",12
+2020-11-30,"Declined","Skilled Migrant",24
+2020-12-31,"Approved","Dependant Child",18
+2020-12-31,"Approved","Entrepreneur Category",3
+2020-12-31,"Approved","Investor Category",3
+2020-12-31,"Approved","Other",6
+2020-12-31,"Approved","Parent Retirement",3
+2020-12-31,"Approved","Partnership",117
+2020-12-31,"Approved","Residence from Work",57
+2020-12-31,"Approved","Section 61",15
+2020-12-31,"Approved","Skilled Migrant",174
+2020-12-31,"Declined","Dependant Child",3
+2020-12-31,"Declined","Entrepreneur Category",3
+2020-12-31,"Declined","Investor Category",12
+2020-12-31,"Declined","Partnership",12
+2020-12-31,"Declined","Skilled Migrant",18
+2021-01-31,"Approved","Dependant Child",18
+2021-01-31,"Approved","Entrepreneur Category",6
+2021-01-31,"Approved","Investor Category",9
+2021-01-31,"Approved","Other",9
+2021-01-31,"Approved","Parent Retirement",3
+2021-01-31,"Approved","Partnership",144
+2021-01-31,"Approved","Residence from Work",42
+2021-01-31,"Approved","Section 61",3
+2021-01-31,"Approved","Skilled Migrant",174
+2021-01-31,"Declined","Dependant Child",6
+2021-01-31,"Declined","Entrepreneur Category",6
+2021-01-31,"Declined","Parent Retirement",3
+2021-01-31,"Declined","Partnership",9
+2021-01-31,"Declined","Skilled Migrant",33
+2021-02-28,"Approved","Dependant Child",6
+2021-02-28,"Approved","Entrepreneur Category",0
+2021-02-28,"Approved","Other",6
+2021-02-28,"Approved","Partnership",117
+2021-02-28,"Approved","Residence from Work",30
+2021-02-28,"Approved","Section 61",3
+2021-02-28,"Approved","Skilled Migrant",108
+2021-02-28,"Declined","Dependant Child",3
+2021-02-28,"Declined","Investor Category",12
+2021-02-28,"Declined","Partnership",6
+2021-02-28,"Declined","Residence from Work",6
+2021-02-28,"Declined","Skilled Migrant",21
+2021-03-31,"Approved","Dependant Child",9
+2021-03-31,"Approved","Investor Category",6
+2021-03-31,"Approved","Other",18
+2021-03-31,"Approved","Parent Retirement",0
+2021-03-31,"Approved","Partnership",174
+2021-03-31,"Approved","Residence from Work",24
+2021-03-31,"Approved","Section 61",3
+2021-03-31,"Approved","Skilled Migrant",111
+2021-03-31,"Declined","Entrepreneur Category",6
+2021-03-31,"Declined","Investor Category",3
+2021-03-31,"Declined","Parent Retirement",0
+2021-03-31,"Declined","Partnership",18
+2021-03-31,"Declined","Skilled Migrant",18
+2021-04-30,"Approved","Dependant Child",15
+2021-04-30,"Approved","Investor Category",3
+2021-04-30,"Approved","Other",3
+2021-04-30,"Approved","Partnership",126
+2021-04-30,"Approved","Residence from Work",63
+2021-04-30,"Approved","Skilled Migrant",69
+2021-04-30,"Declined","Dependant Child",3
+2021-04-30,"Declined","Entrepreneur Category",3
+2021-04-30,"Declined","Investor Category",3
+2021-04-30,"Declined","Parent Retirement",3
+2021-04-30,"Declined","Partnership",15
+2021-04-30,"Declined","Residence from Work",6
+2021-04-30,"Declined","Skilled Migrant",21
+2021-05-31,"Approved","Dependant Child",12
+2021-05-31,"Approved","Investor Category",9
+2021-05-31,"Approved","Other",9
+2021-05-31,"Approved","Parent Retirement",3
+2021-05-31,"Approved","Partnership",93
+2021-05-31,"Approved","Residence from Work",9
+2021-05-31,"Approved","Section 61",3
+2021-05-31,"Approved","Skilled Migrant",162
+2021-05-31,"Declined","Dependant Child",0
+2021-05-31,"Declined","Investor Category",12
+2021-05-31,"Declined","Other",3
+2021-05-31,"Declined","Partnership",12
+2021-05-31,"Declined","Residence from Work",3
+2021-05-31,"Declined","Skilled Migrant",15
+2021-06-30,"Approved","Dependant Child",24
+2021-06-30,"Approved","Entrepreneur Category",3
+2021-06-30,"Approved","Investor Category",3
+2021-06-30,"Approved","Other",6
+2021-06-30,"Approved","Parent Retirement",0
+2021-06-30,"Approved","Partnership",93
+2021-06-30,"Approved","Residence from Work",27
+2021-06-30,"Approved","Section 61",3
+2021-06-30,"Approved","Skilled Migrant",297
+2021-06-30,"Declined","Dependant Child",3
+2021-06-30,"Declined","Investor Category",24
+2021-06-30,"Declined","Parent Retirement",3
+2021-06-30,"Declined","Partnership",12
+2021-06-30,"Declined","Skilled Migrant",15
+2021-07-31,"Approved","Dependant Child",9
+2021-07-31,"Approved","Investor Category",3
+2021-07-31,"Approved","Other",24
+2021-07-31,"Approved","Parent Retirement",3
+2021-07-31,"Approved","Partnership",105
+2021-07-31,"Approved","Residence from Work",12
+2021-07-31,"Approved","Section 61",9
+2021-07-31,"Approved","Skilled Migrant",105
+2021-07-31,"Declined","Investor Category",9
+2021-07-31,"Declined","Parent Retirement",3
+2021-07-31,"Declined","Partnership",6
+2021-07-31,"Declined","Residence from Work",3
+2021-07-31,"Declined","Skilled Migrant",18
+2021-08-31,"Approved","Dependant Child",15
+2021-08-31,"Approved","Other",3
+2021-08-31,"Approved","Partnership",54
+2021-08-31,"Approved","Residence from Work",6
+2021-08-31,"Approved","Section 61",6
+2021-08-31,"Approved","Skilled Migrant",42
+2021-08-31,"Declined","Dependant Child",6
+2021-08-31,"Declined","Parent Retirement",3
+2021-08-31,"Declined","Partnership",9
+2021-08-31,"Declined","Skilled Migrant",0
+2021-09-30,"Approved","Dependant Child",9
+2021-09-30,"Approved","Other",12
+2021-09-30,"Approved","Parent Retirement",3
+2021-09-30,"Approved","Partnership",39
+2021-09-30,"Approved","Section 61",3
+2021-09-30,"Approved","Skilled Migrant",0
+2021-09-30,"Declined","Dependant Child",3
+2021-09-30,"Declined","Investor Category",12
+2021-09-30,"Declined","Partnership",9
+2021-09-30,"Declined","Skilled Migrant",0
+2021-10-31,"Approved","Dependant Child",6
+2021-10-31,"Approved","Investor Category",6
+2021-10-31,"Approved","Parent Retirement",3
+2021-10-31,"Approved","Partnership",48
+2021-10-31,"Approved","Partnership Deferral Skilled",3
+2021-10-31,"Approved","Residence from Work",6
+2021-10-31,"Approved","Section 61",3
+2021-10-31,"Approved","Skilled Migrant",30
+2021-10-31,"Declined","Entrepreneur Category",3
+2021-10-31,"Declined","Investor Category",3
+2021-10-31,"Declined","Partnership",12
+2021-11-30,"Approved","Dependant Child",3
+2021-11-30,"Approved","Other",6
+2021-11-30,"Approved","Parent Retirement",3
+2021-11-30,"Approved","Partnership",90
+2021-11-30,"Approved","Partnership Deferral Skilled",3
+2021-11-30,"Approved","Residence from Work",12
+2021-11-30,"Approved","Section 61",0
+2021-11-30,"Approved","Skilled Migrant",78
+2021-11-30,"Declined","Dependant Child",3
+2021-11-30,"Declined","Investor Category",12
+2021-11-30,"Declined","Other",3
+2021-11-30,"Declined","Partnership",3
+2021-12-31,"Approved","2021 Resident Visa",9
+2021-12-31,"Approved","Dependant Child",6
+2021-12-31,"Approved","Other",6
+2021-12-31,"Approved","Partnership",69
+2021-12-31,"Approved","Section 61",0
+2021-12-31,"Approved","Skilled Migrant",12
+2021-12-31,"Declined","2021 Resident Visa",84
+2021-12-31,"Declined","Dependant Child",3
+2021-12-31,"Declined","Partnership",3
+2021-12-31,"Declined","Skilled Migrant",0
+2022-01-31,"Approved","2021 Resident Visa",93
+2022-01-31,"Approved","Dependant Child",0
+2022-01-31,"Approved","Investor Category",6
+2022-01-31,"Approved","Other",0
+2022-01-31,"Approved","Partnership",33
+2022-01-31,"Approved","Partnership Deferral Skilled",0
+2022-01-31,"Approved","Section 61",3
+2022-01-31,"Approved","Skilled Migrant",6
+2022-01-31,"Declined","2021 Resident Visa",12
+2022-01-31,"Declined","Dependant Child",3
+2022-01-31,"Declined","Entrepreneur Category",3
+2022-01-31,"Declined","Investor Category",6
+2022-01-31,"Declined","Partnership",3
+2022-01-31,"Declined","Residence from Work",3
+2022-02-28,"Approved","2021 Resident Visa",210
+2022-02-28,"Approved","Dependant Child",3
+2022-02-28,"Approved","Entrepreneur Category",3
+2022-02-28,"Approved","Investor Category",21
+2022-02-28,"Approved","Other",0
+2022-02-28,"Approved","Parent Retirement",12
+2022-02-28,"Approved","Partnership",78
+2022-02-28,"Approved","Partnership Deferral Skilled",3
+2022-02-28,"Approved","Residence from Work",3
+2022-02-28,"Approved","Skilled Migrant",6
+2022-02-28,"Declined","2021 Resident Visa",6
+2022-02-28,"Declined","Dependant Child",0
+2022-02-28,"Declined","Investor Category",3
+2022-02-28,"Declined","Parent Retirement",0
+2022-02-28,"Declined","Partnership",6
+2022-02-28,"Declined","Residence from Work",0
+2022-02-28,"Declined","Skilled Migrant",0
+2022-03-31,"Approved","2021 Resident Visa",1323
+2022-03-31,"Approved","Dependant Child",3
+2022-03-31,"Approved","Entrepreneur Category",3
+2022-03-31,"Approved","Investor Category",72
+2022-03-31,"Approved","Other",3
+2022-03-31,"Approved","Parent",3
+2022-03-31,"Approved","Parent Retirement",27
+2022-03-31,"Approved","Partnership",87
+2022-03-31,"Approved","Residence from Work",0
+2022-03-31,"Approved","Section 61",0
+2022-03-31,"Approved","Skilled Migrant",3
+2022-03-31,"Declined","2021 Resident Visa",21
+2022-03-31,"Declined","Partnership",6
+2022-03-31,"Declined","Residence from Work",3
+2022-03-31,"Declined","Skilled Migrant",6
+2022-04-30,"Approved","2021 Resident Visa",1575
+2022-04-30,"Approved","Dependant Child",3
+2022-04-30,"Approved","Entrepreneur Category",9
+2022-04-30,"Approved","Investor Category",33
+2022-04-30,"Approved","Other",3
+2022-04-30,"Approved","Parent Retirement",9
+2022-04-30,"Approved","Partnership",51
+2022-04-30,"Approved","Skilled Migrant",0
+2022-04-30,"Declined","2021 Resident Visa",6
+2022-04-30,"Declined","Investor Category",6
+2022-04-30,"Declined","Partnership",3
+2022-04-30,"Declined","Partnership Deferral Skilled",3
+2022-04-30,"Declined","Residence from Work",6
+2022-04-30,"Declined","Skilled Migrant",3
+2022-05-31,"Approved","2021 Resident Visa",1683
+2022-05-31,"Approved","Dependant Child",6
+2022-05-31,"Approved","Investor Category",21
+2022-05-31,"Approved","Other",18
+2022-05-31,"Approved","Parent Retirement",9
+2022-05-31,"Approved","Partnership",63
+2022-05-31,"Approved","Residence from Work",9
+2022-05-31,"Declined","2021 Resident Visa",3
+2022-05-31,"Declined","Dependant Child",3
+2022-05-31,"Declined","Investor Category",12
+2022-05-31,"Declined","Parent",3
+2022-05-31,"Declined","Partnership",3
+2022-05-31,"Declined","Skilled Migrant",21
+2022-06-30,"Approved","2021 Resident Visa",585
+2022-06-30,"Approved","Dependant Child",18
+2022-06-30,"Approved","Entrepreneur Category",6
+2022-06-30,"Approved","Investor Category",30
+2022-06-30,"Approved","Other",6
+2022-06-30,"Approved","Parent Retirement",6
+2022-06-30,"Approved","Partnership",39
+2022-06-30,"Approved","Refugee Family Support Tiers",3
+2022-06-30,"Approved","Residence from Work",3
+2022-06-30,"Approved","Section 61",3
+2022-06-30,"Approved","Skilled Migrant",0
+2022-06-30,"Declined","2021 Resident Visa",0
+2022-06-30,"Declined","Parent Retirement",9
+2022-06-30,"Declined","Partnership",3
+2022-06-30,"Declined","Residence from Work",6
+2022-06-30,"Declined","Skilled Migrant",21
+2022-07-31,"Approved","2021 Resident Visa",819
+2022-07-31,"Approved","Dependant Child",9
+2022-07-31,"Approved","Investor Category",24
+2022-07-31,"Approved","Other",3
+2022-07-31,"Approved","Parent Retirement",12
+2022-07-31,"Approved","Partnership",45
+2022-07-31,"Approved","Partnership Deferral Skilled",0
+2022-07-31,"Approved","Refugee Family Support Tiers",0
+2022-07-31,"Declined","2021 Resident Visa",18
+2022-07-31,"Declined","Dependant Child",3
+2022-07-31,"Declined","Investor Category",3
+2022-07-31,"Declined","Other",0
+2022-07-31,"Declined","Partnership",0
+2022-07-31,"Declined","Residence from Work",12
+2022-07-31,"Declined","Skilled Migrant",12
+2022-08-31,"Approved","2021 Resident Visa",549
+2022-08-31,"Approved","Dependant Child",3
+2022-08-31,"Approved","Entrepreneur Category",9
+2022-08-31,"Approved","Investor Category",42
+2022-08-31,"Approved","Other",9
+2022-08-31,"Approved","Parent Retirement",6
+2022-08-31,"Approved","Partnership",102
+2022-08-31,"Approved","Partnership Deferral Skilled",0
+2022-08-31,"Approved","Residence from Work",0
+2022-08-31,"Approved","Section 61",3
+2022-08-31,"Approved","Skilled Migrant",15
+2022-08-31,"Declined","2021 Resident Visa",6
+2022-08-31,"Declined","Investor Category",3
+2022-08-31,"Declined","Partnership",6
+2022-08-31,"Declined","Residence from Work",0
+2022-08-31,"Declined","Skilled Migrant",21
+2022-09-30,"Approved","2021 Resident Visa",324
+2022-09-30,"Approved","Dependant Child",12
+2022-09-30,"Approved","Entrepreneur Category",9
+2022-09-30,"Approved","IPT Order",0
+2022-09-30,"Approved","Investor Category",15
+2022-09-30,"Approved","Other",6
+2022-09-30,"Approved","Parent Retirement",6
+2022-09-30,"Approved","Partnership",42
+2022-09-30,"Approved","Residence from Work",0
+2022-09-30,"Approved","Skilled Migrant",6
+2022-09-30,"Approved","Straight to Residence",0
+2022-09-30,"Declined","2021 Resident Visa",3
+2022-09-30,"Declined","Dependant Child",0
+2022-09-30,"Declined","Parent Retirement",0
+2022-09-30,"Declined","Partnership",6
+2022-09-30,"Declined","Section 61",0
+2022-09-30,"Declined","Skilled Migrant",18
+2022-10-31,"Approved","2021 Resident Visa",330
+2022-10-31,"Approved","Dependant Child",21
+2022-10-31,"Approved","Investor Category",6
+2022-10-31,"Approved","Other",3
+2022-10-31,"Approved","Partnership",48
+2022-10-31,"Approved","Refugee Family Support Tiers",3
+2022-10-31,"Approved","Skilled Migrant",6
+2022-10-31,"Declined","2021 Resident Visa",3
+2022-10-31,"Declined","Dependant Child",0
+2022-10-31,"Declined","Investor Category",3
+2022-10-31,"Declined","Parent Retirement",3
+2022-10-31,"Declined","Partnership",0
+2022-10-31,"Declined","Skilled Migrant",15
+2022-11-30,"Approved","2021 Resident Visa",423
+2022-11-30,"Approved","Dependant Child",27
+2022-11-30,"Approved","IPT Order",0
+2022-11-30,"Approved","Investor Category",9
+2022-11-30,"Approved","Other",9
+2022-11-30,"Approved","Partnership",33
+2022-11-30,"Approved","Residence from Work",0
+2022-11-30,"Approved","Skilled Migrant",9
+2022-11-30,"Approved","Straight to Residence",0
+2022-11-30,"Declined","2021 Resident Visa",3
+2022-11-30,"Declined","Dependant Child",6
+2022-11-30,"Declined","Investor Category",9
+2022-11-30,"Declined","Parent Retirement",0
+2022-11-30,"Declined","Partnership",3
+2022-11-30,"Declined","Residence from Work",3
+2022-11-30,"Declined","Skilled Migrant",18
+2022-12-31,"Approved","2021 Resident Visa",1227
+2022-12-31,"Approved","Dependant Child",12
+2022-12-31,"Approved","Investor Category",12
+2022-12-31,"Approved","Other",9
+2022-12-31,"Approved","Parent Retirement",12
+2022-12-31,"Approved","Partnership",15
+2022-12-31,"Approved","Partnership Deferral Skilled",0
+2022-12-31,"Approved","Section 61",0
+2022-12-31,"Approved","Skilled Migrant",9
+2022-12-31,"Declined","2021 Resident Visa",3
+2022-12-31,"Declined","Partnership",3
+2022-12-31,"Declined","Residence from Work",3
+2022-12-31,"Declined","Skilled Migrant",18
+2023-01-31,"Approved","2021 Resident Visa",1038
+2023-01-31,"Approved","Dependant Child",12
+2023-01-31,"Approved","Investor Category",27
+2023-01-31,"Approved","Other",0
+2023-01-31,"Approved","Parent Retirement",6
+2023-01-31,"Approved","Partnership",9
+2023-01-31,"Approved","Skilled Migrant",9
+2023-01-31,"Approved","Straight to Residence",6
+2023-01-31,"Declined","Dependant Child",0
+2023-01-31,"Declined","Investor Category",9
+2023-01-31,"Declined","Partnership",3
+2023-01-31,"Declined","Skilled Migrant",9
+2023-01-31,"Declined","Straight to Residence",0
+2023-02-28,"Approved","2021 Resident Visa",840
+2023-02-28,"Approved","Dependant Child",18
+2023-02-28,"Approved","Investor Category",24
+2023-02-28,"Approved","Other",0
+2023-02-28,"Approved","Parent Retirement",15
+2023-02-28,"Approved","Partnership",12
+2023-02-28,"Approved","Partnership Deferral Skilled",0
+2023-02-28,"Approved","Refugee Family Support Tiers",3
+2023-02-28,"Approved","Residence from Work",3
+2023-02-28,"Approved","Section 61",3
+2023-02-28,"Approved","Skilled Migrant",18
+2023-02-28,"Declined","2021 Resident Visa",3
+2023-02-28,"Declined","Dependant Child",3
+2023-02-28,"Declined","Investor Category",3
+2023-02-28,"Declined","Parent Retirement",6
+2023-02-28,"Declined","Partnership",3
+2023-02-28,"Declined","Partnership Deferral Skilled",0
+2023-02-28,"Declined","Skilled Migrant",12
+2023-02-28,"Declined","Straight to Residence",3
+2023-03-31,"Approved","2021 Resident Visa",1905
+2023-03-31,"Approved","Dependant Child",27
+2023-03-31,"Approved","Investor Category",6
+2023-03-31,"Approved","Other",0
+2023-03-31,"Approved","Parent",0
+2023-03-31,"Approved","Parent Retirement",9
+2023-03-31,"Approved","Partnership",3
+2023-03-31,"Approved","Partnership Deferral Skilled",3
+2023-03-31,"Approved","Section 61",0
+2023-03-31,"Approved","Skilled Migrant",18
+2023-03-31,"Declined","2021 Resident Visa",15
+2023-03-31,"Declined","Dependant Child",6
+2023-03-31,"Declined","Investor Category",9
+2023-03-31,"Declined","Partnership",0
+2023-03-31,"Declined","Partnership Deferral Skilled",0
+2023-03-31,"Declined","Residence from Work",3
+2023-03-31,"Declined","Skilled Migrant",3
+2023-04-30,"Approved","2021 Resident Visa",1359
+2023-04-30,"Approved","Dependant Child",9
+2023-04-30,"Approved","IPT Order",3
+2023-04-30,"Approved","Investor Category",18
+2023-04-30,"Approved","Other",3
+2023-04-30,"Approved","Parent",3
+2023-04-30,"Approved","Parent Retirement",6
+2023-04-30,"Approved","Partnership",6
+2023-04-30,"Approved","Refugee Family Support Tiers",3
+2023-04-30,"Approved","Skilled Migrant",9
+2023-04-30,"Declined","2021 Resident Visa",3
+2023-04-30,"Declined","Dependant Child",6
+2023-04-30,"Declined","Investor Category",21
+2023-04-30,"Declined","Other",0
+2023-04-30,"Declined","Parent",3
+2023-04-30,"Declined","Parent Retirement",3
+2023-04-30,"Declined","Partnership",0
+2023-04-30,"Declined","Residence from Work",0
+2023-04-30,"Declined","Skilled Migrant",3
+2023-04-30,"Declined","Straight to Residence",3
+2023-05-31,"Approved","2021 Resident Visa",1890
+2023-05-31,"Approved","Dependant Child",18
+2023-05-31,"Approved","Investor Category",3
+2023-05-31,"Approved","Other",9
+2023-05-31,"Approved","Parent Retirement",21
+2023-05-31,"Approved","Partnership",0
+2023-05-31,"Approved","Residence from Work",6
+2023-05-31,"Approved","Skilled Migrant",33
+2023-05-31,"Declined","2021 Resident Visa",12
+2023-05-31,"Declined","Dependant Child",0
+2023-05-31,"Declined","Investor Category",12
+2023-05-31,"Declined","Parent Retirement",6
+2023-05-31,"Declined","Partnership",6
+2023-05-31,"Declined","Skilled Migrant",12
+2023-05-31,"Declined","Straight to Residence",3
+2023-06-30,"Approved","2021 Resident Visa",2901
+2023-06-30,"Approved","Dependant Child",21
+2023-06-30,"Approved","Other",3
+2023-06-30,"Approved","Parent",3
+2023-06-30,"Approved","Parent Retirement",6
+2023-06-30,"Approved","Partnership",45
+2023-06-30,"Approved","Partnership Deferral Skilled",0
+2023-06-30,"Approved","Residence from Work",0
+2023-06-30,"Approved","Skilled Migrant",12
+2023-06-30,"Approved","Straight to Residence",3
+2023-06-30,"Declined","2021 Resident Visa",12
+2023-06-30,"Declined","Dependant Child",0
+2023-06-30,"Declined","Entrepreneur Category",3
+2023-06-30,"Declined","Parent",3
+2023-06-30,"Declined","Partnership",6
+2023-06-30,"Declined","Residence from Work",3
+2023-06-30,"Declined","Skilled Migrant",18
+2023-06-30,"Declined","Straight to Residence",3
+2023-07-31,"Approved","2021 Resident Visa",837
+2023-07-31,"Approved","Dependant Child",15
+2023-07-31,"Approved","Investor Category",9
+2023-07-31,"Approved","Other",3
+2023-07-31,"Approved","Parent Retirement",12
+2023-07-31,"Approved","Partnership",60
+2023-07-31,"Approved","Residence from Work",0
+2023-07-31,"Approved","Skilled Migrant",18
+2023-07-31,"Approved","Straight to Residence",63
+2023-07-31,"Declined","2021 Resident Visa",12
+2023-07-31,"Declined","Dependant Child",3
+2023-07-31,"Declined","Investor Category",6
+2023-07-31,"Declined","Other",0
+2023-07-31,"Declined","Parent",3
+2023-07-31,"Declined","Parent Retirement",6
+2023-07-31,"Declined","Partnership",6
+2023-07-31,"Declined","Skilled Migrant",6
+2023-08-31,"Approved","2021 Resident Visa",228
+2023-08-31,"Approved","Dependant Child",27
+2023-08-31,"Approved","Investor Category",18
+2023-08-31,"Approved","Other",6
+2023-08-31,"Approved","Parent Retirement",15
+2023-08-31,"Approved","Partnership",123
+2023-08-31,"Approved","Partnership Deferral Skilled",3
+2023-08-31,"Approved","Refugee Family Support Tiers",3
+2023-08-31,"Approved","Residence from Work",9
+2023-08-31,"Approved","Section 61",3
+2023-08-31,"Approved","Skilled Migrant",9
+2023-08-31,"Approved","Straight to Residence",120
+2023-08-31,"Declined","2021 Resident Visa",12
+2023-08-31,"Declined","Dependant Child",0
+2023-08-31,"Declined","Investor Category",9
+2023-08-31,"Declined","Parent Retirement",9
+2023-08-31,"Declined","Partnership",6
+2023-08-31,"Declined","Skilled Migrant",12
+2023-08-31,"Declined","Straight to Residence",3
+2023-09-30,"Approved","2021 Resident Visa",276
+2023-09-30,"Approved","Dependant Child",36
+2023-09-30,"Approved","IPT Order",0
+2023-09-30,"Approved","Investor Category",24
+2023-09-30,"Approved","Other",18
+2023-09-30,"Approved","Parent",3
+2023-09-30,"Approved","Parent Retirement",9
+2023-09-30,"Approved","Partnership",78
+2023-09-30,"Approved","Residence from Work",0
+2023-09-30,"Approved","Skilled Migrant",9
+2023-09-30,"Approved","Straight to Residence",39
+2023-09-30,"Declined","2021 Resident Visa",12
+2023-09-30,"Declined","Dependant Child",3
+2023-09-30,"Declined","Investor Category",12
+2023-09-30,"Declined","Parent",0
+2023-09-30,"Declined","Parent Retirement",0
+2023-09-30,"Declined","Partnership",9
+2023-09-30,"Declined","Skilled Migrant",6
+2023-10-31,"Approved","2021 Resident Visa",366
+2023-10-31,"Approved","Dependant Child",27
+2023-10-31,"Approved","Investor Category",15
+2023-10-31,"Approved","Parent",3
+2023-10-31,"Approved","Parent Retirement",18
+2023-10-31,"Approved","Partnership",42
+2023-10-31,"Approved","Skilled Migrant",117
+2023-10-31,"Approved","Straight to Residence",42
+2023-10-31,"Declined","2021 Resident Visa",12
+2023-10-31,"Declined","Dependant Child",6
+2023-10-31,"Declined","Investor Category",3
+2023-10-31,"Declined","Parent",3
+2023-10-31,"Declined","Parent Retirement",3
+2023-10-31,"Declined","Partnership",9
+2023-10-31,"Declined","Skilled Migrant",3
+2023-10-31,"Declined","Straight to Residence",6
+2023-11-30,"Approved","2021 Resident Visa",915
+2023-11-30,"Approved","Dependant Child",39
+2023-11-30,"Approved","Investor Category",24
+2023-11-30,"Approved","Other",18
+2023-11-30,"Approved","Parent",216
+2023-11-30,"Approved","Parent Retirement",15
+2023-11-30,"Approved","Partnership",279
+2023-11-30,"Approved","Partnership Deferral Skilled",3
+2023-11-30,"Approved","Refugee Family Support Tiers",0
+2023-11-30,"Approved","Residence from Work",3
+2023-11-30,"Approved","Skilled Migrant",753
+2023-11-30,"Approved","Straight to Residence",189
+2023-11-30,"Declined","Dependant Child",0
+2023-11-30,"Declined","Investor Category",6
+2023-11-30,"Declined","Other",0
+2023-11-30,"Declined","Parent",3
+2023-11-30,"Declined","Parent Retirement",6
+2023-11-30,"Declined","Partnership",9
+2023-11-30,"Declined","SMC Skilled Residence",3
+2023-11-30,"Declined","Skilled Migrant",6
+2023-11-30,"Declined","Straight to Residence",0
+2023-12-31,"Approved","2021 Resident Visa",222
+2023-12-31,"Approved","Dependant Child",27
+2023-12-31,"Approved","Entrepreneur Category",3
+2023-12-31,"Approved","Investor Category",18
+2023-12-31,"Approved","Other",6
+2023-12-31,"Approved","Parent",300
+2023-12-31,"Approved","Parent Retirement",18
+2023-12-31,"Approved","Partnership",162
+2023-12-31,"Approved","Residence from Work",3
+2023-12-31,"Approved","SMC Skilled Residence",27
+2023-12-31,"Approved","Skilled Migrant",408
+2023-12-31,"Approved","Straight to Residence",96
+2023-12-31,"Declined","2021 Resident Visa",0
+2023-12-31,"Declined","Dependant Child",6
+2023-12-31,"Declined","Investor Category",12
+2023-12-31,"Declined","Parent",9
+2023-12-31,"Declined","Partnership",9
+2023-12-31,"Declined","SMC Skilled Residence",0
+2023-12-31,"Declined","Skilled Migrant",9
+2023-12-31,"Declined","Straight to Residence",9
+2024-01-31,"Approved","2021 Resident Visa",243
+2024-01-31,"Approved","Dependant Child",27
+2024-01-31,"Approved","Entrepreneur Category",3
+2024-01-31,"Approved","Investor Category",6
+2024-01-31,"Approved","Other",6
+2024-01-31,"Approved","Parent",174
+2024-01-31,"Approved","Parent Retirement",18
+2024-01-31,"Approved","Partnership",96
+2024-01-31,"Approved","SMC Skilled Residence",9
+2024-01-31,"Approved","Skilled Migrant",312
+2024-01-31,"Approved","Straight to Residence",51
+2024-01-31,"Declined","2021 Resident Visa",6
+2024-01-31,"Declined","Dependant Child",3
+2024-01-31,"Declined","Investor Category",9
+2024-01-31,"Declined","Parent Retirement",3
+2024-01-31,"Declined","Partnership",3
+2024-01-31,"Declined","Residence from Work",6
+2024-01-31,"Declined","Skilled Migrant",15
+2024-01-31,"Declined","Straight to Residence",0
+2024-02-29,"Approved","2021 Resident Visa",90
+2024-02-29,"Approved","Dependant Child",45
+2024-02-29,"Approved","Green List",0
+2024-02-29,"Approved","Investor Category",21
+2024-02-29,"Approved","Other",18
+2024-02-29,"Approved","Parent",84
+2024-02-29,"Approved","Parent Retirement",21
+2024-02-29,"Approved","Partnership",102
+2024-02-29,"Approved","Partnership Deferral Skilled",3
+2024-02-29,"Approved","Refugee Quota",6
+2024-02-29,"Approved","SMC Skilled Residence",12
+2024-02-29,"Approved","Section 61",0
+2024-02-29,"Approved","Skilled Migrant",150
+2024-02-29,"Approved","Straight to Residence",18
+2024-02-29,"Declined","2021 Resident Visa",0
+2024-02-29,"Declined","Care Workforce Sector",0
+2024-02-29,"Declined","Dependant Child",9
+2024-02-29,"Declined","Investor Category",3
+2024-02-29,"Declined","Parent",6
+2024-02-29,"Declined","Parent Retirement",9
+2024-02-29,"Declined","Partnership",12
+2024-02-29,"Declined","SMC Skilled Residence",9
+2024-02-29,"Declined","Skilled Migrant",18
+2024-02-29,"Declined","Straight to Residence",3
+2024-03-31,"Approved","2021 Resident Visa",27
+2024-03-31,"Approved","Dependant Child",36
+2024-03-31,"Approved","Investor Category",15
+2024-03-31,"Approved","Other",15
+2024-03-31,"Approved","Parent",51
+2024-03-31,"Approved","Parent Retirement",9
+2024-03-31,"Approved","Partnership",90
+2024-03-31,"Approved","SMC Skilled Residence",18
+2024-03-31,"Approved","Section 61",0
+2024-03-31,"Approved","Skilled Migrant",90
+2024-03-31,"Approved","Straight to Residence",21
+2024-03-31,"Declined","Dependant Child",0
+2024-03-31,"Declined","Green List",3
+2024-03-31,"Declined","Investor Category",6
+2024-03-31,"Declined","Parent",3
+2024-03-31,"Declined","Parent Retirement",12
+2024-03-31,"Declined","Partnership",3
+2024-03-31,"Declined","SMC Skilled Residence",0
+2024-03-31,"Declined","Skilled Migrant",12
+2024-04-30,"Approved","2021 Resident Visa",27
+2024-04-30,"Approved","Dependant Child",30
+2024-04-30,"Approved","Entrepreneur Category",3
+2024-04-30,"Approved","Investor Category",9
+2024-04-30,"Approved","Other",15
+2024-04-30,"Approved","Parent",471
+2024-04-30,"Approved","Parent Retirement",6
+2024-04-30,"Approved","Partnership",108
+2024-04-30,"Approved","Partnership Deferral Skilled",3
+2024-04-30,"Approved","SMC Skilled Residence",39
+2024-04-30,"Approved","Section 61",3
+2024-04-30,"Approved","Skilled Migrant",60
+2024-04-30,"Approved","Straight to Residence",57
+2024-04-30,"Declined","Dependant Child",3
+2024-04-30,"Declined","Investor Category",9
+2024-04-30,"Declined","Other",6
+2024-04-30,"Declined","Parent",6
+2024-04-30,"Declined","Parent Retirement",3
+2024-04-30,"Declined","Partnership",3
+2024-04-30,"Declined","SMC Skilled Residence",6
+2024-04-30,"Declined","Skilled Migrant",15
+2024-04-30,"Declined","Straight to Residence",12
+2024-05-31,"Approved","2021 Resident Visa",30
+2024-05-31,"Approved","Care Workforce Sector",0
+2024-05-31,"Approved","Dependant Child",36
+2024-05-31,"Approved","Investor Category",18
+2024-05-31,"Approved","Other",9
+2024-05-31,"Approved","Parent",72
+2024-05-31,"Approved","Parent Retirement",9
+2024-05-31,"Approved","Partnership",105
+2024-05-31,"Approved","Partnership Deferral Skilled",0
+2024-05-31,"Approved","SMC Skilled Residence",12
+2024-05-31,"Approved","Skilled Migrant",57
+2024-05-31,"Approved","Straight to Residence",15
+2024-05-31,"Declined","2021 Resident Visa",6
+2024-05-31,"Declined","Dependant Child",6
+2024-05-31,"Declined","Investor Category",3
+2024-05-31,"Declined","Parent",6
+2024-05-31,"Declined","Parent Retirement",3
+2024-05-31,"Declined","Partnership",6
+2024-05-31,"Declined","SMC Skilled Residence",3
+2024-05-31,"Declined","Skilled Migrant",15
+2024-05-31,"Declined","Straight to Residence",3
+2024-06-30,"Approved","2021 Resident Visa",3
+2024-06-30,"Approved","Dependant Child",36
+2024-06-30,"Approved","Entrepreneur Category",3
+2024-06-30,"Approved","Green List",0
+2024-06-30,"Approved","IPT Order",0
+2024-06-30,"Approved","Investor Category",21
+2024-06-30,"Approved","Other",6
+2024-06-30,"Approved","Parent",66
+2024-06-30,"Approved","Parent Retirement",21
+2024-06-30,"Approved","Partnership",102
+2024-06-30,"Approved","SMC Skilled Residence",18
+2024-06-30,"Approved","Skilled Migrant",45
+2024-06-30,"Approved","Straight to Residence",48
+2024-06-30,"Declined","Dependant Child",6
+2024-06-30,"Declined","Green List",3
+2024-06-30,"Declined","Investor Category",6
+2024-06-30,"Declined","Parent",6
+2024-06-30,"Declined","Parent Retirement",12
+2024-06-30,"Declined","Partnership",6
+2024-06-30,"Declined","SMC Skilled Residence",3
+2024-06-30,"Declined","Skilled Migrant",12
+2024-06-30,"Declined","Straight to Residence",3
+2024-07-31,"Approved","Dependant Child",21
+2024-07-31,"Approved","IPT Order",3
+2024-07-31,"Approved","Investor Category",12
+2024-07-31,"Approved","Other",9
+2024-07-31,"Approved","Parent",279
+2024-07-31,"Approved","Parent Retirement",30
+2024-07-31,"Approved","Partnership",81
+2024-07-31,"Approved","Residence from Work",3
+2024-07-31,"Approved","SMC Skilled Residence",48
+2024-07-31,"Approved","Skilled Migrant",33
+2024-07-31,"Approved","Straight to Residence",51
+2024-07-31,"Declined","2021 Resident Visa",6
+2024-07-31,"Declined","Green List",0
+2024-07-31,"Declined","Investor Category",6
+2024-07-31,"Declined","Parent",3
+2024-07-31,"Declined","Parent Retirement",12
+2024-07-31,"Declined","Partnership",9
+2024-07-31,"Declined","SMC Skilled Residence",3
+2024-07-31,"Declined","Skilled Migrant",9
+2024-07-31,"Declined","Straight to Residence",3
+2024-08-31,"Approved","2021 Resident Visa",3
+2024-08-31,"Approved","Dependant Child",33
+2024-08-31,"Approved","Green List",9
+2024-08-31,"Approved","IPT Order",0
+2024-08-31,"Approved","Investor Category",6
+2024-08-31,"Approved","Other",18
+2024-08-31,"Approved","Parent",186
+2024-08-31,"Approved","Parent Retirement",18
+2024-08-31,"Approved","Partnership",99
+2024-08-31,"Approved","Residence from Work",33
+2024-08-31,"Approved","SMC Skilled Residence",84
+2024-08-31,"Approved","Skilled Migrant",33
+2024-08-31,"Approved","Straight to Residence",66
+2024-08-31,"Declined","2021 Resident Visa",3
+2024-08-31,"Declined","Dependant Child",3
+2024-08-31,"Declined","Investor Category",12
+2024-08-31,"Declined","Other",0
+2024-08-31,"Declined","Parent",6
+2024-08-31,"Declined","Parent Retirement",3
+2024-08-31,"Declined","Partnership",6
+2024-08-31,"Declined","Partnership Deferral Skilled",0
+2024-08-31,"Declined","SMC Skilled Residence",3
+2024-08-31,"Declined","Skilled Migrant",12
+2024-08-31,"Declined","Straight to Residence",9
+2024-09-30,"Approved","Dependant Child",42
+2024-09-30,"Approved","Green List",3
+2024-09-30,"Approved","Investor Category",27
+2024-09-30,"Approved","Other",12
+2024-09-30,"Approved","Parent",264
+2024-09-30,"Approved","Parent Retirement",15
+2024-09-30,"Approved","Partnership",105
+2024-09-30,"Approved","Residence from Work",12
+2024-09-30,"Approved","SMC Skilled Residence",24
+2024-09-30,"Approved","Skilled Migrant",9
+2024-09-30,"Approved","Straight to Residence",57
+2024-09-30,"Declined","Investor Category",12
+2024-09-30,"Declined","Parent",6
+2024-09-30,"Declined","Parent Retirement",12
+2024-09-30,"Declined","Partnership",3
+2024-09-30,"Declined","SMC Skilled Residence",6
+2024-09-30,"Declined","Skilled Migrant",24
+2024-09-30,"Declined","Straight to Residence",3
+2024-10-31,"Approved","2021 Resident Visa",6
+2024-10-31,"Approved","Dependant Child",48
+2024-10-31,"Approved","Entrepreneur Category",3
+2024-10-31,"Approved","Green List",6
+2024-10-31,"Approved","Investor Category",24
+2024-10-31,"Approved","Other",15
+2024-10-31,"Approved","Parent",294
+2024-10-31,"Approved","Parent Retirement",24
+2024-10-31,"Approved","Partnership",117
+2024-10-31,"Approved","Partnership Deferral Skilled",0
+2024-10-31,"Approved","Residence from Work",24
+2024-10-31,"Approved","SMC Skilled Residence",66
+2024-10-31,"Approved","Section 61",3
+2024-10-31,"Approved","Skilled Migrant",18
+2024-10-31,"Approved","Straight to Residence",120
+2024-10-31,"Declined","Dependant Child",0
+2024-10-31,"Declined","Green List",3
+2024-10-31,"Declined","Parent",6
+2024-10-31,"Declined","Partnership",9
+2024-10-31,"Declined","SMC Skilled Residence",12
+2024-10-31,"Declined","Skilled Migrant",6
+2024-10-31,"Declined","Straight to Residence",3
+2024-11-30,"Approved","2021 Resident Visa",3
+2024-11-30,"Approved","Dependant Child",39
+2024-11-30,"Approved","Green List",6
+2024-11-30,"Approved","Investor Category",6
+2024-11-30,"Approved","Other",9
+2024-11-30,"Approved","Parent",48
+2024-11-30,"Approved","Parent Retirement",12
+2024-11-30,"Approved","Partnership",144
+2024-11-30,"Approved","Residence from Work",12
+2024-11-30,"Approved","SMC Skilled Residence",30
+2024-11-30,"Approved","Skilled Migrant",12
+2024-11-30,"Approved","Straight to Residence",36
+2024-11-30,"Approved","Transport Sector",0
+2024-11-30,"Declined","2021 Resident Visa",6
+2024-11-30,"Declined","Dependant Child",3
+2024-11-30,"Declined","Investor Category",3
+2024-11-30,"Declined","Parent",6
+2024-11-30,"Declined","Parent Retirement",6
+2024-11-30,"Declined","Partnership",12
+2024-11-30,"Declined","SMC Skilled Residence",6
+2024-11-30,"Declined","Skilled Migrant",12
+2024-11-30,"Declined","Straight to Residence",3
+2024-12-31,"Approved","Dependant Child",33
+2024-12-31,"Approved","Entrepreneur Category",6
+2024-12-31,"Approved","Green List",6
+2024-12-31,"Approved","Investor Category",15
+2024-12-31,"Approved","Other",6
+2024-12-31,"Approved","Parent Retirement",6
+2024-12-31,"Approved","Partnership",102
+2024-12-31,"Approved","Residence from Work",3
+2024-12-31,"Approved","SMC Skilled Residence",27
+2024-12-31,"Approved","Skilled Migrant",15
+2024-12-31,"Approved","Straight to Residence",6
+2024-12-31,"Declined","2021 Resident Visa",3
+2024-12-31,"Declined","Care Workforce Sector",3
+2024-12-31,"Declined","Investor Category",3
+2024-12-31,"Declined","Parent Retirement",3
+2024-12-31,"Declined","Partnership",6
+2024-12-31,"Declined","SMC Skilled Residence",0
+2024-12-31,"Declined","Skilled Migrant",3
+2024-12-31,"Declined","Straight to Residence",3
+2025-01-31,"Approved","Dependant Child",51
+2025-01-31,"Approved","Green List",3
+2025-01-31,"Approved","Investor Category",9
+2025-01-31,"Approved","Other",9
+2025-01-31,"Approved","Parent Retirement",42
+2025-01-31,"Approved","Partnership",96
+2025-01-31,"Approved","SMC Skilled Residence",12
+2025-01-31,"Approved","Skilled Migrant",0
+2025-01-31,"Approved","Straight to Residence",21
+2025-01-31,"Declined","Dependant Child",3
+2025-01-31,"Declined","Investor Category",6
+2025-01-31,"Declined","Parent",3
+2025-01-31,"Declined","Parent Retirement",6
+2025-01-31,"Declined","Partnership",3
+2025-01-31,"Declined","SMC Skilled Residence",9
+2025-01-31,"Declined","Skilled Migrant",15
+2025-01-31,"Declined","Straight to Residence",3
+2025-02-28,"Approved","2021 Resident Visa",3
+2025-02-28,"Approved","Dependant Child",51
+2025-02-28,"Approved","Green List",3
+2025-02-28,"Approved","Investor Category",9
+2025-02-28,"Approved","Other",9
+2025-02-28,"Approved","Parent",12
+2025-02-28,"Approved","Parent Retirement",36
+2025-02-28,"Approved","Partnership",123
+2025-02-28,"Approved","Residence from Work",12
+2025-02-28,"Approved","SMC Skilled Residence",153
+2025-02-28,"Approved","Skilled Migrant",6
+2025-02-28,"Approved","Straight to Residence",126
+2025-02-28,"Declined","Green List",3
+2025-02-28,"Declined","Parent",3
+2025-02-28,"Declined","Parent Retirement",6
+2025-02-28,"Declined","Partnership",6
+2025-02-28,"Declined","SMC Skilled Residence",3
+2025-02-28,"Declined","Skilled Migrant",15
+2025-02-28,"Declined","Straight to Residence",3
+2025-03-31,"Approved","2021 Resident Visa",0
+2025-03-31,"Approved","Care Workforce Sector",3
+2025-03-31,"Approved","Dependant Child",42
+2025-03-31,"Approved","Green List",30
+2025-03-31,"Approved","Investor Category",9
+2025-03-31,"Approved","Other",15
+2025-03-31,"Approved","Parent",0
+2025-03-31,"Approved","Parent Retirement",27
+2025-03-31,"Approved","Partnership",180
+2025-03-31,"Approved","Refugee Family Support Tiers",3
+2025-03-31,"Approved","Residence from Work",18
+2025-03-31,"Approved","SMC Skilled Residence",171
+2025-03-31,"Approved","Straight to Residence",111
+2025-03-31,"Declined","Green List",3
+2025-03-31,"Declined","Investor Category",9
+2025-03-31,"Declined","Parent",0
+2025-03-31,"Declined","Parent Retirement",21
+2025-03-31,"Declined","Partnership",9
+2025-03-31,"Declined","SMC Skilled Residence",3
+2025-03-31,"Declined","Skilled Migrant",9
+2025-03-31,"Declined","Straight to Residence",3
+2025-04-30,"Approved","2021 Resident Visa",3
+2025-04-30,"Approved","Care Workforce Sector",3
+2025-04-30,"Approved","Dependant Child",39
+2025-04-30,"Approved","Entrepreneur Category",0
+2025-04-30,"Approved","Green List",9
+2025-04-30,"Approved","Investor Category",9
+2025-04-30,"Approved","Other",9
+2025-04-30,"Approved","Parent Retirement",18
+2025-04-30,"Approved","Partnership",153
+2025-04-30,"Approved","Refugee Family Support Tiers",0
+2025-04-30,"Approved","Residence from Work",21
+2025-04-30,"Approved","SMC Skilled Residence",144
+2025-04-30,"Approved","Straight to Residence",123
+2025-04-30,"Declined","Dependant Child",6
+2025-04-30,"Declined","Investor Category",6
+2025-04-30,"Declined","Parent Retirement",6
+2025-04-30,"Declined","Partnership",12
+2025-04-30,"Declined","SMC Skilled Residence",6
+2025-04-30,"Declined","Skilled Migrant",9
+2025-05-31,"Approved","Care Workforce Sector",6
+2025-05-31,"Approved","Dependant Child",39
+2025-05-31,"Approved","Entrepreneur Category",3
+2025-05-31,"Approved","Green List",9
+2025-05-31,"Approved","IPT Order",3
+2025-05-31,"Approved","Investor Category",9
+2025-05-31,"Approved","Other",3
+2025-05-31,"Approved","Parent",0
+2025-05-31,"Approved","Parent Retirement",24
+2025-05-31,"Approved","Partnership",159
+2025-05-31,"Approved","Residence from Work",3
+2025-05-31,"Approved","SMC Skilled Residence",216
+2025-05-31,"Approved","Section 61",0
+2025-05-31,"Approved","Straight to Residence",141
+2025-05-31,"Approved","Transport Sector",0
+2025-05-31,"Declined","Care Workforce Sector",3
+2025-05-31,"Declined","Dependant Child",3
+2025-05-31,"Declined","Investor Category",9
+2025-05-31,"Declined","Parent",0
+2025-05-31,"Declined","Parent Retirement",3
+2025-05-31,"Declined","Partnership",6
+2025-05-31,"Declined","SMC Skilled Residence",3
+2025-05-31,"Declined","Straight to Residence",3
+2025-06-30,"Approved","Care Workforce Sector",0
+2025-06-30,"Approved","Dependant Child",30
+2025-06-30,"Approved","Green List",6
+2025-06-30,"Approved","Investor Category",12
+2025-06-30,"Approved","Other",3
+2025-06-30,"Approved","Parent",6
+2025-06-30,"Approved","Parent Retirement",36
+2025-06-30,"Approved","Partnership",144
+2025-06-30,"Approved","Residence from Work",3
+2025-06-30,"Approved","SMC Skilled Residence",102
+2025-06-30,"Approved","Straight to Residence",48
+2025-06-30,"Approved","Transport Sector",3
+2025-06-30,"Declined","Dependant Child",0
+2025-06-30,"Declined","Investor Category",6
+2025-06-30,"Declined","Parent",0
+2025-06-30,"Declined","Parent Retirement",3
+2025-06-30,"Declined","Partnership",15
+2025-06-30,"Declined","SMC Skilled Residence",6
+2025-06-30,"Declined","Skilled Migrant",3
+2025-06-30,"Declined","Straight to Residence",3
+2025-07-31,"Approved","Care Workforce Sector",6
+2025-07-31,"Approved","Dependant Child",39
+2025-07-31,"Approved","Green List",3
+2025-07-31,"Approved","Investor Category",12
+2025-07-31,"Approved","Other",9
+2025-07-31,"Approved","Parent",291
+2025-07-31,"Approved","Parent Retirement",48
+2025-07-31,"Approved","Partnership",123
+2025-07-31,"Approved","Residence from Work",6
+2025-07-31,"Approved","SMC Skilled Residence",99
+2025-07-31,"Approved","Skilled Migrant",0
+2025-07-31,"Approved","Straight to Residence",96
+2025-07-31,"Approved","Transport Sector",0
+2025-07-31,"Declined","Care Workforce Sector",0
+2025-07-31,"Declined","Dependant Child",3
+2025-07-31,"Declined","Investor Category",6
+2025-07-31,"Declined","Parent",3
+2025-07-31,"Declined","Parent Retirement",6
+2025-07-31,"Declined","Partnership",9
+2025-07-31,"Declined","SMC Skilled Residence",0
+2025-07-31,"Declined","Skilled Migrant",3
+2025-07-31,"Declined","Straight to Residence",6
+2025-08-31,"Approved","Care Workforce Sector",6
+2025-08-31,"Approved","Dependant Child",27
+2025-08-31,"Approved","Green List",6
+2025-08-31,"Approved","Investor Category",15
+2025-08-31,"Approved","Other",3
+2025-08-31,"Approved","Parent",60
+2025-08-31,"Approved","Parent Retirement",39
+2025-08-31,"Approved","Partnership",123
+2025-08-31,"Approved","Residence from Work",6
+2025-08-31,"Approved","SMC Skilled Residence",87
+2025-08-31,"Approved","Straight to Residence",81
+2025-08-31,"Approved","Transport Sector",9
+2025-08-31,"Declined","Care Workforce Sector",3
+2025-08-31,"Declined","Dependant Child",0
+2025-08-31,"Declined","Investor Category",3
+2025-08-31,"Declined","Partnership",6
+2025-08-31,"Declined","SMC Skilled Residence",6
+2025-08-31,"Declined","Straight to Residence",0
+2025-09-30,"Approved","Care Workforce Sector",3
+2025-09-30,"Approved","Dependant Child",21
+2025-09-30,"Approved","Green List",3
+2025-09-30,"Approved","Investor Category",6
+2025-09-30,"Approved","Other",12
+2025-09-30,"Approved","Parent",93
+2025-09-30,"Approved","Parent Retirement",15
+2025-09-30,"Approved","Partnership",144
+2025-09-30,"Approved","Partnership Deferral Skilled",3
+2025-09-30,"Approved","Residence from Work",3
+2025-09-30,"Approved","SMC Skilled Residence",21
+2025-09-30,"Approved","Straight to Residence",18
+2025-09-30,"Approved","Transport Sector",0
+2025-09-30,"Declined","Dependant Child",3
+2025-09-30,"Declined","Investor Category",3
+2025-09-30,"Declined","Parent Retirement",9
+2025-09-30,"Declined","Partnership",3
+2025-09-30,"Declined","SMC Skilled Residence",6
+2025-09-30,"Declined","Skilled Migrant",3
+2025-09-30,"Declined","Straight to Residence",9
+2025-10-31,"Approved","Care Workforce Sector",0
+2025-10-31,"Approved","Dependant Child",27
+2025-10-31,"Approved","Green List",3
+2025-10-31,"Approved","Investor Category",18
+2025-10-31,"Approved","Other",12
+2025-10-31,"Approved","Parent",66
+2025-10-31,"Approved","Parent Retirement",15
+2025-10-31,"Approved","Partnership",123
+2025-10-31,"Approved","Partnership Deferral Skilled",0
+2025-10-31,"Approved","Refugee Quota",3
+2025-10-31,"Approved","Residence from Work",0
+2025-10-31,"Approved","SMC Skilled Residence",30
+2025-10-31,"Approved","Straight to Residence",27
+2025-10-31,"Approved","Transport Sector",3
+2025-10-31,"Declined","Dependant Child",0
+2025-10-31,"Declined","Green List",3
+2025-10-31,"Declined","Investor Category",3
+2025-10-31,"Declined","Parent",3
+2025-10-31,"Declined","Parent Retirement",3
+2025-10-31,"Declined","Partnership",6
+2025-10-31,"Declined","SMC Skilled Residence",12
+2025-10-31,"Declined","Skilled Migrant",3
+2025-10-31,"Declined","Straight to Residence",6
+2025-11-30,"Approved","Care Workforce Sector",9
+2025-11-30,"Approved","Dependant Child",15
+2025-11-30,"Approved","Entrepreneur Category",3
+2025-11-30,"Approved","Green List",9
+2025-11-30,"Approved","Investor Category",21
+2025-11-30,"Approved","Other",12
+2025-11-30,"Approved","Parent",57
+2025-11-30,"Approved","Parent Retirement",21
+2025-11-30,"Approved","Partnership",108
+2025-11-30,"Approved","Refugee Family Support Tiers",3
+2025-11-30,"Approved","SMC Skilled Residence",96
+2025-11-30,"Approved","Straight to Residence",57
+2025-11-30,"Approved","Transport Sector",9
+2025-11-30,"Declined","Dependant Child",0
+2025-11-30,"Declined","Investor Category",6
+2025-11-30,"Declined","Parent",3
+2025-11-30,"Declined","Parent Retirement",3
+2025-11-30,"Declined","Partnership",9
+2025-11-30,"Declined","SMC Skilled Residence",12
+2025-11-30,"Declined","Straight to Residence",21
+2025-12-31,"Approved","Care Workforce Sector",3
+2025-12-31,"Approved","Dependant Child",21
+2025-12-31,"Approved","Green List",12
+2025-12-31,"Approved","Investor Category",15
+2025-12-31,"Approved","Other",12
+2025-12-31,"Approved","Parent",54
+2025-12-31,"Approved","Parent Retirement",18
+2025-12-31,"Approved","Partnership",51
+2025-12-31,"Approved","SMC Skilled Residence",159
+2025-12-31,"Approved","Skilled Migrant",3
+2025-12-31,"Approved","Straight to Residence",72
+2025-12-31,"Declined","2021 Resident Visa",0
+2025-12-31,"Declined","Parent",3
+2025-12-31,"Declined","Parent Retirement",3
+2025-12-31,"Declined","Partnership",3
+2025-12-31,"Declined","SMC Skilled Residence",18
+2025-12-31,"Declined","Straight to Residence",15
+2026-01-31,"Approved","Dependant Child",15
+2026-01-31,"Approved","Green List",3
+2026-01-31,"Approved","Other",6
+2026-01-31,"Approved","Parent",63
+2026-01-31,"Approved","Parent Retirement",27
+2026-01-31,"Approved","Partnership",30
+2026-01-31,"Approved","Partnership Deferral Skilled",0
+2026-01-31,"Approved","SMC Skilled Residence",15
+2026-01-31,"Approved","Section 61",0
+2026-01-31,"Approved","Straight to Residence",24
+2026-01-31,"Declined","Investor Category",3
+2026-01-31,"Declined","Parent",3
+2026-01-31,"Declined","Parent Retirement",3
+2026-01-31,"Declined","Partnership",6
+2026-01-31,"Declined","SMC Skilled Residence",0
+2026-01-31,"Declined","Straight to Residence",9
+2026-02-28,"Approved","Care Workforce Sector",3
+2026-02-28,"Approved","Dependant Child",24
+2026-02-28,"Approved","Entrepreneur Category",0
+2026-02-28,"Approved","Green List",21
+2026-02-28,"Approved","Investor Category",24
+2026-02-28,"Approved","Other",9
+2026-02-28,"Approved","Parent",87
+2026-02-28,"Approved","Parent Retirement",24
+2026-02-28,"Approved","Partnership",144
+2026-02-28,"Approved","Partnership Deferral Skilled",3
+2026-02-28,"Approved","Residence from Work",0
+2026-02-28,"Approved","SMC Skilled Residence",186
+2026-02-28,"Approved","Straight to Residence",75
+2026-02-28,"Declined","Care Workforce Sector",0
+2026-02-28,"Declined","Dependant Child",3
+2026-02-28,"Declined","Investor Category",3
+2026-02-28,"Declined","Parent Retirement",3
+2026-02-28,"Declined","Partnership",6
+2026-02-28,"Declined","SMC Skilled Residence",18
+2026-02-28,"Declined","Straight to Residence",12
+2026-03-31,"Approved","Care Workforce Sector",6
+2026-03-31,"Approved","Dependant Child",18
+2026-03-31,"Approved","Entrepreneur Category",3
+2026-03-31,"Approved","Green List",15
+2026-03-31,"Approved","Investor Category",6
+2026-03-31,"Approved","Other",18
+2026-03-31,"Approved","Parent",90
+2026-03-31,"Approved","Parent Retirement",51
+2026-03-31,"Approved","Partnership",141
+2026-03-31,"Approved","Residence from Work",0
+2026-03-31,"Approved","SMC Skilled Residence",246
+2026-03-31,"Approved","Straight to Residence",93
+2026-03-31,"Declined","Dependant Child",3
+2026-03-31,"Declined","Investor Category",9
+2026-03-31,"Declined","Parent",3
+2026-03-31,"Declined","Parent Retirement",3
+2026-03-31,"Declined","Partnership",15
+2026-03-31,"Declined","SMC Skilled Residence",3
+2026-03-31,"Declined","Straight to Residence",9
+2026-04-30,"Approved","Care Workforce Sector",6
+2026-04-30,"Approved","Dependant Child",15
+2026-04-30,"Approved","Entrepreneur Category",3
+2026-04-30,"Approved","Green List",12
+2026-04-30,"Approved","Investor Category",27
+2026-04-30,"Approved","Other",6
+2026-04-30,"Approved","Parent",90
+2026-04-30,"Approved","Parent Retirement",21
+2026-04-30,"Approved","Partnership",120
+2026-04-30,"Approved","Refugee Family Support Tiers",3
+2026-04-30,"Approved","Residence from Work",6
+2026-04-30,"Approved","SMC Skilled Residence",201
+2026-04-30,"Approved","Straight to Residence",105
+2026-04-30,"Approved","Transport Sector",3
+2026-04-30,"Declined","Dependant Child",0
+2026-04-30,"Declined","Investor Category",21
+2026-04-30,"Declined","Parent",6
+2026-04-30,"Declined","Parent Retirement",3
+2026-04-30,"Declined","Partnership",9
+2026-04-30,"Declined","SMC Skilled Residence",3
+2026-04-30,"Declined","Straight to Residence",3
+2026-05-31,"Approved","Care Workforce Sector",15
+2026-05-31,"Approved","Dependant Child",15
+2026-05-31,"Approved","Entrepreneur Category",6
+2026-05-31,"Approved","Green List",39
+2026-05-31,"Approved","Investor Category",18
+2026-05-31,"Approved","Other",3
+2026-05-31,"Approved","Parent",123
+2026-05-31,"Approved","Parent Retirement",18
+2026-05-31,"Approved","Partnership",81
+2026-05-31,"Approved","Refugee Family Support Tiers",3
+2026-05-31,"Approved","Residence from Work",3
+2026-05-31,"Approved","SMC Skilled Residence",297
+2026-05-31,"Approved","Straight to Residence",189
+2026-05-31,"Approved","Transport Sector",15
+2026-05-31,"Declined","Dependant Child",3
+2026-05-31,"Declined","Investor Category",6
+2026-05-31,"Declined","Parent",3
+2026-05-31,"Declined","Parent Retirement",9
+2026-05-31,"Declined","Partnership",0
+2026-05-31,"Declined","Straight to Residence",9
+2026-06-30,"Approved","Care Workforce Sector",24
+2026-06-30,"Approved","Dependant Child",15
+2026-06-30,"Approved","Entrepreneur Category",0
+2026-06-30,"Approved","Green List",21
+2026-06-30,"Approved","Investor Category",33
+2026-06-30,"Approved","Other",6
+2026-06-30,"Approved","Parent",30
+2026-06-30,"Approved","Parent Retirement",18
+2026-06-30,"Approved","Partnership",90
+2026-06-30,"Approved","SMC Skilled Residence",348
+2026-06-30,"Approved","Straight to Residence",159
+2026-06-30,"Approved","Transport Sector",3
+2026-06-30,"Declined","2021 Resident Visa",3
+2026-06-30,"Declined","Dependant Child",3
+2026-06-30,"Declined","Green List",3
+2026-06-30,"Declined","Investor Category",6
+2026-06-30,"Declined","Parent",0
+2026-06-30,"Declined","Parent Retirement",6
+2026-06-30,"Declined","Partnership",12
+2026-06-30,"Declined","Partnership Deferral Skilled",0
+2026-06-30,"Declined","SMC Skilled Residence",3
+2026-06-30,"Declined","Straight to Residence",12
+2026-07-31,"Approved","Care Workforce Sector",6
+2026-07-31,"Approved","Dependant Child",24
+2026-07-31,"Approved","Entrepreneur Category",0
+2026-07-31,"Approved","Green List",12
+2026-07-31,"Approved","Investor Category",15
+2026-07-31,"Approved","Other",12
+2026-07-31,"Approved","Parent",186
+2026-07-31,"Approved","Parent Retirement",27
+2026-07-31,"Approved","Partnership",123
+2026-07-31,"Approved","Partnership Deferral Skilled",0
+2026-07-31,"Approved","Refugee Family Support Tiers",0
+2026-07-31,"Approved","SMC Skilled Residence",150
+2026-07-31,"Approved","Straight to Residence",51
+2026-07-31,"Approved","Transport Sector",0
+2026-07-31,"Declined","2021 Resident Visa",0
+2026-07-31,"Declined","Dependant Child",0
+2026-07-31,"Declined","Green List",0
+2026-07-31,"Declined","Investor Category",6
+2026-07-31,"Declined","Parent",3
+2026-07-31,"Declined","Parent Retirement",3
+2026-07-31,"Declined","Partnership",0
+2026-07-31,"Declined","SMC Skilled Residence",12
+2026-07-31,"Declined","Straight to Residence",6
+2026-08-31,"Approved","Care Workforce Sector",3
+2026-08-31,"Approved","Dependant Child",39
+2026-08-31,"Approved","Green List",9
+2026-08-31,"Approved","Investor Category",18
+2026-08-31,"Approved","Other",12
+2026-08-31,"Approved","Parent",102
+2026-08-31,"Approved","Parent Retirement",15
+2026-08-31,"Approved","Partnership",96
+2026-08-31,"Approved","Partnership Deferral Skilled",3
+2026-08-31,"Approved","Refugee Family Support Tiers",3
+2026-08-31,"Approved","SMC Skilled Residence",195
+2026-08-31,"Approved","Section 61",0
+2026-08-31,"Approved","Straight to Residence",57
+2026-08-31,"Declined","2021 Resident Visa",0
+2026-08-31,"Declined","Dependant Child",3
+2026-08-31,"Declined","Investor Category",6
+2026-08-31,"Declined","Parent",3
+2026-08-31,"Declined","Parent Retirement",3
+2026-08-31,"Declined","Partnership",3
+2026-08-31,"Declined","SMC Skilled Residence",3
+2026-08-31,"Declined","Straight to Residence",0
+2026-09-30,"Approved","Dependant Child",48
+2026-09-30,"Approved","Green List",6
+2026-09-30,"Approved","Investor Category",15
+2026-09-30,"Approved","Other",18
+2026-09-30,"Approved","Parent",108
+2026-09-30,"Approved","Parent Retirement",21
+2026-09-30,"Approved","Partnership",78
+2026-09-30,"Approved","Refugee Family Support Tiers",3
+2026-09-30,"Approved","SMC Skilled Residence",75
+2026-09-30,"Approved","Straight to Residence",33
+2026-09-30,"Approved","Transport Sector",0
+2026-09-30,"Declined","Dependant Child",3
+2026-09-30,"Declined","Green List",3
+2026-09-30,"Declined","Investor Category",6
+2026-09-30,"Declined","Parent",6
+2026-09-30,"Declined","Parent Retirement",6
+2026-09-30,"Declined","Partnership",9
+2026-09-30,"Declined","SMC Skilled Residence",6
+2026-09-30,"Declined","Skilled Migrant",3
+2026-09-30,"Declined","Straight to Residence",6
+2026-10-31,"Approved","Care Workforce Sector",3
+2026-10-31,"Approved","Dependant Child",30
+2026-10-31,"Approved","Green List",6
+2026-10-31,"Approved","Investor Category",12
+2026-10-31,"Approved","Other",21
+2026-10-31,"Approved","Parent",105
+2026-10-31,"Approved","Parent Retirement",18
+2026-10-31,"Approved","Partnership",81
+2026-10-31,"Approved","Partnership Deferral Skilled",3
+2026-10-31,"Approved","SMC Skilled Residence",129
+2026-10-31,"Approved","Straight to Residence",30
+2026-10-31,"Approved","Transport Sector",3
+2026-10-31,"Declined","Dependant Child",0
+2026-10-31,"Declined","Investor Category",6
+2026-10-31,"Declined","Parent",6
+2026-10-31,"Declined","Parent Retirement",6
+2026-10-31,"Declined","Partnership",6
+2026-10-31,"Declined","SMC Skilled Residence",15
+2026-10-31,"Declined","Straight to Residence",0
+2026-11-30,"Approved","Care Workforce Sector",6
+2026-11-30,"Approved","Dependant Child",36
+2026-11-30,"Approved","Green List",6
+2026-11-30,"Approved","IPT Order",0
+2026-11-30,"Approved","Investor Category",12
+2026-11-30,"Approved","Other",3
+2026-11-30,"Approved","Parent",60
+2026-11-30,"Approved","Parent Retirement",18
+2026-11-30,"Approved","Partnership",99
+2026-11-30,"Approved","Partnership Deferral Skilled",0
+2026-11-30,"Approved","SMC Skilled Residence",141
+2026-11-30,"Approved","Straight to Residence",54
+2026-11-30,"Declined","Dependant Child",3
+2026-11-30,"Declined","Investor Category",6
+2026-11-30,"Declined","Parent",3
+2026-11-30,"Declined","Parent Retirement",6
+2026-11-30,"Declined","Partnership",3
+2026-11-30,"Declined","SMC Skilled Residence",15
